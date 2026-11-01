@@ -1,0 +1,17 @@
+# final backstop before anything leaves the machine.
+#
+# The pre-commit hook only inspects staged files plus the whole-project
+# TypeScript and catalog checks. The build repeats those and adds the
+# production bundle, which is the last chance to catch something the commit
+# hook scoped out (or that `git commit --no-verify` skipped).
+#
+# The hook is a POSIX shell script because Git runs it through its own shell.
+set -e
+
+echo 'pre-push: running the full build (check:i18n, lint, typecheck, vite build)...'
+if ! npm --prefix frontend run build; then
+  printf '\n%s\n' 'pre-push blocked: the build failed, nothing was pushed.'
+  printf '  %s\n' 'rerun it with: npm --prefix frontend run build'
+  printf '%s\n' 'skip the hook only in an emergency: git push --no-verify'
+  exit 1
+fi

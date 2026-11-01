@@ -1,6 +1,41 @@
-npx lint-staged
+# Fast first line of defence for a commit.
+#
+# lint-staged runs the staged-file checks (Prettier, Oxlint, ESLint with the
+# i18next rules), plus the whole-project checks that must not be scoped to a
+# single file: the TypeScript build, the en/id catalog parity and the shape of
+# the staged locale files. `npm run build` (and the pre-push hook) repeat the
+# same checks, so `git commit --no-verify` only moves the failure later.
+#
+# The hook is a POSIX shell script because Git runs it through its own shell.
+#
+# `--concurrent=false` runs the tasks one after another instead of in parallel:
+# lint-staged kills the remaining tasks as soon as one fails, which would hide
+# the report of every other broken check. `--continue-on-error` then makes it
+# run them all and exit non-zero once, so a single commit shows every problem.
+set -e
 
-# Run backend tests when backend Python files are staged
-if [ -n "$(git diff --cached --name-only -- 'backend/*.py')" ]; then
-  (cd backend && .venv/Scripts/python.exe -m pytest -q)
+if ! npx lint-staged --concurrent=false --continue-on-error; then
+  printf '\n%s\n' 'pre-commit blocked: the checks above failed, nothing was committed.'
+  printf '%s\n' 'Rerun one check on its own with:'
+  printf '  %s\n' \
+    'npm --prefix frontend run check:i18n' \
+    'npm --prefix frontend run check:locales -- src/locales/en.json' \
+    'npm --prefix frontend run lint:eslint' \
+    'npm --prefix frontend run typecheck'
+  printf '%s\n' 'skip the hook only in an emergency: git commit --no-verify'
+  exit 1
+fi
+
+# The backend suite is slower than the staged-file checks, so it only runs when
+# backend code changed. The interpreter lives under Scripts/ on Windows and
+# under bin/ everywhere else.
+if [ -n "$(git diff --cached --name-only --diff-filter=ACMR -- 'backend/*.py')" ]; then
+  PYTHON=.venv/Scripts/python.exe
+  [ -x "backend/$PYTHON" ] || PYTHON=.venv/bin/python
+  if ! (cd backend && "$PYTHON" -m pytest -q); then
+    printf '\n%s\n' 'pre-commit blocked: the backend test suite failed.'
+    printf '  %s\n' "rerun it with: (cd backend && $PYTHON -m pytest -q)"
+    printf '%s\n' 'skip the hook only in an emergency: git commit --no-verify'
+    exit 1
+  fi
 fi
