@@ -51,6 +51,10 @@ coverage.xml
 # Dependencies
 node_modules/
 
+# The Python packaging rules above ignore any `lib/` directory, which would also
+# hide this shared source folder. Re-include it: it holds real application code.
+!frontend/src/lib/
+
 # Build outputs
 dist/
 dist-ssr/
