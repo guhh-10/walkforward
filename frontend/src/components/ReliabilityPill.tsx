@@ -1,12 +1,15 @@
 import type { Reliability } from '../api/types';
+import { useT } from '../lib/i18n';
 
-const LABELS: Record<Reliability, { text: string; tone: string }> = {
-  low: { text: 'Low reliability', tone: 'warning' },
-  medium: { text: 'Medium reliability', tone: 'neutral' },
-  high: { text: 'High reliability', tone: 'positive' },
+const TONES: Record<Reliability, string> = {
+  low: 'warning',
+  medium: 'neutral',
+  high: 'positive',
 };
 
 export function ReliabilityPill({ reliability }: { reliability: Reliability }) {
-  const { text, tone } = LABELS[reliability];
-  return <span className={`pill pill--${tone}`}>{text}</span>;
+  const t = useT();
+  return (
+    <span className={`pill pill--${TONES[reliability]}`}>{t(`reliability.${reliability}`)}</span>
+  );
 }

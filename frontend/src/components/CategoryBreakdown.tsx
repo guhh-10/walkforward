@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Pie, PieChart, ResponsiveContainer } from 'recharts';
 import type { MonthlySummary } from '../api/types';
-import { formatCurrency, formatCurrencyFit, formatPercent } from '../lib/format';
+import { useI18n } from '../lib/i18n';
 import { groupTopN } from '../lib/metrics';
 import { CATEGORY_COLORS } from '../lib/palette';
 import { Icon } from './Icon';
@@ -11,28 +11,30 @@ const MAX_SLICES = 5;
 const DONUT_MAX_CHARS = 12;
 
 export function CategoryBreakdown({ summary }: { summary: MonthlySummary }) {
+  const { t, format } = useI18n();
   const [activeKey, setActiveKey] = useState<string | null>(null);
 
   const expenses = summary.by_category.filter((c) => c.type === 'expense');
   const slices = groupTopN(expenses, MAX_SLICES).map((slice, index) => ({
     ...slice,
+    label: slice.key === 'others' ? t('breakdown.otherCategories') : slice.label,
     fill: CATEGORY_COLORS[index % CATEGORY_COLORS.length],
   }));
   const active = slices.find((s) => s.key === activeKey) ?? null;
 
   return (
-    <div className="card chart-card">
+    <div className="card flex flex-1 flex-col">
       <div className="card__head">
         <div>
-          <h2 className="card__title">Spending breakdown</h2>
-          <p className="card__sub">By category, this month</p>
+          <h2 className="card__title">{t('breakdown.title')}</h2>
+          <p className="card__sub">{t('breakdown.subtitle')}</p>
         </div>
-        <Icon name="pie_chart" className="tone-muted" />
+        <Icon name="pie_chart" className="text-ink-soft" />
       </div>
 
-      <div className="donut">
+      <div className="relative my-2 mb-3">
         {slices.length === 0 ? (
-          <div className="donut__empty" />
+          <div className="mx-auto size-45 rounded-full border-[18px] border-slate-100" />
         ) : (
           <ResponsiveContainer width="100%" height={180}>
             <PieChart>
@@ -50,34 +52,48 @@ export function CategoryBreakdown({ summary }: { summary: MonthlySummary }) {
             </PieChart>
           </ResponsiveContainer>
         )}
-        <div className="donut__center" aria-hidden="true">
-          <span className="donut__label">{active ? active.label : 'Total'}</span>
-          <span className="donut__amount">
-            {formatCurrencyFit(active ? active.total : summary.expense, DONUT_MAX_CHARS)}
+        <div
+          className="pointer-events-none absolute inset-0 flex flex-col items-center justify-center text-center"
+          aria-hidden="true"
+        >
+          <span className="max-w-24 truncate text-2xs font-semibold tracking-wide text-slate-400 uppercase">
+            {active ? active.label : t('breakdown.total')}
+          </span>
+          <span className="mt-0.5 text-sm font-bold whitespace-nowrap text-slate-900">
+            {format.currencyFit(active ? active.total : summary.expense, DONUT_MAX_CHARS)}
           </span>
         </div>
       </div>
 
       {slices.length === 0 ? (
-        <p className="empty-note">No spending recorded for this month.</p>
+        <p className="empty-note">{t('breakdown.empty')}</p>
       ) : (
-        <ul className="chips">
+        <ul className="grid grid-cols-2 gap-x-4 gap-y-1 border-t border-slate-100 pt-3">
           {slices.map((slice) => (
             <li key={slice.key}>
               <button
                 type="button"
-                className="chip"
-                aria-label={`${slice.label}, ${formatPercent(slice.pct, 0)}, ${formatCurrency(slice.total)}`}
+                className="flex h-7 w-full cursor-pointer items-center justify-between gap-2 rounded-lg border-0 bg-transparent px-2 text-left text-xs transition-colors hover:bg-slate-50"
+                aria-label={t('breakdown.sliceAria', {
+                  label: slice.label,
+                  pct: format.percent(slice.pct, 0),
+                  amount: format.currency(slice.total),
+                })}
                 onMouseEnter={() => setActiveKey(slice.key)}
                 onMouseLeave={() => setActiveKey(null)}
                 onFocus={() => setActiveKey(slice.key)}
                 onBlur={() => setActiveKey(null)}
               >
-                <span className="chip__name">
-                  <span className="dot" style={{ background: slice.fill }} />
-                  <span className="chip__text">{slice.label}</span>
+                <span className="flex min-w-0 items-center gap-2">
+                  <span
+                    className="size-2 shrink-0 rounded-full"
+                    style={{ background: slice.fill }}
+                  />
+                  <span className="truncate">{slice.label}</span>
                 </span>
-                <span className="chip__pct">{formatPercent(slice.pct, 0)}</span>
+                <span className="shrink-0 font-medium tabular-nums text-ink-soft">
+                  {format.percent(slice.pct, 0)}
+                </span>
               </button>
             </li>
           ))}

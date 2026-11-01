@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react';
 import type { MonthlySummary } from '../api/types';
-import { formatCurrency, formatPercent, formatSigned } from '../lib/format';
+import { useI18n } from '../lib/i18n';
 import { computeDelta, savingsRate, type Delta } from '../lib/metrics';
 import { Icon } from './Icon';
 
@@ -14,33 +14,49 @@ interface MetricCardProps {
 }
 
 function MetricCard({ label, icon, iconTone, value, valueTone, children }: MetricCardProps) {
+  const valueColor =
+    valueTone === 'positive'
+      ? 'text-positive'
+      : valueTone === 'negative'
+        ? 'text-negative'
+        : 'text-primary';
+
   return (
-    <div className="card metric">
-      <div className="metric__head">
-        <span className="metric__label">{label}</span>
-        <Icon name={icon} size={18} className={`tone-${iconTone}`} />
+    <div className="flex flex-col justify-between gap-2 rounded-2xl border border-line bg-surface p-4 shadow-sm transition-shadow hover:shadow-md">
+      <div className="flex items-center justify-between">
+        <span className="text-sm font-medium text-ink-soft">{label}</span>
+        <Icon
+          name={icon}
+          size={18}
+          className={iconTone === 'positive' ? 'text-emerald-600' : 'text-ink-soft'}
+        />
       </div>
-      <div className={`metric__value${valueTone ? ` metric__value--${valueTone}` : ''}`}>
-        {value}
-      </div>
-      <div className="metric__foot">{children}</div>
+      <div className={`text-5xl font-semibold tracking-tight ${valueColor}`}>{value}</div>
+      <div>{children}</div>
     </div>
   );
 }
 
 function DeltaPill({ delta, goodWhen }: { delta: Delta | null; goodWhen: 'up' | 'down' }) {
-  if (!delta) return <span className="pill pill--neutral">Comparison unavailable</span>;
+  const { t, format } = useI18n();
+  if (!delta)
+    return <span className="pill pill--neutral">{t('summary.comparisonUnavailable')}</span>;
 
   const icon = delta.diff > 0 ? 'arrow_upward' : delta.diff < 0 ? 'arrow_downward' : 'remove';
   let tone = 'neutral';
   if (delta.diff !== 0) tone = delta.diff > 0 === (goodWhen === 'up') ? 'positive' : 'warning';
-  const pct = delta.pct === null ? '' : ` (${formatPercent(Math.abs(delta.pct))})`;
+  const label =
+    delta.pct === null
+      ? t('summary.delta', { amount: format.signed(delta.diff) })
+      : t('summary.deltaWithPct', {
+          amount: format.signed(delta.diff),
+          pct: format.percent(Math.abs(delta.pct)),
+        });
 
   return (
     <span className={`pill pill--${tone}`}>
       <Icon name={icon} size={14} />
-      {formatSigned(delta.diff)}
-      {pct} vs last month
+      {label}
     </span>
   );
 }
@@ -52,43 +68,47 @@ interface SummaryCardsProps {
 }
 
 export function SummaryCards({ summary, previous }: SummaryCardsProps) {
+  const { t, format } = useI18n();
   const incomeDelta = previous ? computeDelta(summary.income, previous.income) : null;
   const expenseDelta = previous ? computeDelta(summary.expense, previous.expense) : null;
   const rate = savingsRate(summary.income, summary.net);
 
   return (
-    <section className="metric-grid" aria-label="Monthly summary">
+    <section
+      className="grid grid-cols-3 gap-4 max-[720px]:grid-cols-1"
+      aria-label={t('summary.aria')}
+    >
       <MetricCard
-        label="Monthly income"
+        label={t('summary.income')}
         icon="south_west"
         iconTone="positive"
-        value={formatCurrency(summary.income)}
+        value={format.currency(summary.income)}
       >
         <DeltaPill delta={incomeDelta} goodWhen="up" />
       </MetricCard>
 
       <MetricCard
-        label="Monthly spending"
+        label={t('summary.spending')}
         icon="north_east"
         iconTone="neutral"
-        value={formatCurrency(summary.expense)}
+        value={format.currency(summary.expense)}
       >
         <DeltaPill delta={expenseDelta} goodWhen="down" />
       </MetricCard>
 
       <MetricCard
-        label="Net cash flow"
+        label={t('summary.net')}
         icon="savings"
         iconTone="positive"
-        value={formatSigned(summary.net)}
+        value={format.signed(summary.net)}
         valueTone={summary.net < 0 ? 'negative' : 'positive'}
       >
         {rate === null ? (
-          <span className="pill pill--neutral">No income recorded</span>
+          <span className="pill pill--neutral">{t('summary.noIncome')}</span>
         ) : (
           <span className={`pill pill--${rate >= 0 ? 'positive' : 'warning'}`}>
             <Icon name="insights" size={14} />
-            {formatPercent(rate)} savings rate
+            {t('summary.savingsRate', { pct: format.percent(rate) })}
           </span>
         )}
       </MetricCard>

@@ -1,38 +1,57 @@
 import type { ClassMetrics } from '../api/types';
-import { formatPercent } from '../lib/format';
+import { useI18n } from '../lib/i18n';
 
 const LOW_RECALL = 0.3;
 const LOW_RECALL_MIN_SUPPORT = 5;
 
-function percent(value: number | null): string {
-  return value === null ? '–' : formatPercent(value * 100);
-}
-
 export function PerClassTable({ classes }: { classes: ClassMetrics[] }) {
+  const { t, format } = useI18n();
+  const percent = (value: number | null): string =>
+    value === null ? '–' : format.percent(value * 100);
+
   return (
-    <div className="card">
-      <div className="card__head">
+    <div className="rounded-2xl border border-line bg-surface p-4 shadow-sm">
+      <div className="mb-3 flex items-start justify-between gap-3">
         <div>
-          <h2 className="card__title">Per-category results</h2>
-          <p className="card__sub">Precision, recall and F1 on the held-out test set</p>
+          <h2 className="text-2xl font-semibold tracking-tight text-primary">
+            {t('perClass.title')}
+          </h2>
+          <p className="text-sm text-ink-soft">{t('perClass.subtitle')}</p>
         </div>
       </div>
-      <div className="table-scroll">
-        <table className="table">
+      <div className="overflow-x-auto">
+        <table className="w-full border-collapse text-sm">
           <thead>
             <tr>
-              <th scope="col">Category</th>
-              <th scope="col" className="num">
-                Precision
+              <th
+                scope="col"
+                className="border-t-0 px-3 py-2 text-left text-xs font-semibold text-ink-soft"
+              >
+                {t('perClass.category')}
               </th>
-              <th scope="col" className="num">
-                Recall
+              <th
+                scope="col"
+                className="border-t-0 px-3 py-2 text-right text-xs font-semibold text-ink-soft tabular-nums"
+              >
+                {t('perClass.precision')}
               </th>
-              <th scope="col" className="num">
-                F1
+              <th
+                scope="col"
+                className="border-t-0 px-3 py-2 text-right text-xs font-semibold text-ink-soft tabular-nums"
+              >
+                {t('perClass.recall')}
               </th>
-              <th scope="col" className="num">
-                Support
+              <th
+                scope="col"
+                className="border-t-0 px-3 py-2 text-right text-xs font-semibold text-ink-soft tabular-nums"
+              >
+                {t('perClass.f1')}
+              </th>
+              <th
+                scope="col"
+                className="border-t-0 px-3 py-2 text-right text-xs font-semibold text-ink-soft tabular-nums"
+              >
+                {t('perClass.support')}
               </th>
             </tr>
           </thead>
@@ -41,18 +60,29 @@ export function PerClassTable({ classes }: { classes: ClassMetrics[] }) {
               const lowRecall =
                 c.recall !== null && c.recall < LOW_RECALL && c.support >= LOW_RECALL_MIN_SUPPORT;
               return (
-                <tr key={c.category_id} className={c.support === 0 ? 'row--muted' : undefined}>
-                  <th scope="row">{c.name}</th>
-                  <td className="num">{percent(c.precision)}</td>
-                  <td className="num">
+                <tr key={c.category_id} className={c.support === 0 ? 'text-ink-soft' : undefined}>
+                  <th
+                    scope="row"
+                    className="border-t border-slate-100 px-3 py-2 text-left font-semibold text-primary"
+                  >
+                    {c.name}
+                  </th>
+                  <td className="border-t border-slate-100 px-3 py-2 text-right tabular-nums">
+                    {percent(c.precision)}
+                  </td>
+                  <td className="border-t border-slate-100 px-3 py-2 text-right tabular-nums">
                     {lowRecall ? (
                       <span className="pill pill--warning">{percent(c.recall)}</span>
                     ) : (
                       percent(c.recall)
                     )}
                   </td>
-                  <td className="num">{percent(c.f1)}</td>
-                  <td className="num">{c.support}</td>
+                  <td className="border-t border-slate-100 px-3 py-2 text-right tabular-nums">
+                    {percent(c.f1)}
+                  </td>
+                  <td className="border-t border-slate-100 px-3 py-2 text-right tabular-nums">
+                    {c.support}
+                  </td>
                 </tr>
               );
             })}

@@ -4,11 +4,18 @@ import type { Category, TransactionOut } from '../api/types';
 import { Async } from '../components/Async';
 import { ConfidenceBadge } from '../components/ConfidenceBadge';
 import { Icon } from '../components/Icon';
+import { Select } from '../components/Select';
 import { useCategories } from '../hooks/useCategories';
 import { useReviewQueue } from '../hooks/useTransactions';
-import { formatCurrency, formatDate } from '../lib/format';
+import { useI18n, useT } from '../lib/i18n';
 
 const PAGE_SIZE = 10;
+
+/**
+ * Shared row template: details · predicted category · category picker · action.
+ * Merchant (1fr) is flexible, others sized for labels and controls.
+ */
+const ROW_COLS = 'grid-cols-[minmax(0,1fr)_12rem_12rem_9rem]';
 
 function ReviewRow({
   txn,
@@ -19,6 +26,7 @@ function ReviewRow({
   categories: Category[];
   onReviewed: () => void;
 }) {
+  const { t, format } = useI18n();
   const predictedId = txn.classification?.predicted_category_id ?? txn.category_id;
   const [selected, setSelected] = useState(predictedId);
   const [busy, setBusy] = useState(false);
@@ -40,56 +48,51 @@ function ReviewRow({
       });
       onReviewed();
     } catch (err) {
-      setError(err instanceof Error ? err.message : 'Could not save the category.');
+      setError(err instanceof Error ? err.message : t('review.saveError'));
     } finally {
       setBusy(false);
     }
   }
 
   return (
-    <li className="review-row">
-      <div className="review-row__main">
-        <div className="review-row__title">{txn.description}</div>
-        <div className="review-row__meta">
-          {formatDate(txn.date)} · {formatCurrency(txn.amount)}
+    <li className={`txn-row ${ROW_COLS} border-t border-slate-100 px-1 first:border-t-0`}>
+      <div className="min-w-0">
+        <div className="truncate text-md font-semibold text-primary">{txn.description}</div>
+        <div className="text-sm text-ink-soft">
+          {format.date(txn.date)} · {format.currency(txn.amount)}
         </div>
       </div>
 
-      <div className="review-row__guess">
-        <span className="review-row__label">Predicted</span>
-        <span className="review-row__category">{txn.classification?.predicted_category}</span>
+      <div className="flex min-w-0 flex-col items-start gap-0.5">
+        <span className="text-2xs font-semibold tracking-wide text-ink-soft uppercase">
+          {t('review.prediction')}
+        </span>
+        <span className="w-full truncate text-md font-semibold text-primary">
+          {txn.classification?.predicted_category}
+        </span>
         {txn.classification && <ConfidenceBadge confidence={txn.classification.confidence} />}
       </div>
 
-      <div className="review-row__action">
-        <label className="sr-only" htmlFor={`category-${txn.id}`}>
-          Final category
-        </label>
-        <select
-          id={`category-${txn.id}`}
-          className="select"
-          value={selected}
-          disabled={busy}
-          onChange={(event) => setSelected(Number(event.target.value))}
-        >
-          {options.map((category) => (
-            <option key={category.id} value={category.id}>
-              {category.name}
-            </option>
-          ))}
-        </select>
-        <button
-          type="button"
-          className="btn btn--primary"
-          onClick={save}
-          disabled={busy || !txn.classification}
-        >
-          {isCorrection ? 'Save correction' : 'Confirm'}
-        </button>
-      </div>
+      <Select
+        value={selected}
+        options={options.map((c) => ({ value: c.id, label: c.name }))}
+        disabled={busy}
+        searchable={false}
+        placeholder={t('review.pickCategory')}
+        onChange={(val) => setSelected(val)}
+      />
+
+      <button
+        type="button"
+        className="btn btn--primary h-9 w-full"
+        onClick={save}
+        disabled={busy || !txn.classification}
+      >
+        {isCorrection ? t('review.saveCorrection') : t('review.confirm')}
+      </button>
 
       {error && (
-        <p className="review-row__error" role="alert">
+        <p className="col-span-full text-sm text-negative" role="alert">
           {error}
         </p>
       )}
@@ -98,19 +101,18 @@ function ReviewRow({
 }
 
 function EmptyQueue() {
+  const t = useT();
   return (
-    <section className="card empty-model">
-      <Icon name="task_alt" size={32} className="tone-positive" />
-      <h2 className="card__title">Nothing to review</h2>
-      <p>
-        Every predicted category has been confirmed or corrected. New transactions land here
-        automatically while a classifier is trained.
-      </p>
+    <section className="card flex flex-col items-start gap-2">
+      <Icon name="task_alt" size={32} className="text-emerald-600" />
+      <h2 className="card__title">{t('review.empty.title')}</h2>
+      <p className="text-ink-muted">{t('review.empty.body')}</p>
     </section>
   );
 }
 
 export default function Review() {
+  const t = useT();
   const [page, setPage] = useState(1);
   const queue = useReviewQueue(page, PAGE_SIZE);
   const categories = useCategories();
@@ -125,13 +127,12 @@ export default function Review() {
   }
 
   return (
-    <div className="dashboard">
-      <section className="dashboard__intro">
-        <h1>Review queue</h1>
-        <p>
-          The classifier guessed a category for these transactions. Confirm the guess, or pick the
-          right category. Your choices become training data for the next model.
-        </p>
+    <div className="flex flex-col gap-4">
+      <section>
+        <h1 className="text-4xl leading-9 font-semibold tracking-tight text-primary">
+          {t('review.title')}
+        </h1>
+        <p className="text-ink-muted">{t('review.subtitle')}</p>
       </section>
 
       <Async query={queue} minHeight={240}>
@@ -144,14 +145,12 @@ export default function Review() {
                 <section className="card">
                   <div className="card__head">
                     <div>
-                      <h2 className="card__title">Waiting for review</h2>
-                      <p className="card__sub">
-                        {total} transaction{total === 1 ? '' : 's'}
-                      </p>
+                      <h2 className="card__title">{t('review.pendingTitle')}</h2>
+                      <p className="card__sub">{t('review.count', { count: total })}</p>
                     </div>
                   </div>
 
-                  <ul className="review-list">
+                  <ul className="flex flex-col">
                     {data.items.map((txn) => (
                       <ReviewRow
                         key={txn.id}
@@ -163,25 +162,23 @@ export default function Review() {
                   </ul>
 
                   {total > PAGE_SIZE && (
-                    <div className="review-pager">
+                    <div className="flex items-center justify-end gap-3 border-t border-slate-100 pt-3">
                       <button
                         type="button"
-                        className="btn"
+                        className="btn h-9"
                         disabled={page <= 1}
                         onClick={() => setPage((current) => current - 1)}
                       >
-                        Previous
+                        {t('common.previous')}
                       </button>
-                      <span className="card__sub">
-                        Page {page} of {pageCount}
-                      </span>
+                      <span className="card__sub">{t('review.page', { page, pageCount })}</span>
                       <button
                         type="button"
-                        className="btn"
+                        className="btn h-9"
                         disabled={page >= pageCount}
                         onClick={() => setPage((current) => current + 1)}
                       >
-                        Next
+                        {t('common.next')}
                       </button>
                     </div>
                   )}

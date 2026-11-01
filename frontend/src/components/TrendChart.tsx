@@ -10,7 +10,8 @@ import {
   YAxis,
 } from 'recharts';
 import type { TrendPoint } from '../api/types';
-import { currentMonth, formatCompact, formatCurrency, formatMonth } from '../lib/format';
+import { currentMonth } from '../lib/format';
+import { useI18n } from '../lib/i18n';
 import { HORIZONS, toChartRows, type ChartRow, type Horizon } from '../lib/metrics';
 import { COLORS } from '../lib/palette';
 
@@ -20,24 +21,25 @@ interface ChartTooltipProps {
 }
 
 function ChartTooltip({ active, payload }: ChartTooltipProps) {
+  const { t, format } = useI18n();
   const row = payload?.[0]?.payload;
   if (!active || !row) return null;
 
   return (
-    <div className="chart-tooltip">
-      <div className="chart-tooltip__title">
-        {formatMonth(row.month, 'long')}
-        {row.partial && <span className="pill pill--neutral">In progress</span>}
+    <div className="min-w-44 rounded-xl border border-line bg-surface p-2.5 text-sm shadow-lg">
+      <div className="mb-1 flex items-center gap-2 font-semibold text-primary">
+        {format.month(row.month, 'long')}
+        {row.partial && <span className="pill pill--neutral">{t('trend.inProgress')}</span>}
       </div>
-      <div className="chart-tooltip__row">
-        <span className="legend__swatch" style={{ background: COLORS.income }} />
-        <span>Income</span>
-        <strong>{formatCurrency(row.income)}</strong>
+      <div className="flex items-center gap-2">
+        <span className="size-2.5 rounded-full" style={{ background: COLORS.income }} />
+        <span>{t('trend.income')}</span>
+        <strong className="ml-auto tabular-nums">{format.currency(row.income)}</strong>
       </div>
-      <div className="chart-tooltip__row">
-        <span className="legend__swatch" style={{ background: COLORS.spending }} />
-        <span>Spending</span>
-        <strong>{formatCurrency(row.expense)}</strong>
+      <div className="flex items-center gap-2">
+        <span className="size-2.5 rounded-full" style={{ background: COLORS.spending }} />
+        <span>{t('trend.spending')}</span>
+        <strong className="ml-auto tabular-nums">{format.currency(row.expense)}</strong>
       </div>
     </div>
   );
@@ -51,38 +53,43 @@ interface TrendChartProps {
 }
 
 export function TrendChart({ points, selectedMonth, horizon, onHorizonChange }: TrendChartProps) {
+  const { t, format } = useI18n();
   const rows = toChartRows(points, currentMonth());
   const partialRow = rows.find((r) => r.partial) ?? null;
   const isEmpty = points.every((p) => p.income === 0 && p.expense === 0);
   const selectedInRange = points.some((p) => p.month === selectedMonth);
 
   return (
-    <div className="card chart-card">
+    <div className="card flex flex-1 flex-col">
       <div className="card__head">
         <div>
-          <h2 className="card__title">Cash flow trend</h2>
-          <p className="card__sub">Monthly income vs spending, last {horizon} months</p>
+          <h2 className="card__title">{t('trend.title')}</h2>
+          <p className="card__sub">{t('trend.subtitle', { count: horizon })}</p>
         </div>
-        <div className="segmented" role="group" aria-label="Time range">
+        <div
+          className="flex gap-1 rounded-xl bg-surface-low p-1"
+          role="group"
+          aria-label={t('trend.timeRange')}
+        >
           {HORIZONS.map((h) => (
             <button
               key={h}
               type="button"
-              className={`segmented__btn${h === horizon ? ' segmented__btn--on' : ''}`}
+              className={`cursor-pointer rounded-lg border border-transparent px-3 py-1 text-xs font-medium whitespace-nowrap text-ink-soft transition-colors ${
+                h === horizon
+                  ? 'border-line bg-surface font-semibold text-primary shadow-sm'
+                  : 'hover:text-ink'
+              }`}
               aria-pressed={h === horizon}
               onClick={() => onHorizonChange(h)}
             >
-              {h} months
+              {t('trend.months', { count: h })}
             </button>
           ))}
         </div>
       </div>
 
-      <div
-        className="chart-box"
-        role="img"
-        aria-label={`Income and spending for each of the last ${horizon} months`}
-      >
+      <div className="relative w-full" role="img" aria-label={t('trend.aria', { count: horizon })}>
         <ResponsiveContainer width="100%" height={260}>
           <AreaChart data={rows} margin={{ top: 8, right: 8, bottom: 0, left: 0 }}>
             <defs>
@@ -94,13 +101,13 @@ export function TrendChart({ points, selectedMonth, horizon, onHorizonChange }: 
             <CartesianGrid stroke={COLORS.grid} strokeDasharray="4 4" vertical={false} />
             <XAxis
               dataKey="month"
-              tickFormatter={(value: string) => formatMonth(value, 'short')}
+              tickFormatter={(value: string) => format.month(value, 'short')}
               tick={{ fontSize: 12, fill: COLORS.axis }}
               tickLine={false}
               axisLine={false}
             />
             <YAxis
-              tickFormatter={(value: number) => formatCompact(value)}
+              tickFormatter={(value: number) => format.compact(value)}
               tick={{ fontSize: 12, fill: COLORS.axis }}
               tickLine={false}
               axisLine={false}
@@ -166,26 +173,30 @@ export function TrendChart({ points, selectedMonth, horizon, onHorizonChange }: 
             )}
           </AreaChart>
         </ResponsiveContainer>
-        {isEmpty && <p className="chart-box__empty">No transactions in this period yet.</p>}
+        {isEmpty && (
+          <p className="absolute inset-0 grid place-items-center bg-white/70 text-ink-soft">
+            {t('trend.empty')}
+          </p>
+        )}
       </div>
 
-      <div className="legend">
-        <span className="legend__item">
-          <span className="legend__swatch" style={{ background: COLORS.income }} />
-          Income
+      <div className="mt-3 flex flex-wrap items-center gap-4 border-t border-slate-100 pt-3 text-xs text-ink-muted">
+        <span className="inline-flex items-center gap-1.5">
+          <span className="size-2.5 rounded-full" style={{ background: COLORS.income }} />
+          {t('trend.income')}
         </span>
-        <span className="legend__item">
-          <span className="legend__swatch" style={{ background: COLORS.spending }} />
-          Spending
+        <span className="inline-flex items-center gap-1.5">
+          <span className="size-2.5 rounded-full" style={{ background: COLORS.spending }} />
+          {t('trend.spending')}
         </span>
         {partialRow && (
-          <span className="legend__item legend__item--soft">
-            <span className="legend__hollow" />
-            Dashed line and hollow point: month in progress
+          <span className="inline-flex items-center gap-1.5 text-2xs text-slate-400">
+            <span className="size-2.5 rounded-full border-2 border-ink-soft bg-white" />
+            {t('trend.legendPartial')}
           </span>
         )}
         {selectedInRange && (
-          <span className="legend__note">Grey line marks the selected month</span>
+          <span className="ml-auto text-2xs text-slate-400">{t('trend.legendSelected')}</span>
         )}
       </div>
     </div>
