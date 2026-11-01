@@ -1,0 +1,328 @@
+{
+  "app": {
+    "tagline": "Buku besar pribadi"
+  },
+  "nav": {
+    "ariaLabel": "Utama",
+    "overview": "Ringkasan",
+    "transactions": "Transaksi",
+    "review": "Antrean tinjauan",
+    "forecast": "Ramalan",
+    "categories": "Kategori",
+    "model": "Evaluasi model",
+    "settings": "Pengaturan",
+    "soon": "Segera",
+    "addTransaction": "Tambah transaksi"
+  },
+  "common": {
+    "loading": "Memuat…",
+    "error": "Terjadi kesalahan",
+    "retry": "Coba lagi",
+    "cancel": "Batal",
+    "close": "Tutup",
+    "selectPlaceholder": "Pilih opsi",
+    "searchOptions": "Cari pilihan…",
+    "noResults": "Tidak ada hasil",
+    "previous": "Sebelumnya",
+    "next": "Berikutnya"
+  },
+  "api": {
+    "checking": "Memeriksa API…",
+    "connected": "API terhubung",
+    "offline": "API tidak aktif"
+  },
+  "dashboard": {
+    "greeting": {
+      "morning": "Selamat pagi",
+      "afternoon": "Selamat siang",
+      "evening": "Selamat malam"
+    },
+    "subtitle": "Berikut ringkasan keuangan Anda untuk {{month}}.",
+    "forecastAria": "Perkiraan bulan depan",
+    "forecastLabel": "Perkiraan bulan depan",
+    "forecastDetails": "Detail perkiraan"
+  },
+  "summary": {
+    "aria": "Ringkasan bulanan",
+    "income": "Pemasukan bulanan",
+    "spending": "Pengeluaran bulanan",
+    "net": "Arus kas bersih",
+    "comparisonUnavailable": "Perbandingan tidak tersedia",
+    "delta": "{{amount}} vs bulan lalu",
+    "deltaWithPct": "{{amount}} ({{pct}}) vs bulan lalu",
+    "noIncome": "Belum ada pemasukan",
+    "savingsRate": "Rasio tabungan {{pct}}"
+  },
+  "trend": {
+    "title": "Tren arus kas",
+    "subtitle": {
+      "one": "Pemasukan vs pengeluaran bulanan, {{count}} bulan terakhir",
+      "other": "Pemasukan vs pengeluaran bulanan, {{count}} bulan terakhir"
+    },
+    "timeRange": "Rentang waktu",
+    "months": {
+      "one": "{{count}} bulan",
+      "other": "{{count}} bulan"
+    },
+    "inProgress": "Sedang berjalan",
+    "income": "Pemasukan",
+    "spending": "Pengeluaran",
+    "empty": "Belum ada transaksi pada periode ini.",
+    "aria": {
+      "one": "Pemasukan dan pengeluaran selama {{count}} bulan terakhir",
+      "other": "Pemasukan dan pengeluaran untuk setiap bulan dalam {{count}} bulan terakhir"
+    },
+    "legendPartial": "Garis putus-putus dan titik kosong: bulan yang sedang berjalan",
+    "legendSelected": "Garis abu-abu menandai bulan yang dipilih"
+  },
+  "breakdown": {
+    "title": "Rincian pengeluaran",
+    "subtitle": "Per kategori, bulan ini",
+    "total": "Total",
+    "empty": "Belum ada pengeluaran bulan ini.",
+    "otherCategories": "Kategori lain",
+    "sliceAria": "{{label}}, {{pct}}, {{amount}}"
+  },
+  "recent": {
+    "title": "Aktivitas terbaru",
+    "subtitle": "Transaksi terakhir dari semua bulan",
+    "empty": "Belum ada transaksi tercatat.",
+    "upcoming": "Akan datang"
+  },
+  "month": {
+    "previous": "Bulan sebelumnya",
+    "next": "Bulan berikutnya",
+    "thisMonth": "Bulan ini"
+  },
+  "reviewCard": {
+    "aria": "Antrean tinjauan pintar",
+    "pending": {
+      "one": "{{count}} transaksi untuk ditinjau",
+      "other": "{{count}} transaksi untuk ditinjau"
+    },
+    "tier": {
+      "high": "Tinggi",
+      "medium": "Sedang",
+      "low": "Perlu tinjauan"
+    },
+    "split": "{{high}} tinggi, {{medium}} sedang, {{low}} perlu tinjauan",
+    "confidence": "Keyakinan: {{split}}",
+    "tierCount": "{{count}} {{label}}",
+    "hint": "Kategori yang diprediksi menunggu konfirmasi Anda.",
+    "approveHigh": "Setujui keyakinan tinggi ({{count}})",
+    "reviewAll": "Tinjau semua ({{count}})",
+    "confirm": "Konfirmasi",
+    "editCategory": "Ubah kategori",
+    "editAria": "Ubah {{description}}",
+    "error": "Tidak dapat mengonfirmasi prediksi."
+  },
+  "confidence": {
+    "high": "Yakin",
+    "medium": "Cukup yakin",
+    "low": "Perlu tinjauan",
+    "title": "Keyakinan model: {{label}}"
+  },
+  "status": {
+    "PREDICTED": "Untuk ditinjau",
+    "CONFIRMED": "Dikonfirmasi",
+    "MANUALLY_CORRECTED": "Dikoreksi"
+  },
+  "transactions": {
+    "title": "Transaksi",
+    "subtitle": "Setiap pemasukan dan pengeluaran yang tercatat. Cari deskripsi, atau perkecil berdasarkan kategori.",
+    "count": {
+      "one": "{{count}} transaksi",
+      "other": "{{count}} transaksi"
+    },
+    "tabs": {
+      "aria": "Filter cepat",
+      "all": "Semua",
+      "review": "Perlu tinjauan",
+      "income": "Pemasukan"
+    },
+    "searchLabel": "Cari transaksi",
+    "searchPlaceholder": "Cari deskripsi…",
+    "allCategories": "Semua kategori",
+    "clearFilters": "Hapus filter",
+    "empty": {
+      "title": "Tidak ada transaksi",
+      "filtered": "Tidak ada yang cocok dengan pencarian atau filter Anda. Coba hapus filter tersebut.",
+      "none": "Belum ada yang tercatat."
+    },
+    "column": {
+      "merchant": "Pedagang & detail",
+      "category": "Kategori",
+      "status": "Status pintar",
+      "amount": "Jumlah"
+    },
+    "rowAria": "Ubah {{description}}",
+    "unclassified": "Tidak diklasifikasi",
+    "showing": {
+      "one": "Menampilkan {{first}}–{{last}} dari {{count}} transaksi",
+      "other": "Menampilkan {{first}}–{{last}} dari {{count}} transaksi"
+    }
+  },
+  "drawer": {
+    "titleEdit": "Ubah transaksi",
+    "titleAdd": "Tambah transaksi",
+    "needsConfirmation": "Perlu konfirmasi",
+    "subtitleAdd": "Catat pemasukan atau pengeluaran baru.",
+    "closeEditor": "Tutup editor transaksi",
+    "smartSuggestion": "Saran pintar",
+    "predictedAs": "Kami mengklasifikasikan ini sebagai {{category}} ({{pct}}).",
+    "alreadyCategorized": "Sudah dikategorikan sebagai {{category}}.",
+    "amountAndType": "Jumlah & tipe",
+    "typeGroup": "Tipe transaksi",
+    "expense": "Pengeluaran",
+    "income": "Pemasukan",
+    "amount": "Jumlah",
+    "description": "Deskripsi",
+    "category": "Kategori",
+    "date": "Tanggal",
+    "saveCorrection": "Simpan koreksi",
+    "saveChanges": "Simpan perubahan",
+    "confirmAndLearn": "Konfirmasi & pelajari",
+    "error": {
+      "amount": "Masukkan jumlah yang lebih besar dari nol.",
+      "description": "Masukkan deskripsi.",
+      "save": "Tidak dapat menyimpan transaksi."
+    }
+  },
+  "review": {
+    "title": "Antrean tinjauan",
+    "subtitle": "Model memprediksi kategori untuk transaksi ini. Konfirmasi prediksi tersebut, atau pilih kategori yang tepat. Pilihan Anda akan menjadi data pelatihan untuk model berikutnya.",
+    "prediction": "Prediksi",
+    "pickCategory": "Pilih kategori",
+    "saveCorrection": "Simpan koreksi",
+    "confirm": "Konfirmasi",
+    "saveError": "Tidak dapat menyimpan kategori.",
+    "empty": {
+      "title": "Antrean kosong",
+      "body": "Semua prediksi kategori telah dikonfirmasi atau dikoreksi. Transaksi baru akan muncul di sini secara otomatis."
+    },
+    "pendingTitle": "Menunggu tinjauan",
+    "count": {
+      "one": "{{count}} transaksi",
+      "other": "{{count}} transaksi"
+    },
+    "page": "Halaman {{page}} dari {{pageCount}}"
+  },
+  "forecast": {
+    "title": "Ramalan",
+    "subtitle": "Perkiraan total pengeluaran bulan depan, dengan skenario rendah dan tinggi. Hanya memakai bulan yang sudah selesai dan mengabaikan kategori.",
+    "recalculate": "Hitung ulang",
+    "expectedTotal": "Perkiraan total pengeluaran",
+    "historyUsed": "Riwayat dipakai",
+    "months": {
+      "one": "{{count}} bulan",
+      "other": "{{count}} bulan"
+    },
+    "since": "Sejak",
+    "rangeBasedOn": "Rentang berdasarkan",
+    "scenariosAria": "Skenario perkiraan",
+    "optimistic": "Optimistis",
+    "optimisticHint": "Jika pengeluaran rendah",
+    "baseline": "Dasar",
+    "baselineHint": "Paling mungkin, dari model terbaik",
+    "conservative": "Konservatif",
+    "conservativeHint": "Jika pengeluaran tinggi",
+    "warningAria": "Peringatan perkiraan",
+    "notEnough": "Riwayat belum cukup",
+    "method": {
+      "empirical_quantile": "Galat perkiraan yang teramati",
+      "t_approximation": "Perkiraan distribusi t"
+    }
+  },
+  "forecastBar": {
+    "aria": "Perkiraan bulan depan",
+    "label": "Perkiraan {{month}}",
+    "range": "{{optimistic}} hingga {{conservative}}",
+    "details": "Detail perkiraan"
+  },
+  "backtest": {
+    "title": "Mengapa model ini",
+    "subtitle": {
+      "one": "Setiap model diuji dengan memprediksi tiap bulan lampau dari bulan-bulan sebelumnya ({{count}} prediksi). Galat rata-rata terendah (MAE) dipakai untuk perkiraan.",
+      "other": "Setiap model diuji dengan memprediksi tiap bulan lampau dari bulan-bulan sebelumnya ({{count}} prediksi). Galat rata-rata terendah (MAE) dipakai untuk perkiraan."
+    },
+    "model": "Model",
+    "selected": "Terpilih",
+    "zeroMonthsSkipped": {
+      "one": "({{count}} bulan nol dilewati)",
+      "other": "({{count}} bulan nol dilewati)"
+    },
+    "names": {
+      "naive": "Naif (sama seperti bulan lalu)",
+      "ma3": "Rata-rata 3 bulan",
+      "ses": "Penghalusan eksponensial"
+    }
+  },
+  "model": {
+    "title": "Evaluasi model",
+    "subtitle": "Seberapa baik pengklasifikasi kategori pada transaksi yang tidak dipakai untuk pelatihan.",
+    "active": "Aktif",
+    "trainedAt": "Dilatih {{date}}",
+    "labelled": "Transaksi berlabel",
+    "trainTest": "Latih / uji",
+    "seed": "Seed acak",
+    "headlineAria": "Metrik utama",
+    "macroF1": "Macro F1 (utama)",
+    "macroF1Hint": "Rata-rata antar kategori, sehingga kategori kecil sama pentingnya dengan yang besar",
+    "accuracy": "Akurasi",
+    "accuracyHint": "Bagian transaksi uji yang benar",
+    "weightedF1": "Weighted F1",
+    "weightedF1Hint": "Seperti macro F1, tetapi berbobot ukuran kategori",
+    "warningsAria": "Peringatan",
+    "noModel": {
+      "title": "Belum ada pengklasifikasi terlatih",
+      "body": "Aplikasi tetap berjalan tanpanya. Untuk melatih pengklasifikasi pertama, konfirmasi atau kategorikan beberapa transaksi, lalu jalankan ini di folder backend:"
+    },
+    "algorithms": {
+      "logreg_tfidf": "Regresi logistik + TF-IDF",
+      "complement_nb": "Complement Naive Bayes + TF-IDF"
+    }
+  },
+  "perClass": {
+    "title": "Hasil per kategori",
+    "subtitle": "Presisi, recall, dan F1 pada kumpulan uji",
+    "category": "Kategori",
+    "precision": "Presisi",
+    "recall": "Recall",
+    "f1": "F1",
+    "support": "Dukungan"
+  },
+  "confusion": {
+    "title": "Matriks kebingungan",
+    "subtitle": "Baris adalah kategori sebenarnya, kolom adalah prediksi model. Diagonal yang kuat berarti sedikit kesalahan.",
+    "caption": "Matriks kebingungan kategori sebenarnya versus prediksi",
+    "corner": "Nyata \\ Prediksi"
+  },
+  "reliability": {
+    "low": "Keandalan rendah",
+    "medium": "Keandalan sedang",
+    "high": "Keandalan tinggi"
+  },
+  "topbar": {
+    "noPending": "Tidak ada yang perlu ditinjau",
+    "pending": {
+      "one": "{{count}} transaksi untuk ditinjau",
+      "other": "{{count}} transaksi untuk ditinjau"
+    },
+    "searchLabel": "Cari transaksi",
+    "searchPlaceholder": "Cari transaksi…",
+    "filters": "Sesuaikan filter"
+  },
+  "settings": {
+    "title": "Pengaturan",
+    "subtitle": "Pilih tampilan dan bahasa aplikasi.",
+    "language": {
+      "section": "Bahasa",
+      "description": "Ini mengubah setiap label, tanggal, dan angka di seluruh aplikasi. Mata uang tetap IDR.",
+      "label": "Bahasa",
+      "options": {
+        "en": "Inggris",
+        "id": "Bahasa Indonesia"
+      }
+    }
+  }
+}

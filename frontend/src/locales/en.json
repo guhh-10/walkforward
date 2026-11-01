@@ -1,0 +1,328 @@
+{
+  "app": {
+    "tagline": "Personal ledger"
+  },
+  "nav": {
+    "ariaLabel": "Main",
+    "overview": "Overview",
+    "transactions": "Transactions",
+    "review": "Review queue",
+    "forecast": "Forecast",
+    "categories": "Categories",
+    "model": "Model evaluation",
+    "settings": "Settings",
+    "soon": "Coming soon",
+    "addTransaction": "Add transaction"
+  },
+  "common": {
+    "loading": "Loading…",
+    "error": "Something went wrong",
+    "retry": "Try again",
+    "cancel": "Cancel",
+    "close": "Close",
+    "selectPlaceholder": "Select an option",
+    "searchOptions": "Search options…",
+    "noResults": "No results",
+    "previous": "Previous",
+    "next": "Next"
+  },
+  "api": {
+    "checking": "Checking API…",
+    "connected": "API connected",
+    "offline": "API offline"
+  },
+  "dashboard": {
+    "greeting": {
+      "morning": "Good morning",
+      "afternoon": "Good afternoon",
+      "evening": "Good evening"
+    },
+    "subtitle": "Here is your financial snapshot for {{month}}.",
+    "forecastAria": "Next month forecast",
+    "forecastLabel": "Next month forecast",
+    "forecastDetails": "Forecast details"
+  },
+  "summary": {
+    "aria": "Monthly summary",
+    "income": "Monthly income",
+    "spending": "Monthly spending",
+    "net": "Net cash flow",
+    "comparisonUnavailable": "Comparison unavailable",
+    "delta": "{{amount}} vs last month",
+    "deltaWithPct": "{{amount}} ({{pct}}) vs last month",
+    "noIncome": "No income recorded",
+    "savingsRate": "{{pct}} savings rate"
+  },
+  "trend": {
+    "title": "Cash flow trend",
+    "subtitle": {
+      "one": "Monthly income vs spending, last {{count}} month",
+      "other": "Monthly income vs spending, last {{count}} months"
+    },
+    "timeRange": "Time range",
+    "months": {
+      "one": "{{count}} month",
+      "other": "{{count}} months"
+    },
+    "inProgress": "In progress",
+    "income": "Income",
+    "spending": "Spending",
+    "empty": "No transactions in this period yet.",
+    "aria": {
+      "one": "Income and spending for the last {{count}} month",
+      "other": "Income and spending for each of the last {{count}} months"
+    },
+    "legendPartial": "Dashed line and hollow point: month in progress",
+    "legendSelected": "Grey line marks the selected month"
+  },
+  "breakdown": {
+    "title": "Spending breakdown",
+    "subtitle": "By category, this month",
+    "total": "Total",
+    "empty": "No spending recorded for this month.",
+    "otherCategories": "Other categories",
+    "sliceAria": "{{label}}, {{pct}}, {{amount}}"
+  },
+  "recent": {
+    "title": "Recent activity",
+    "subtitle": "Latest transactions across all months",
+    "empty": "No transactions recorded yet.",
+    "upcoming": "Upcoming"
+  },
+  "month": {
+    "previous": "Previous month",
+    "next": "Next month",
+    "thisMonth": "This month"
+  },
+  "reviewCard": {
+    "aria": "Smart review queue",
+    "pending": {
+      "one": "{{count}} transaction to review",
+      "other": "{{count}} transactions to review"
+    },
+    "tier": {
+      "high": "High",
+      "medium": "Medium",
+      "low": "Needs review"
+    },
+    "split": "{{high}} high, {{medium}} medium, {{low}} needs review",
+    "confidence": "Confidence: {{split}}",
+    "tierCount": "{{count}} {{label}}",
+    "hint": "Predicted categories waiting for your confirmation.",
+    "approveHigh": "Approve high confidence ({{count}})",
+    "reviewAll": "Review all ({{count}})",
+    "confirm": "Confirm",
+    "editCategory": "Edit category",
+    "editAria": "Edit {{description}}",
+    "error": "Could not confirm the prediction."
+  },
+  "confidence": {
+    "high": "Confident",
+    "medium": "Fairly confident",
+    "low": "Needs review",
+    "title": "Model confidence: {{label}}"
+  },
+  "status": {
+    "PREDICTED": "For review",
+    "CONFIRMED": "Confirmed",
+    "MANUALLY_CORRECTED": "Corrected"
+  },
+  "transactions": {
+    "title": "Transactions",
+    "subtitle": "Every income and expense you have recorded. Search the description, or narrow it down by category.",
+    "count": {
+      "one": "{{count}} transaction",
+      "other": "{{count}} transactions"
+    },
+    "tabs": {
+      "aria": "Quick filters",
+      "all": "All",
+      "review": "Needs review",
+      "income": "Income"
+    },
+    "searchLabel": "Search transactions",
+    "searchPlaceholder": "Search description…",
+    "allCategories": "All categories",
+    "clearFilters": "Clear filters",
+    "empty": {
+      "title": "No transactions",
+      "filtered": "Nothing matches your search or filters. Try clearing them.",
+      "none": "Nothing recorded yet."
+    },
+    "column": {
+      "merchant": "Merchant & details",
+      "category": "Category",
+      "status": "Smart status",
+      "amount": "Amount"
+    },
+    "rowAria": "Edit {{description}}",
+    "unclassified": "Unclassified",
+    "showing": {
+      "one": "Showing {{first}}–{{last}} of {{count}} transaction",
+      "other": "Showing {{first}}–{{last}} of {{count}} transactions"
+    }
+  },
+  "drawer": {
+    "titleEdit": "Edit transaction",
+    "titleAdd": "Add transaction",
+    "needsConfirmation": "Needs confirmation",
+    "subtitleAdd": "Record a new income or expense.",
+    "closeEditor": "Close transaction editor",
+    "smartSuggestion": "Smart suggestion",
+    "predictedAs": "We classified this as {{category}} ({{pct}}).",
+    "alreadyCategorized": "Already categorized as {{category}}.",
+    "amountAndType": "Amount & type",
+    "typeGroup": "Transaction type",
+    "expense": "Expense",
+    "income": "Income",
+    "amount": "Amount",
+    "description": "Description",
+    "category": "Category",
+    "date": "Date",
+    "saveCorrection": "Save correction",
+    "saveChanges": "Save changes",
+    "confirmAndLearn": "Confirm & learn",
+    "error": {
+      "amount": "Enter an amount greater than zero.",
+      "description": "Enter a description.",
+      "save": "Could not save the transaction."
+    }
+  },
+  "review": {
+    "title": "Review queue",
+    "subtitle": "The model predicts a category for these transactions. Confirm its guess, or pick the right category. Your choice becomes training data for the next model.",
+    "prediction": "Prediction",
+    "pickCategory": "Pick a category",
+    "saveCorrection": "Save correction",
+    "confirm": "Confirm",
+    "saveError": "Could not save the category.",
+    "empty": {
+      "title": "Queue is empty",
+      "body": "Every category prediction has been confirmed or corrected. New transactions will appear here automatically."
+    },
+    "pendingTitle": "Awaiting review",
+    "count": {
+      "one": "{{count}} transaction",
+      "other": "{{count}} transactions"
+    },
+    "page": "Page {{page}} of {{pageCount}}"
+  },
+  "forecast": {
+    "title": "Forecast",
+    "subtitle": "Next month's total spending, with a low and a high scenario. It uses completed months only, and ignores categories.",
+    "recalculate": "Recalculate",
+    "expectedTotal": "Expected total spending",
+    "historyUsed": "History used",
+    "months": {
+      "one": "{{count}} month",
+      "other": "{{count}} months"
+    },
+    "since": "Since",
+    "rangeBasedOn": "Range based on",
+    "scenariosAria": "Forecast scenarios",
+    "optimistic": "Optimistic",
+    "optimisticHint": "If spending comes in low",
+    "baseline": "Baseline",
+    "baselineHint": "Most likely, from the best model",
+    "conservative": "Conservative",
+    "conservativeHint": "If spending comes in high",
+    "warningAria": "Forecast warning",
+    "notEnough": "Not enough history yet",
+    "method": {
+      "empirical_quantile": "Observed forecast errors",
+      "t_approximation": "t-distribution estimate"
+    }
+  },
+  "forecastBar": {
+    "aria": "Next month forecast",
+    "label": "{{month}} forecast",
+    "range": "{{optimistic}} to {{conservative}}",
+    "details": "Forecast details"
+  },
+  "backtest": {
+    "title": "Why this model",
+    "subtitle": {
+      "one": "Each model was tested by predicting every past month from the months before it ({{count}} prediction). The lowest average error (MAE) is used for the forecast.",
+      "other": "Each model was tested by predicting every past month from the months before it ({{count}} predictions). The lowest average error (MAE) is used for the forecast."
+    },
+    "model": "Model",
+    "selected": "Selected",
+    "zeroMonthsSkipped": {
+      "one": "({{count}} zero month skipped)",
+      "other": "({{count}} zero months skipped)"
+    },
+    "names": {
+      "naive": "Naive (same as last month)",
+      "ma3": "3-month average",
+      "ses": "Exponential smoothing"
+    }
+  },
+  "model": {
+    "title": "Model evaluation",
+    "subtitle": "How well the category classifier does on transactions it was not trained on.",
+    "active": "Active",
+    "trainedAt": "Trained {{date}}",
+    "labelled": "Labelled transactions",
+    "trainTest": "Training / test",
+    "seed": "Random seed",
+    "headlineAria": "Headline metrics",
+    "macroF1": "Macro F1 (headline)",
+    "macroF1Hint": "Average over categories, so small ones count as much as big ones",
+    "accuracy": "Accuracy",
+    "accuracyHint": "Share of test transactions right",
+    "weightedF1": "Weighted F1",
+    "weightedF1Hint": "Like macro F1, but weighted by category size",
+    "warningsAria": "Warnings",
+    "noModel": {
+      "title": "No classifier trained yet",
+      "body": "The app works without one. To train the first classifier, confirm or categorise some transactions, then run this in the backend folder:"
+    },
+    "algorithms": {
+      "logreg_tfidf": "Logistic regression + TF-IDF",
+      "complement_nb": "Complement Naive Bayes + TF-IDF"
+    }
+  },
+  "perClass": {
+    "title": "Per-category results",
+    "subtitle": "Precision, recall and F1 on the held-out test set",
+    "category": "Category",
+    "precision": "Precision",
+    "recall": "Recall",
+    "f1": "F1",
+    "support": "Support"
+  },
+  "confusion": {
+    "title": "Confusion matrix",
+    "subtitle": "Rows are the true category, columns what the model predicted. A strong diagonal means few mistakes.",
+    "caption": "Confusion matrix of true versus predicted category",
+    "corner": "True \\ Predicted"
+  },
+  "reliability": {
+    "low": "Low reliability",
+    "medium": "Medium reliability",
+    "high": "High reliability"
+  },
+  "topbar": {
+    "noPending": "Nothing to review",
+    "pending": {
+      "one": "{{count}} transaction to review",
+      "other": "{{count}} transactions to review"
+    },
+    "searchLabel": "Search transactions",
+    "searchPlaceholder": "Search transactions…",
+    "filters": "Adjust filters"
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Choose how the app looks and reads.",
+    "language": {
+      "section": "Language",
+      "description": "This changes every label, date and number across the app. The currency stays IDR.",
+      "label": "Language",
+      "options": {
+        "en": "English",
+        "id": "Indonesian"
+      }
+    }
+  }
+}
