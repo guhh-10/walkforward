@@ -16,7 +16,7 @@ TEXTS = [
     "market fruit",
     "monthly salary",
     "payroll deposit",
-    "gaji bulanan",
+    "salary deposit",
     "salary payment",
 ]
 # Labels are plain ids: 1 = transport, 2 = groceries, 3 = salary.

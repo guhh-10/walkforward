@@ -191,15 +191,15 @@ def test_train_and_evaluate_with_real_pipelines() -> None:
             "alfamart snacks",
             "supermarket",
             "market fruit",
-            "belanja",
+            "groceries",
             "fruit",
         ],
         3: [
             "monthly salary",
             "payroll",
-            "gaji bulanan",
+            "salary deposit",
             "salary payment",
-            "gaji",
+            "wage",
             "pay",
         ],
     }

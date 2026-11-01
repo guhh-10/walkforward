@@ -17,7 +17,7 @@ EXAMPLES: dict[tuple[str, str], tuple[int, list[str]]] = {
             "Indomaret groceries",
             "Alfamart snacks",
             "Superindo vegetables",
-            "Pasar Minggu fruit",
+            "Weekend market fruit",
             "Hypermart weekly shop",
             "Farmers market eggs",
             "Indomaret mineral water",
@@ -27,14 +27,14 @@ EXAMPLES: dict[tuple[str, str], tuple[int, list[str]]] = {
     ("expense", "Dining/Coffee"): (
         75_000,
         [
-            "Kopi Kenangan latte",
+            "Neighborhood coffee latte",
             "Starbucks coffee",
-            "Warung makan lunch",
-            "Bakmi GM dinner",
-            "Sate Khas Senayan",
-            "Janji Jiwa coffee",
+            "Cafe lunch",
+            "Noodle house dinner",
+            "Satay house dinner",
+            "Local coffee bar",
             "McDonalds meal",
-            "Nasi goreng delivery",
+            "Fried rice delivery",
         ],
     ),
     ("expense", "Transportation"): (
@@ -105,7 +105,7 @@ EXAMPLES: dict[tuple[str, str], tuple[int, list[str]]] = {
     ("expense", "Shopping"): (
         260_000,
         [
-            "Tokopedia order shoes",
+            "Marketplace order shoes",
             "Shopee phone case",
             "Uniqlo shirt",
             "Zalora jacket",
@@ -120,7 +120,7 @@ EXAMPLES: dict[tuple[str, str], tuple[int, list[str]]] = {
         [
             "Monthly salary",
             "Salary payment company",
-            "Gaji bulanan",
+            "Monthly wage",
             "Payroll deposit",
             "Year end bonus",
             "Overtime pay",

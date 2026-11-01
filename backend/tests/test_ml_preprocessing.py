@@ -9,7 +9,7 @@ from app.ml.preprocessing import clean_text
         ("  Indomaret   GROCERIES  ", "indomaret groceries"),
         ("Dining/Coffee", "dining coffee"),
         ("7-Eleven 24/7", "eleven"),  # pure-numeric tokens are dropped
-        ("kopi_kenangan #12", "kopi kenangan"),
+        ("coffee_shop #12", "coffee shop"),
         ("Order A1 5000", "order a1"),  # alphanumeric tokens survive
         ("   ", ""),
         ("12345 67890", ""),

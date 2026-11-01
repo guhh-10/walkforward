@@ -15,7 +15,7 @@ def payload(cat: CategoryIds, **over: Any) -> dict[str, Any]:
         "amount": 12.5,
         "type": "expense",
         "date": "2026-10-01",
-        "description": "Lunch at warung",
+        "description": "Lunch at the cafe",
         "category_id": cat["expense", "Groceries"],
     }
     body.update(over)
