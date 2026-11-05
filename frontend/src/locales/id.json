@@ -254,7 +254,8 @@
     "names": {
       "naive": "Naif (sama seperti bulan lalu)",
       "ma3": "Rata-rata 3 bulan",
-      "ses": "Penghalusan eksponensial"
+      "ses": "Penghalusan eksponensial",
+      "arima": "ARIMA (1,1,1)"
     }
   },
   "model": {

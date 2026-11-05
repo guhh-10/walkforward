@@ -254,7 +254,8 @@
     "names": {
       "naive": "Naive (same as last month)",
       "ma3": "3-month average",
-      "ses": "Exponential smoothing"
+      "ses": "Exponential smoothing",
+      "arima": "ARIMA (1,1,1)"
     }
   },
   "model": {
