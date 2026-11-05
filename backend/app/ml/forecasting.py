@@ -5,6 +5,7 @@ field is read at any point, so classifier errors cannot reach the forecast.
 """
 
 import datetime as dt
+import math
 import statistics
 import warnings
 from collections.abc import Callable, Mapping, Sequence
@@ -13,6 +14,7 @@ from typing import Any, cast
 
 import numpy as np
 import numpy.typing as npt
+from statsmodels.tsa.arima.model import ARIMA
 from statsmodels.tsa.holtwinters import SimpleExpSmoothing
 
 from app.ml.months import month_of, month_range
@@ -20,6 +22,11 @@ from app.ml.months import month_of, month_range
 # A forecaster maps the history observed so far to a one-step-ahead forecast.
 # It must be stateless: the backtest harness calls it once per origin.
 Forecaster = Callable[[Sequence[float]], float]
+
+SES_MIN_MONTHS = 6
+ARIMA_MIN_MONTHS = 12  # the candidate joins once the series is this long
+ARIMA_MIN_TRAIN = 8  # shorter backtest histories fall back to SES
+ARIMA_ORDER = (1, 1, 1)
 
 
 @dataclass(frozen=True)
@@ -109,12 +116,44 @@ def simple_exp_smoothing(history: Sequence[float]) -> float:
 
 
 # ---------- the fixed core candidate set ----------
-SES_MIN_MONTHS = 6
-
-
 def candidate_models(n_months: int) -> dict[str, Forecaster]:
-    """Naive and a 3-month moving average always; SES once there are enough months."""
+    """Naive and MA3 always; SES from 6 months; ARIMA from 12."""
     models: dict[str, Forecaster] = {"naive": naive, "ma3": moving_average(3)}
     if n_months >= SES_MIN_MONTHS:
         models["ses"] = simple_exp_smoothing
+    if n_months >= ARIMA_MIN_MONTHS:
+        models["arima"] = arima
     return models
+
+
+def _arima_fallback(history: Sequence[float]) -> float:
+    # The warning text is constant, so walk_forward de-duplicates it into one note.
+    warnings.warn(
+        "ARIMA could not be fitted on part of the history; "
+        "exponential smoothing was used for those months.",
+        RuntimeWarning,
+        stacklevel=3,
+    )
+    return simple_exp_smoothing(history)
+
+
+def arima(history: Sequence[float]) -> float:
+    """One-step forecast from ARIMA(1,1,1) fitted with statsmodels.
+
+    Falls back to simple exponential smoothing when the history is too short
+    to fit, the fit fails, or the forecast is not finite (e.g. an all-zero
+    history). Convergence warnings propagate so the backtest report records them.
+    """
+    if not history:
+        raise ValueError("ARIMA needs at least one observation")
+    if len(history) < ARIMA_MIN_TRAIN:
+        return _arima_fallback(history)
+    try:
+        model: Any = ARIMA(
+            np.asarray(history, dtype=float), order=ARIMA_ORDER, trend="n"
+        )
+        forecast = cast(npt.NDArray[np.float64], model.fit().forecast(1))
+        value = float(forecast[0])
+    except (ValueError, np.linalg.LinAlgError):
+        return _arima_fallback(history)
+    return value if math.isfinite(value) else _arima_fallback(history)

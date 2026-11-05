@@ -1,8 +1,11 @@
+import math
 import random
+import warnings
 
 import pytest
 from app.ml.backtesting import select_best, walk_forward
 from app.ml.forecasting import (
+    arima,
     candidate_models,
     moving_average,
     naive,
@@ -58,11 +61,40 @@ def test_ses_is_deterministic() -> None:
     assert simple_exp_smoothing(series) == simple_exp_smoothing(series)
 
 
+def test_arima_is_finite_and_deterministic() -> None:
+    series = noisy_level(24)
+    first = arima(series)
+    assert math.isfinite(first)
+    assert first == arima(series)
+
+
+def test_arima_falls_back_to_ses_on_short_history() -> None:
+    short = [100.0, 120.0, 90.0, 110.0]
+    with pytest.warns(RuntimeWarning, match="exponential smoothing"):
+        assert arima(short) == pytest.approx(simple_exp_smoothing(short))
+    with pytest.raises(ValueError):
+        arima([])
+
+
+def test_arima_survives_a_constant_or_zero_history() -> None:
+    for series in ([0.0] * 14, [500.0] * 14):
+        with warnings.catch_warnings():
+            warnings.simplefilter("ignore")
+            assert math.isfinite(arima(series))
+
+
+def test_arima_runs_in_the_backtest() -> None:
+    report = walk_forward(noisy_level(18), {"arima": arima}, min_train=1, min_origins=2)
+    assert report.models["arima"].metrics.mae >= 0
+
+
 # ---------- candidate set ----------
 def test_candidate_set_depends_on_history_length() -> None:
     assert list(candidate_models(3)) == ["naive", "ma3"]
     assert list(candidate_models(5)) == ["naive", "ma3"]
     assert list(candidate_models(6)) == ["naive", "ma3", "ses"]
+    assert list(candidate_models(11)) == ["naive", "ma3", "ses"]
+    assert list(candidate_models(12)) == ["naive", "ma3", "ses", "arima"]
 
 
 # ---------- behaviour on synthetic data ----------

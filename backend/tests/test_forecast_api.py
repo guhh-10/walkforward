@@ -95,7 +95,7 @@ def test_six_or_more_months_add_ses_and_name_the_selected_model(
 ) -> None:
     seed_months(client, cat, 12)
     body = forecast(client).json()
-    assert set(body["backtest"]["per_model"]) == {"naive", "ma3", "ses"}
+    assert set(body["backtest"]["per_model"]) == {"naive", "ma3", "ses", "arima"}
     assert body["selected_model"] in body["backtest"]["per_model"]
     assert body["history_months"] == 12
     assert body["history_start"] == month_of(month_start(12))

@@ -128,7 +128,7 @@ def test_records_to_a_reviewed_forecast(
     body = forecast.json()
     assert 0 <= body["optimistic"] <= body["baseline"] <= body["conservative"]
     assert body["selected_model"] in body["backtest"]["per_model"]
-    assert set(body["backtest"]["per_model"]) == {"naive", "ma3", "ses"}
+    assert set(body["backtest"]["per_model"]) == {"naive", "ma3", "ses", "arima"}
     assert body["target_month"] == next_month(month_of(dt.date.today()))
     assert body["history_months"] == 12
     assert body["reliability"] == "medium"
