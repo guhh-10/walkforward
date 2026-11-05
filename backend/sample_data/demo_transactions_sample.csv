@@ -1,0 +1,2241 @@
+date,type,category,description,amount
+2023-11-01,expense,Groceries,sayur dan lauk di Pasar Minggu,80500
+2023-11-03,expense,Housing,KARTU DEBIT BU RATNA 9205,1800000
+2023-11-03,expense,Subscriptions,QRIS SPOTIFY PREMIUM JKT,55000
+2023-11-03,expense,Transportation,QRIS PARKIR BANDUNG,5000
+2023-11-04,expense,Entertainment,tiket nonton di CGV,104500
+2023-11-07,expense,Transportation,Maxim #5207,49500
+2023-11-08,expense,Subscriptions,Netflix subscription #9186,186000
+2023-11-08,expense,Transportation,QRIS KRL COMMUTERLINE JKT,73000
+2023-11-09,expense,Dining/Coffee,Janji Jiwa es kopi,22000
+2023-11-09,expense,Entertainment,XXI #7591,70000
+2023-11-09,expense,Groceries,KARTU DEBIT INDOMARET 1779,78500
+2023-11-09,expense,Transportation,LINKAJA Grab,57500
+2023-11-11,expense,Dining/Coffee,soto ayam di Bakso Pak Kumis,26000
+2023-11-11,expense,Other,KARTU DEBIT TEMAN 4391,245000
+2023-11-11,expense,Shopping,Shopee order case HP,672500
+2023-11-11,expense,Shopping,Tokopedia #5056,575500
+2023-11-13,expense,Dining/Coffee,KARTU DEBIT JANJI JIWA 5413,20000
+2023-11-14,expense,Dining/Coffee,Bakso Pak Kumis #6352,34500
+2023-11-15,expense,Subscriptions,iCloud storage #1797,15000
+2023-11-15,expense,Transportation,Grab GrabBike,88500
+2023-11-15,expense,Transportation,top up e-money di KRL Commuterline,161500
+2023-11-16,expense,Dining/Coffee,QRIS JANJI JIWA BSD,18000
+2023-11-16,expense,Transportation,Gojek GoRide,28000
+2023-11-16,expense,Transportation,taksi online di Maxim,14000
+2023-11-17,expense,Dining/Coffee,GoFood makan malam di Gojek,77000
+2023-11-17,expense,Education,QRIS FOTOKOPI JKT,21500
+2023-11-18,expense,Dining/Coffee,DANA Mie Gacoan,49500
+2023-11-18,expense,Dining/Coffee,nasi telur di Warteg Bahari,23000
+2023-11-18,expense,Groceries,Transfer 2753,95500
+2023-11-18,expense,Utilities,PLN token listrik,201000
+2023-11-18,income,Freelance,Pembayaran proyek desain logo,2600000
+2023-11-19,expense,Dining/Coffee,Grab pesan makan siang,96000
+2023-11-19,expense,Groceries,beras 5kg di Alfamidi,121500
+2023-11-19,expense,Healthcare,scaling gigi di Dokter Gigi,434000
+2023-11-19,expense,Shopping,QRIS TOKOPEDIA BSD,571000
+2023-11-19,expense,Transportation,pulang kantor di Gojek,39000
+2023-11-21,expense,Dining/Coffee,KARTU DEBIT GRAB 2387,69500
+2023-11-22,expense,Dining/Coffee,es kopi di Kopi Kenangan,24000
+2023-11-22,expense,Entertainment,QRIS CGV BSD,78500
+2023-11-22,expense,Transportation,QRIS GOJEK DEPOK,36000
+2023-11-23,expense,Dining/Coffee,KARTU DEBIT MCDONALDS 2903,83000
+2023-11-23,expense,Other,KARTU DEBIT BIAYA ADMIN 5717,6000
+2023-11-24,expense,Dining/Coffee,DANA KFC,53000
+2023-11-24,expense,Dining/Coffee,Mie Gacoan #6030,42000
+2023-11-25,expense,Groceries,Indomaret belanja harian,88500
+2023-11-25,income,Salary,Monthly salary,7500000
+2023-11-26,expense,Dining/Coffee,Ayam Geprek #8885,25000
+2023-11-26,expense,Other,Ibu kirim uang bulanan,695000
+2023-11-26,expense,Transportation,SPBU Pertamina Pertalite,81500
+2023-11-27,expense,Dining/Coffee,es kopi di Kopi Kenangan,20500
+2023-11-28,expense,Transportation,Gojek GoRide,23500
+2023-11-28,expense,Utilities,paket data di Telkomsel,87500
+2023-11-29,expense,Other,QRIS MASJID JKT,185000
+2023-11-29,income,Freelance,Honor narasumber,2750000
+2023-11-30,expense,Utilities,KARTU DEBIT TELKOMSEL 4773,112500
+2023-12-01,expense,Groceries,QRIS PASAR MINGGU BANDUNG,45000
+2023-12-02,expense,Groceries,KARTU DEBIT ALFAMART 5962,79500
+2023-12-02,expense,Housing,QRIS BU RATNA BOGOR,1800000
+2023-12-02,expense,Transportation,QRIS GRAB BANDUNG,42500
+2023-12-03,expense,Subscriptions,Spotify Premium #4758,55000
+2023-12-04,expense,Shopping,KARTU DEBIT SHOPEE 3238,365500
+2023-12-05,expense,Dining/Coffee,GOPAY Gojek,49500
+2023-12-05,expense,Other,QRIS BIAYA ADMIN BANDUNG,3500
+2023-12-05,expense,Transportation,Grab GrabBike,74000
+2023-12-06,expense,Dining/Coffee,QRIS SHOPEEFOOD JKT,73000
+2023-12-07,expense,Education,KARTU DEBIT GRAMEDIA 8104,93500
+2023-12-07,expense,Groceries,OVO Alfamart,138000
+2023-12-08,expense,Groceries,belanja bulanan di Hypermart,388500
+2023-12-08,expense,Subscriptions,Netflix subscription #5682,186000
+2023-12-09,expense,Dining/Coffee,Ayam Geprek #127,28500
+2023-12-10,expense,Dining/Coffee,QRIS GOJEK BOGOR,71500
+2023-12-10,expense,Entertainment,Belanja,140500
+2023-12-10,expense,Shopping,KARTU DEBIT ZALORA 5052,277500
+2023-12-10,expense,Transportation,GoCar ke kantor di Gojek,39500
+2023-12-10,income,Freelance,Ngajar privat,3000000
+2023-12-10,income,Investment,Dividen BBCA,245000
+2023-12-11,expense,Dining/Coffee,McDonalds paket hemat,75500
+2023-12-11,expense,Transportation,pulang kantor di Gojek,31500
+2023-12-12,expense,Groceries,OVO Superindo,311000
+2023-12-12,expense,Shopping,KARTU DEBIT SHOPEE 9166,285000
+2023-12-12,expense,Shopping,kaos di Shopee,450500
+2023-12-13,expense,Dining/Coffee,QRIS WARUNG PADANG BEKASI,48000
+2023-12-13,expense,Transportation,KARTU DEBIT GOJEK 8918,52000
+2023-12-14,expense,Transportation,GoCar ke kantor di Gojek,24500
+2023-12-14,expense,Utilities,pulsa di Telkomsel,134500
+2023-12-15,expense,Dining/Coffee,nasi rendang di Warung Padang,47500
+2023-12-15,expense,Subscriptions,iCloud storage #4236,15000
+2023-12-15,expense,Transportation,Gojek #4658,31500
+2023-12-16,expense,Entertainment,beli game di Steam,130500
+2023-12-16,expense,Healthcare,DANA Kimia Farma,63500
+2023-12-17,expense,Dining/Coffee,LINKAJA Warung Padang,60500
+2023-12-17,expense,Dining/Coffee,nasi telur di Warteg Bahari,28000
+2023-12-17,expense,Dining/Coffee,pesan makanan di ShopeeFood,67500
+2023-12-19,expense,Shopping,Shopee #9877,530000
+2023-12-20,expense,Transportation,QRIS GOJEK BOGOR,38000
+2023-12-21,expense,Dining/Coffee,Fore Coffee latte,33500
+2023-12-21,expense,Dining/Coffee,Mie Gacoan mie dan es teh,49000
+2023-12-21,expense,Transportation,pulang kantor di Gojek,21000
+2023-12-21,expense,Utilities,LINKAJA Telkomsel,81000
+2023-12-22,expense,Groceries,sabun dan shampo di Indomaret,72000
+2023-12-22,expense,Transportation,QRIS 6216,71500
+2023-12-22,expense,Utilities,Telkomsel pulsa,86000
+2023-12-23,expense,Dining/Coffee,Pembayaran,18000
+2023-12-23,expense,Utilities,token listrik di PLN,192500
+2023-12-24,expense,Dining/Coffee,Warteg Bahari nasi telur,39000
+2023-12-24,expense,Dining/Coffee,mie dan es teh di Mie Gacoan,61000
+2023-12-24,expense,Entertainment,XXI nonton film,77000
+2023-12-25,income,Salary,Payroll deposit,7500000
+2023-12-26,expense,Dining/Coffee,Warteg Bahari nasi telur,27000
+2023-12-26,expense,Other,QRIS IBU BOGOR,560000
+2023-12-27,expense,Transportation,Gojek GoRide,17000
+2023-12-27,expense,Transportation,Grab #8937,32000
+2023-12-28,expense,Transportation,TransJakarta #7914,122500
+2023-12-28,expense,Utilities,token listrik di PLN,144500
+2023-12-29,expense,Dining/Coffee,Warung Padang nasi padang,46500
+2023-12-29,expense,Transportation,SPBU Pertamina Pertalite,70500
+2023-12-30,expense,Dining/Coffee,nasi padang di Warung Padang,44500
+2023-12-31,expense,Transportation,Gojek pulang kantor,28000
+2023-12-31,expense,Transportation,ojek online di Maxim,40000
+2024-01-02,expense,Housing,Bu Ratna #4937,1800000
+2024-01-02,expense,Other,kado ulang tahun teman di Toko Kado,190000
+2024-01-02,expense,Transportation,ke stasiun di Grab,36500
+2024-01-03,expense,Subscriptions,Spotify Premium #6564,55000
+2024-01-04,expense,Dining/Coffee,Warteg Bahari makan malam,32500
+2024-01-04,expense,Transportation,saldo tol di E-toll,190000
+2024-01-05,expense,Dining/Coffee,makan malam di Warteg Bahari,34500
+2024-01-05,expense,Transportation,KARTU DEBIT PARKIR 5646,5000
+2024-01-06,expense,Utilities,Gas LPG #4045,41500
+2024-01-07,expense,Dining/Coffee,Misc payment,38500
+2024-01-08,expense,Dining/Coffee,QRIS WARUNG PADANG JKT,53000
+2024-01-08,expense,Subscriptions,Netflix subscription #2124,186000
+2024-01-08,expense,Transportation,QRIS PARKIR BANDUNG,10000
+2024-01-09,expense,Entertainment,GOPAY Shopee,118500
+2024-01-09,expense,Groceries,QRIS SUPERINDO BSD,277500
+2024-01-10,expense,Groceries,minyak goreng di Alfamart,121500
+2024-01-10,expense,Transportation,pulang kantor di Gojek,51500
+2024-01-10,expense,Utilities,OVO Iuran RT,76000
+2024-01-12,expense,Transportation,Gojek GoRide,33000
+2024-01-12,expense,Transportation,Grab #6280,50500
+2024-01-13,expense,Dining/Coffee,McDonalds paket hemat,74500
+2024-01-14,expense,Groceries,telur dan mie instan di Indomaret,101000
+2024-01-15,expense,Dining/Coffee,QRIS WARUNG PADANG BOGOR,39000
+2024-01-15,expense,Subscriptions,iCloud storage #4395,15000
+2024-01-15,expense,Transportation,Parkir parkir kantor,6000
+2024-01-15,expense,Utilities,beli token PLN di PLN,178000
+2024-01-16,expense,Dining/Coffee,Bakso Pak Kumis #4657,33500
+2024-01-20,expense,Education,print dan jilid di Fotokopi,42000
+2024-01-20,expense,Other,Biaya admin #9298,3500
+2024-01-22,expense,Entertainment,GOPAY Mobile Legends,174500
+2024-01-22,expense,Healthcare,Apotek K24 #8238,101000
+2024-01-23,expense,Transportation,KARTU DEBIT PARKIR 3926,6500
+2024-01-24,expense,Dining/Coffee,pesan makan siang di Grab,64000
+2024-01-24,expense,Entertainment,Steam game sale,93500
+2024-01-24,expense,Groceries,Alfamart deterjen,139500
+2024-01-24,expense,Transportation,OVO Gojek,36000
+2024-01-25,expense,Dining/Coffee,SHOPEEPAY Warteg Bahari,24500
+2024-01-25,income,Salary,Payroll deposit,7950000
+2024-01-26,expense,Dining/Coffee,paket hemat di McDonalds,52500
+2024-01-26,expense,Entertainment,CGV #8797,76500
+2024-01-26,expense,Groceries,Transfer 6189,111500
+2024-01-27,expense,Dining/Coffee,Warung Padang nasi padang,38000
+2024-01-27,expense,Other,ATM BCA tarik tunai,520000
+2024-01-28,expense,Dining/Coffee,QRIS GRAB BANDUNG,48500
+2024-01-28,expense,Dining/Coffee,paket hemat di McDonalds,63500
+2024-01-28,expense,Other,kirim uang bulanan di Ibu,775000
+2024-01-28,expense,Transportation,KARTU DEBIT KRL COMMUTERLINE 5288,101500
+2024-01-28,expense,Transportation,QRIS SPBU PERTAMINA BSD,90500
+2024-01-28,expense,Utilities,Iuran RT iuran kebersihan dan keamanan,71500
+2024-01-29,expense,Utilities,Gas LPG #1310,47000
+2024-01-30,expense,Dining/Coffee,Janji Jiwa es kopi,25000
+2024-01-30,expense,Groceries,sayur dan buah di Superindo,193500
+2024-01-31,expense,Dining/Coffee,QRIS KFC JKT,53500
+2024-01-31,expense,Shopping,kaos di Shopee,187500
+2024-01-31,income,Freelance,Honor narasumber,2250000
+2024-02-01,expense,Dining/Coffee,Ayam Geprek makan siang,28000
+2024-02-01,expense,Transportation,Gojek GoCar ke kantor,37000
+2024-02-01,expense,Transportation,ojek online di Maxim,23500
+2024-02-02,expense,Groceries,Belanja,251000
+2024-02-03,expense,Dining/Coffee,es kopi di Janji Jiwa,22000
+2024-02-03,expense,Housing,Bu Ratna #5395,1800000
+2024-02-03,expense,Shopping,KARTU DEBIT WATSONS 741,153500
+2024-02-03,expense,Subscriptions,KARTU DEBIT SPOTIFY PREMIUM 6447,55000
+2024-02-03,expense,Transportation,QRIS GOJEK BEKASI,30000
+2024-02-03,expense,Transportation,QRIS KRL COMMUTERLINE TANGERANG,84000
+2024-02-03,expense,Utilities,isi ulang gas di Gas LPG,56500
+2024-02-07,expense,Transportation,GrabBike di Grab,78000
+2024-02-07,expense,Transportation,taksi online di Maxim,22000
+2024-02-08,expense,Dining/Coffee,KARTU DEBIT WARUNG PADANG 6632,36500
+2024-02-08,expense,Subscriptions,DANA Netflix subscription,186000
+2024-02-10,expense,Transportation,LINKAJA MRT Jakarta,34500
+2024-02-11,expense,Dining/Coffee,Warteg Bahari #2600,28500
+2024-02-11,expense,Other,QRIS BIAYA ADMIN BOGOR,6000
+2024-02-12,expense,Entertainment,QRIS CGV BOGOR,94000
+2024-02-12,expense,Transportation,LINKAJA E-toll,141000
+2024-02-12,expense,Utilities,isi ulang gas di Gas LPG,67500
+2024-02-13,expense,Transportation,Grab GrabCar,61500
+2024-02-14,expense,Dining/Coffee,SHOPEEPAY Mie Gacoan,31500
+2024-02-14,expense,Transportation,naik MRT di MRT Jakarta,22500
+2024-02-15,expense,Groceries,Alfamart #6042,92500
+2024-02-15,expense,Subscriptions,iCloud storage #1179,15000
+2024-02-15,expense,Transportation,Grab GrabCar,51000
+2024-02-15,expense,Transportation,OVO Parkir,11000
+2024-02-15,expense,Transportation,QRIS GRAB BEKASI,96500
+2024-02-16,expense,Dining/Coffee,KARTU DEBIT KOPI KENANGAN 1868,33500
+2024-02-17,expense,Shopping,Watsons #6062,156000
+2024-02-17,expense,Transportation,GOPAY MRT Jakarta,26000
+2024-02-18,expense,Dining/Coffee,Gojek pesan makanan,47500
+2024-02-18,expense,Dining/Coffee,McDonalds makan malam,69500
+2024-02-19,expense,Entertainment,QRIS XXI BANDUNG,77500
+2024-02-19,expense,Transportation,TransJakarta isi saldo kartu,93000
+2024-02-19,expense,Utilities,QRIS TELKOMSEL TANGERANG,111000
+2024-02-20,expense,Dining/Coffee,Mie Gacoan #7604,29500
+2024-02-20,expense,Dining/Coffee,bakso di Bakso Pak Kumis,21000
+2024-02-20,expense,Entertainment,tiket nonton di CGV,74000
+2024-02-20,expense,Transportation,KARTU DEBIT PARKIR 2649,5000
+2024-02-20,expense,Utilities,QRIS PLN BANDUNG,135500
+2024-02-21,expense,Groceries,buah di Pasar Minggu,39000
+2024-02-21,expense,Healthcare,Apotek K24 vitamin,62500
+2024-02-21,expense,Other,QRIS ATM BCA BSD,730000
+2024-02-22,expense,Dining/Coffee,OVO Starbucks,94500
+2024-02-24,expense,Transportation,Parkir parkir kantor,4500
+2024-02-25,expense,Groceries,DANA Indomaret,113000
+2024-02-25,income,Salary,Transfer gaji PT Maju Jaya,7950000
+2024-02-27,expense,Dining/Coffee,KARTU DEBIT KOPI KENANGAN 1682,22000
+2024-02-27,expense,Transportation,parkir mall di Parkir,9000
+2024-02-28,expense,Groceries,QRIS HAPPYFRESH TANGERANG,260500
+2024-02-28,expense,Other,Belanja,555000
+2024-02-29,expense,Dining/Coffee,nasi padang di Warung Padang,30000
+2024-02-29,expense,Groceries,deterjen di Alfamart,179500
+2024-03-01,expense,Dining/Coffee,LINKAJA Warung Padang,55500
+2024-03-01,expense,Dining/Coffee,makan siang di Warteg Bahari,27500
+2024-03-01,income,Investment,Dividen BBCA,90000
+2024-03-02,expense,Transportation,Parkir parkir mall,7000
+2024-03-02,expense,Transportation,QRIS SPBU PERTAMINA DEPOK,58500
+2024-03-03,expense,Housing,KARTU DEBIT BU RATNA 2029,1800000
+2024-03-03,expense,Subscriptions,Spotify Premium #5294,55000
+2024-03-06,expense,Transportation,tiket MRT di MRT Jakarta,35500
+2024-03-07,expense,Dining/Coffee,QRIS JANJI JIWA JKT,30500
+2024-03-07,expense,Entertainment,CGV tiket nonton,91500
+2024-03-08,expense,Dining/Coffee,Ayam Geprek #1502,38500
+2024-03-08,expense,Subscriptions,QRIS NETFLIX SUBSCRIPTION TANGERANG,186000
+2024-03-08,expense,Utilities,QRIS XL BEKASI,109500
+2024-03-10,expense,Other,Biaya admin transfer,5500
+2024-03-10,expense,Transportation,top up kartu di KRL Commuterline,104000
+2024-03-12,expense,Subscriptions,LINKAJA YouTube Premium,59000
+2024-03-12,expense,Transportation,KARTU DEBIT GOJEK 2968,39000
+2024-03-12,expense,Transportation,QRIS TRANSJAKARTA DEPOK,91000
+2024-03-12,expense,Utilities,Gas LPG isi ulang gas,50000
+2024-03-13,expense,Transportation,pulang kantor di Gojek,65500
+2024-03-14,expense,Dining/Coffee,Grab #3962,54500
+2024-03-14,expense,Dining/Coffee,latte di Kopi Kenangan,34500
+2024-03-14,expense,Groceries,sayur dan buah di Superindo,290000
+2024-03-14,expense,Transportation,Grab GrabBike,66500
+2024-03-15,expense,Dining/Coffee,ShopeeFood ayam bakar,85500
+2024-03-15,expense,Subscriptions,iCloud storage #3081,15000
+2024-03-15,expense,Utilities,PLN token listrik,192500
+2024-03-16,expense,Education,POS 6349,623000
+2024-03-16,expense,Shopping,celana di Uniqlo,716000
+2024-03-16,expense,Transportation,ke stasiun di Grab,52500
+2024-03-17,expense,Dining/Coffee,Kopi Kenangan latte,33000
+2024-03-18,expense,Dining/Coffee,KARTU DEBIT GRAB 4770,120000
+2024-03-18,expense,Shopping,Erigo hoodie,388500
+2024-03-20,expense,Dining/Coffee,Grab GrabFood,85500
+2024-03-20,expense,Dining/Coffee,Grab GrabFood,86000
+2024-03-20,expense,Dining/Coffee,ayam bakar di ShopeeFood,61000
+2024-03-20,expense,Groceries,Superindo sayur dan buah,384500
+2024-03-20,expense,Groceries,buah di Pasar Minggu,50000
+2024-03-20,expense,Other,infaq di Masjid,115000
+2024-03-21,expense,Dining/Coffee,nasi rendang di Warung Padang,42000
+2024-03-21,expense,Other,QRIS MASJID BSD,190000
+2024-03-22,expense,Other,Pembayaran,205000
+2024-03-22,expense,Transportation,Gojek GoCar ke kantor,31000
+2024-03-23,expense,Transportation,KARTU DEBIT GRAB 2309,59000
+2024-03-24,expense,Transportation,Bayar,43000
+2024-03-25,income,Salary,Gaji bulan Maret,7950000
+2024-03-26,expense,Dining/Coffee,ShopeeFood #6126,69000
+2024-03-26,expense,Entertainment,jalan-jalan akhir pekan di Ancol,266000
+2024-03-26,expense,Groceries,QRIS ALFAMART JKT,65000
+2024-03-27,expense,Other,kirim uang bulanan di Ibu,600000
+2024-03-27,income,Salary,THR Lebaran,7950000
+2024-03-29,expense,Dining/Coffee,DANA Warteg Bahari,30500
+2024-03-29,expense,Entertainment,XXI tiket bioskop,66500
+2024-03-29,expense,Transportation,Grab #6434,54500
+2024-03-30,expense,Dining/Coffee,KARTU DEBIT KOPI KENANGAN 2373,38500
+2024-03-31,expense,Groceries,snack dan minuman di Indomaret,171000
+2024-03-31,expense,Other,tarik tunai di ATM BCA,565000
+2024-04-01,expense,Other,QRIS TEMAN BEKASI,240000
+2024-04-02,expense,Dining/Coffee,Kopi Kenangan kopi susu,31000
+2024-04-02,expense,Groceries,Indomaret #6950,92000
+2024-04-02,expense,Housing,bayar kos bulan April di Bu Ratna,1800000
+2024-04-02,expense,Transportation,Parkir #8216,14500
+2024-04-02,income,Other,Refund Tokopedia,185000
+2024-04-03,expense,Other,QRIS ATM BCA BSD,715000
+2024-04-03,expense,Subscriptions,Spotify Premium #5149,55000
+2024-04-03,expense,Transportation,Parkir parkir kantor,7500
+2024-04-04,expense,Dining/Coffee,GOPAY Warteg Bahari,40500
+2024-04-04,expense,Entertainment,main bareng teman di Timezone,81500
+2024-04-04,expense,Groceries,Alfamart minyak goreng,88500
+2024-04-04,expense,Other,Pembayaran,50000
+2024-04-05,expense,Transportation,KAI Access tiket kereta mudik,718000
+2024-04-06,expense,Other,QRIS BIAYA ADMIN BANDUNG,5500
+2024-04-07,expense,Dining/Coffee,nasi rendang di Warung Padang,39500
+2024-04-07,expense,Other,OVO BAZNAS,50000
+2024-04-08,expense,Subscriptions,Netflix subscription #4269,186000
+2024-04-08,expense,Transportation,GrabCar di Grab,100500
+2024-04-08,expense,Transportation,tiket MRT di MRT Jakarta,22000
+2024-04-09,expense,Dining/Coffee,Ayam Geprek makan siang,45000
+2024-04-09,expense,Utilities,Bayar,103500
+2024-04-10,expense,Groceries,minyak goreng di Alfamart,105500
+2024-04-10,expense,Other,KARTU DEBIT KELUARGA 6968,530000
+2024-04-11,expense,Dining/Coffee,Starbucks frappuccino,117500
+2024-04-11,expense,Transportation,Gojek pulang kantor,30500
+2024-04-11,expense,Transportation,QRIS MRT JAKARTA JKT,25000
+2024-04-11,expense,Transportation,QRIS PARKIR TANGERANG,7000
+2024-04-12,expense,Subscriptions,YouTube Premium #3670,59000
+2024-04-13,expense,Dining/Coffee,KARTU DEBIT AYAM GEPREK 737,34500
+2024-04-13,expense,Other,Keluarga #4616,845000
+2024-04-13,expense,Utilities,POS 4421,184000
+2024-04-13,expense,Utilities,QRIS PLN DEPOK,144500
+2024-04-14,expense,Dining/Coffee,Gojek pesan makanan,58000
+2024-04-14,expense,Other,Biaya admin transfer,6000
+2024-04-14,expense,Transportation,KAI Access #1662,768500
+2024-04-15,expense,Dining/Coffee,Warteg Bahari #2046,33000
+2024-04-15,expense,Dining/Coffee,makan malam bareng teman di Sushi Tei,237500
+2024-04-15,expense,Dining/Coffee,makan siang di Warteg Bahari,39500
+2024-04-15,expense,Groceries,QRIS INDOMARET DEPOK,106500
+2024-04-15,expense,Subscriptions,KARTU DEBIT ICLOUD STORAGE 7041,15000
+2024-04-15,expense,Transportation,KARTU DEBIT GOJEK 3150,42500
+2024-04-16,expense,Dining/Coffee,makan siang di Mie Gacoan,48500
+2024-04-16,expense,Transportation,Gojek #184,23000
+2024-04-17,expense,Dining/Coffee,Gojek GoFood makan malam,75500
+2024-04-17,expense,Entertainment,tiket bioskop di XXI,72500
+2024-04-17,expense,Shopping,Tokopedia kemeja,446500
+2024-04-18,expense,Transportation,pulang kantor di Gojek,30000
+2024-04-19,expense,Transportation,SHOPEEPAY SPBU Pertamina,100500
+2024-04-20,expense,Dining/Coffee,QRIS WARTEG BAHARI DEPOK,36000
+2024-04-20,expense,Dining/Coffee,QRIS WARTEG BAHARI DEPOK,32500
+2024-04-20,expense,Healthcare,KARTU DEBIT KIMIA FARMA 9098,78500
+2024-04-20,income,Freelance,Pembayaran proyek desain logo,1600000
+2024-04-21,expense,Dining/Coffee,KFC #8032,80000
+2024-04-21,expense,Transportation,GoCar ke kantor di Gojek,58500
+2024-04-22,income,Freelance,Honor narasumber,2700000
+2024-04-23,expense,Dining/Coffee,Kopi Kenangan kopi susu,24000
+2024-04-23,expense,Groceries,KARTU DEBIT ALFAMART 6632,88500
+2024-04-24,expense,Dining/Coffee,KARTU DEBIT MIE GACOAN 2521,46500
+2024-04-24,expense,Transportation,Debit 4811,88000
+2024-04-25,expense,Education,QRIS FOTOKOPI BEKASI,25000
+2024-04-25,expense,Groceries,LINKAJA Superindo,280500
+2024-04-25,income,Salary,Gaji bulan April,7950000
+2024-04-26,expense,Dining/Coffee,nasi telur di Warteg Bahari,41000
+2024-04-27,expense,Groceries,KARTU DEBIT PASAR MINGGU 5223,59500
+2024-04-28,expense,Other,kirim uang bulanan di Ibu,800000
+2024-04-28,expense,Transportation,parkir kantor di Parkir,8500
+2024-04-29,expense,Transportation,GrabCar di Grab,109000
+2024-04-30,expense,Dining/Coffee,KARTU DEBIT STARBUCKS 5904,86500
+2024-04-30,expense,Transportation,QRIS PARKIR DEPOK,7000
+2024-05-01,expense,Utilities,beli token PLN di PLN,224000
+2024-05-02,expense,Housing,bayar kos bulan Mei di Bu Ratna,1800000
+2024-05-03,expense,Dining/Coffee,Kopi Kenangan latte,24000
+2024-05-03,expense,Dining/Coffee,McDonalds paket hemat,69500
+2024-05-03,expense,Other,QRIS MASJID BEKASI,100000
+2024-05-03,expense,Subscriptions,SHOPEEPAY Spotify Premium,55000
+2024-05-03,expense,Transportation,POS 4545,81000
+2024-05-03,expense,Transportation,top up e-money di KRL Commuterline,144000
+2024-05-03,expense,Utilities,paket data di Telkomsel,109000
+2024-05-05,expense,Other,transfer di Biaya admin,3000
+2024-05-06,expense,Utilities,beli token PLN di PLN,161000
+2024-05-07,expense,Dining/Coffee,Fore Coffee americano,30000
+2024-05-07,expense,Entertainment,Steam #5091,133000
+2024-05-08,expense,Dining/Coffee,Ayam Geprek #4372,36000
+2024-05-08,expense,Subscriptions,Netflix subscription #6080,186000
+2024-05-08,expense,Transportation,Grab ke stasiun,42000
+2024-05-09,expense,Transportation,TransJakarta top up e-money,126000
+2024-05-10,expense,Groceries,Indomaret #9793,83000
+2024-05-10,expense,Transportation,TransJakarta top up e-money,106000
+2024-05-11,expense,Dining/Coffee,Gojek #3570,63500
+2024-05-11,expense,Groceries,Pasar Minggu buah,76500
+2024-05-11,expense,Shopping,DANA Tokopedia,211500
+2024-05-11,expense,Shopping,sepatu di Shopee,312000
+2024-05-12,expense,Subscriptions,YouTube Premium #3373,59000
+2024-05-12,income,Freelance,Honor narasumber,2750000
+2024-05-13,expense,Transportation,Gojek pulang kantor,45500
+2024-05-13,expense,Transportation,parkir kantor di Parkir,13500
+2024-05-14,expense,Dining/Coffee,Ayam Geprek makan siang,30000
+2024-05-14,expense,Groceries,QRIS SUPERINDO TANGERANG,254500
+2024-05-14,expense,Transportation,KARTU DEBIT GOJEK 5680,29000
+2024-05-15,expense,Subscriptions,KARTU DEBIT ICLOUD STORAGE 3047,15000
+2024-05-16,expense,Dining/Coffee,SHOPEEPAY Gojek,75000
+2024-05-16,expense,Groceries,KARTU DEBIT HYPERMART 5027,385500
+2024-05-16,expense,Transportation,Grab GrabBike,29000
+2024-05-16,expense,Transportation,QRIS PARKIR BSD,6500
+2024-05-17,expense,Dining/Coffee,Warteg Bahari #1715,33500
+2024-05-18,expense,Dining/Coffee,Unknown merchant,68500
+2024-05-18,expense,Dining/Coffee,kopi susu di Kopi Kenangan,26500
+2024-05-19,expense,Groceries,LINKAJA Alfamidi,144500
+2024-05-19,expense,Transportation,parkir kantor di Parkir,6000
+2024-05-20,expense,Utilities,Telkomsel pulsa,100000
+2024-05-21,expense,Dining/Coffee,Kopi Kenangan latte,30000
+2024-05-23,expense,Transportation,Parkir #4541,12000
+2024-05-24,expense,Dining/Coffee,QRIS WARUNG PADANG TANGERANG,44500
+2024-05-25,expense,Dining/Coffee,Janji Jiwa #3450,22500
+2024-05-25,expense,Dining/Coffee,Mie Gacoan makan siang,36500
+2024-05-25,expense,Groceries,Hypermart #3936,317000
+2024-05-25,income,Salary,Monthly salary,7950000
+2024-05-26,expense,Entertainment,QRIS XXI TANGERANG,54000
+2024-05-26,expense,Other,kirim uang bulanan di Ibu,780000
+2024-05-26,expense,Transportation,GrabBike di Grab,50500
+2024-05-26,expense,Transportation,MRT Jakarta #8304,38000
+2024-05-27,expense,Dining/Coffee,QRIS MIE GACOAN TANGERANG,34500
+2024-05-27,expense,Dining/Coffee,Warung Padang nasi padang,35500
+2024-05-27,expense,Other,SHOPEEPAY Biaya admin,5000
+2024-05-27,expense,Transportation,Gojek #3037,45000
+2024-05-27,expense,Transportation,Gojek pulang kantor,52500
+2024-05-28,expense,Shopping,LINKAJA Tokopedia,223000
+2024-05-29,expense,Dining/Coffee,kopi di Starbucks,81000
+2024-05-31,expense,Dining/Coffee,GoFood makan malam di Gojek,92000
+2024-06-01,expense,Dining/Coffee,POS 2967,77500
+2024-06-01,expense,Housing,bayar kos bulan Juni di Bu Ratna,1800000
+2024-06-02,expense,Utilities,PDAM #366,78000
+2024-06-03,expense,Subscriptions,KARTU DEBIT SPOTIFY PREMIUM 3590,55000
+2024-06-04,expense,Entertainment,KARTU DEBIT SHOPEE 2346,60500
+2024-06-04,expense,Groceries,Indomaret #2001,85500
+2024-06-05,income,Investment,Kupon SBN ORI,310000
+2024-06-06,expense,Dining/Coffee,GoFood makan malam di Gojek,66500
+2024-06-06,expense,Dining/Coffee,Misc payment,75500
+2024-06-06,expense,Dining/Coffee,OVO Starbucks,75000
+2024-06-06,expense,Dining/Coffee,Warteg Bahari makan siang,24500
+2024-06-07,expense,Transportation,Grab GrabBike,106500
+2024-06-08,expense,Groceries,QRIS INDOMARET TANGERANG,127500
+2024-06-08,expense,Subscriptions,KARTU DEBIT NETFLIX SUBSCRIPTION 6845,186000
+2024-06-08,expense,Transportation,SPBU Pertamina isi bensin,71000
+2024-06-09,expense,Groceries,KARTU DEBIT INDOMARET 9242,77000
+2024-06-09,expense,Transportation,Gojek GoCar ke kantor,28500
+2024-06-10,expense,Transportation,GOPAY MRT Jakarta,26500
+2024-06-10,expense,Utilities,Iuran RT iuran kebersihan dan keamanan,62500
+2024-06-11,expense,Dining/Coffee,Warteg Bahari makan siang,25500
+2024-06-12,expense,Dining/Coffee,QRIS AYAM GEPREK BANDUNG,30500
+2024-06-12,expense,Groceries,Indomaret telur dan mie instan,95500
+2024-06-12,expense,Subscriptions,OVO YouTube Premium,59000
+2024-06-12,expense,Transportation,Grab #7293,89500
+2024-06-12,expense,Transportation,Misc payment,63000
+2024-06-12,expense,Transportation,Misc payment,38500
+2024-06-13,expense,Dining/Coffee,Janji Jiwa #8904,22000
+2024-06-14,expense,Transportation,QRIS GOJEK BEKASI,33500
+2024-06-15,expense,Subscriptions,KARTU DEBIT ICLOUD STORAGE 2117,15000
+2024-06-15,expense,Transportation,OVO MRT Jakarta,25500
+2024-06-15,expense,Utilities,PLN #3414,104000
+2024-06-16,expense,Other,GOPAY Teman,210000
+2024-06-17,expense,Dining/Coffee,QRIS GOJEK BEKASI,109000
+2024-06-18,expense,Transportation,Gojek pulang kantor,40000
+2024-06-18,expense,Transportation,Grab GrabCar,61000
+2024-06-20,expense,Subscriptions,Disney Hotstar plan #5859,39000
+2024-06-21,expense,Groceries,Alfamidi belanja mingguan,156000
+2024-06-21,expense,Transportation,tiket MRT di MRT Jakarta,24500
+2024-06-22,expense,Dining/Coffee,QRIS STARBUCKS BEKASI,77500
+2024-06-22,expense,Shopping,Bayar,84000
+2024-06-22,expense,Utilities,QRIS PLN BEKASI,215500
+2024-06-23,expense,Dining/Coffee,makan malam di Warteg Bahari,22000
+2024-06-24,expense,Dining/Coffee,es kopi di Kopi Kenangan,30500
+2024-06-24,expense,Other,Biaya admin #4768,2500
+2024-06-24,expense,Other,QRIS BIAYA ADMIN DEPOK,5500
+2024-06-24,expense,Transportation,Grab #4977,86000
+2024-06-25,expense,Transportation,QRIS SPBU PERTAMINA BSD,116500
+2024-06-25,expense,Transportation,tiket MRT di MRT Jakarta,25500
+2024-06-25,expense,Utilities,tagihan air di PDAM,87000
+2024-06-25,income,Salary,Transfer gaji PT Maju Jaya,7950000
+2024-06-26,expense,Other,QRIS IBU BSD,500000
+2024-06-28,expense,Education,print dan jilid di Fotokopi,30000
+2024-06-28,expense,Other,QRIS BIAYA ADMIN BSD,4500
+2024-06-28,expense,Transportation,KARTU DEBIT PARKIR 4190,9500
+2024-06-28,expense,Transportation,QRIS 4847,28000
+2024-06-28,expense,Transportation,parkir kantor di Parkir,10000
+2024-06-30,expense,Dining/Coffee,GoFood makan malam di Gojek,78500
+2024-06-30,expense,Transportation,QRIS 5601,54500
+2024-07-01,expense,Housing,GOPAY Bu Ratna,1800000
+2024-07-01,expense,Other,Biaya admin transfer,4000
+2024-07-02,expense,Groceries,QRIS ALFAMART DEPOK,162500
+2024-07-03,expense,Dining/Coffee,ayam bakar di ShopeeFood,81500
+2024-07-03,expense,Subscriptions,LINKAJA Spotify Premium,55000
+2024-07-03,expense,Utilities,QRIS TELKOMSEL BSD,82500
+2024-07-04,expense,Transportation,GoCar ke kantor di Gojek,26500
+2024-07-05,expense,Dining/Coffee,DANA Janji Jiwa,25500
+2024-07-05,expense,Entertainment,KARTU DEBIT MOBILE LEGENDS 1288,162500
+2024-07-05,expense,Transportation,LINKAJA Parkir,10000
+2024-07-05,expense,Transportation,QRIS E-TOLL BEKASI,138000
+2024-07-06,expense,Dining/Coffee,DANA KFC,61500
+2024-07-06,expense,Groceries,beras 5kg di Alfamidi,170500
+2024-07-06,expense,Transportation,TransJakarta top up e-money,86500
+2024-07-06,income,Other,Refund Tokopedia,80000
+2024-07-07,expense,Healthcare,vitamin di Apotek K24,109500
+2024-07-08,expense,Groceries,Sayurbox sayur organik,95500
+2024-07-08,expense,Subscriptions,QRIS NETFLIX SUBSCRIPTION BSD,186000
+2024-07-08,expense,Transportation,DANA Parkir,7000
+2024-07-08,expense,Transportation,QRIS SPBU PERTAMINA TANGERANG,64500
+2024-07-08,expense,Transportation,tiket MRT di MRT Jakarta,19000
+2024-07-08,expense,Utilities,KARTU DEBIT GAS LPG 6366,63000
+2024-07-08,expense,Utilities,PLN #1059,117000
+2024-07-09,expense,Dining/Coffee,pesan makanan di Gojek,74000
+2024-07-09,expense,Groceries,Superindo #8477,145500
+2024-07-09,expense,Transportation,KARTU DEBIT GOJEK 2330,29000
+2024-07-09,expense,Transportation,LINKAJA TransJakarta,117500
+2024-07-10,expense,Groceries,belanja mingguan di Superindo,282000
+2024-07-10,expense,Shopping,QRIS SHOPEE BANDUNG,222000
+2024-07-11,expense,Groceries,Indomaret belanja harian,95500
+2024-07-11,expense,Shopping,QRIS TOKOPEDIA BSD,170000
+2024-07-11,income,Freelance,Fee freelance web,2900000
+2024-07-12,expense,Dining/Coffee,Warung Padang nasi rendang,33500
+2024-07-12,expense,Dining/Coffee,nasi padang di Warung Padang,29500
+2024-07-12,expense,Subscriptions,QRIS YOUTUBE PREMIUM TANGERANG,59000
+2024-07-13,expense,Shopping,KARTU DEBIT ZALORA 2186,302500
+2024-07-14,expense,Dining/Coffee,Bakso Pak Kumis bakso,29000
+2024-07-14,expense,Groceries,QRIS ALFAMART TANGERANG,91500
+2024-07-14,expense,Other,QRIS ATM BCA DEPOK,545000
+2024-07-15,expense,Subscriptions,iCloud storage #8229,15000
+2024-07-18,expense,Dining/Coffee,latte di Kopi Kenangan,26000
+2024-07-19,expense,Dining/Coffee,GOPAY Gojek,67000
+2024-07-19,expense,Dining/Coffee,QRIS JANJI JIWA TANGERANG,24500
+2024-07-19,expense,Transportation,top up kartu di KRL Commuterline,124000
+2024-07-20,expense,Education,Udemy #111,186000
+2024-07-20,expense,Subscriptions,Disney Hotstar plan #1374,39000
+2024-07-20,expense,Transportation,Gojek GoRide,42000
+2024-07-22,expense,Transportation,pulang kantor di Gojek,31500
+2024-07-23,expense,Entertainment,nonton film di CGV,61000
+2024-07-23,expense,Healthcare,QRIS HALODOC BOGOR,63000
+2024-07-23,expense,Other,transfer di Biaya admin,3000
+2024-07-24,expense,Other,transfer di Biaya admin,3500
+2024-07-24,expense,Transportation,E-toll top up e-toll,168500
+2024-07-25,expense,Dining/Coffee,ShopeeFood #2566,74500
+2024-07-25,expense,Transportation,GOPAY Grab,43500
+2024-07-25,expense,Utilities,paket data di Telkomsel,99500
+2024-07-25,income,Salary,Payroll deposit,7950000
+2024-07-26,expense,Healthcare,QRIS APOTEK K24 BSD,69000
+2024-07-26,expense,Transportation,KRL Commuterline #2107,83000
+2024-07-26,expense,Utilities,pulsa di Telkomsel,93500
+2024-07-27,expense,Other,KARTU DEBIT IBU 1553,465000
+2024-07-27,expense,Transportation,Gojek pulang kantor,34000
+2024-07-28,expense,Dining/Coffee,Kopi Kenangan kopi susu,20000
+2024-07-28,income,Freelance,Pembayaran proyek desain logo,1250000
+2024-07-29,expense,Transportation,ke stasiun di Grab,53000
+2024-07-30,expense,Dining/Coffee,Janji Jiwa #9158,30000
+2024-07-30,expense,Transportation,pulang kantor di Gojek,40000
+2024-08-01,expense,Groceries,sabun dan shampo di Indomaret,100000
+2024-08-01,expense,Healthcare,QRIS APOTEK K24 TANGERANG,78000
+2024-08-01,expense,Transportation,GoCar ke kantor di Gojek,29500
+2024-08-02,expense,Housing,Bu Ratna bayar kos bulan Agustus,1800000
+2024-08-02,expense,Transportation,Pembayaran,61500
+2024-08-03,expense,Other,QRIS TEMAN DEPOK,170000
+2024-08-03,expense,Subscriptions,Spotify Premium #3067,55000
+2024-08-04,expense,Dining/Coffee,KFC #8971,46000
+2024-08-04,expense,Groceries,Alfamart camilan,44500
+2024-08-05,expense,Transportation,QRIS GRAB JKT,65000
+2024-08-06,expense,Dining/Coffee,ShopeeFood pesan makanan,92500
+2024-08-06,income,Freelance,Jasa edit video,2450000
+2024-08-07,expense,Groceries,QRIS INDOMARET DEPOK,98000
+2024-08-07,expense,Transportation,QRIS KRL COMMUTERLINE BANDUNG,111500
+2024-08-08,expense,Subscriptions,Netflix subscription #2196,186000
+2024-08-09,expense,Dining/Coffee,nasi rendang di Warung Padang,34000
+2024-08-09,expense,Transportation,QRIS MRT JAKARTA BEKASI,24000
+2024-08-09,expense,Utilities,XL #245,88500
+2024-08-10,expense,Other,Masjid #2570,95000
+2024-08-10,expense,Transportation,Gojek GoCar ke kantor,54000
+2024-08-11,expense,Other,infaq di Masjid,95000
+2024-08-12,expense,Dining/Coffee,makan malam di Warteg Bahari,34000
+2024-08-12,expense,Subscriptions,YouTube Premium #9259,59000
+2024-08-13,expense,Transportation,pulang kantor di Gojek,20000
+2024-08-14,expense,Dining/Coffee,Unknown merchant,184500
+2024-08-15,expense,Other,transfer di Biaya admin,5000
+2024-08-15,expense,Subscriptions,iCloud storage #5599,15000
+2024-08-16,expense,Dining/Coffee,QRIS BAKSO PAK KUMIS JKT,33500
+2024-08-16,expense,Education,alat tulis di Gramedia,89000
+2024-08-16,expense,Entertainment,CGV nonton film,119000
+2024-08-18,expense,Dining/Coffee,Ayam Geprek #8661,26000
+2024-08-19,expense,Other,LINKAJA Biaya admin,3000
+2024-08-19,expense,Transportation,GOPAY Parkir,8500
+2024-08-20,expense,Subscriptions,KARTU DEBIT DISNEY HOTSTAR PLAN 5920,39000
+2024-08-20,expense,Transportation,GrabBike di Grab,59000
+2024-08-20,expense,Utilities,DANA XL,96500
+2024-08-21,expense,Dining/Coffee,latte di Starbucks,74000
+2024-08-21,expense,Entertainment,tiket wisata di Ancol,200500
+2024-08-21,expense,Groceries,minyak goreng di Alfamart,64500
+2024-08-21,expense,Shopping,Misc payment,199000
+2024-08-23,expense,Dining/Coffee,Grab GrabFood,45000
+2024-08-23,expense,Entertainment,tiket konser di Tiket.com,1195000
+2024-08-23,expense,Transportation,taksi online di Maxim,29500
+2024-08-23,expense,Utilities,Pembayaran,88000
+2024-08-24,expense,Transportation,Gojek GoCar ke kantor,36000
+2024-08-25,expense,Transportation,ke stasiun di Grab,88500
+2024-08-25,income,Freelance,Invoice klien,1950000
+2024-08-25,income,Salary,Gaji bulan Agustus,7950000
+2024-08-26,expense,Dining/Coffee,QRIS BAKSO PAK KUMIS BEKASI,25000
+2024-08-27,expense,Other,kirim uang bulanan di Ibu,570000
+2024-08-27,expense,Transportation,SPBU Pertamina #7578,56500
+2024-08-27,expense,Transportation,pulang kantor di Gojek,37500
+2024-08-28,expense,Entertainment,nonton film di CGV,93000
+2024-08-29,expense,Groceries,GOPAY Alfamidi,229000
+2024-08-30,expense,Dining/Coffee,paket ayam di KFC,61000
+2024-08-30,expense,Transportation,DANA MRT Jakarta,22500
+2024-08-30,expense,Transportation,GOPAY Grab,91500
+2024-09-01,expense,Groceries,DANA Indomaret,124000
+2024-09-01,expense,Transportation,QRIS GRAB BOGOR,86000
+2024-09-02,expense,Dining/Coffee,KARTU DEBIT KOPI KENANGAN 423,30500
+2024-09-02,expense,Housing,Bu Ratna #9686,1800000
+2024-09-02,expense,Utilities,QRIS PDAM BEKASI,133000
+2024-09-03,expense,Subscriptions,Spotify Premium #8966,55000
+2024-09-03,expense,Transportation,SHOPEEPAY SPBU Pertamina,86500
+2024-09-04,expense,Transportation,MRT Jakarta tiket MRT,19000
+2024-09-04,expense,Transportation,QRIS MRT JAKARTA DEPOK,24500
+2024-09-05,expense,Dining/Coffee,americano di Fore Coffee,29000
+2024-09-05,expense,Transportation,KRL Commuterline #290,154500
+2024-09-05,expense,Utilities,iuran kebersihan dan keamanan di Iuran RT,94500
+2024-09-06,expense,Healthcare,QRIS APOTEK K24 BEKASI,97500
+2024-09-06,expense,Other,tarik tunai di ATM BCA,760000
+2024-09-07,expense,Dining/Coffee,makan siang di Mie Gacoan,38000
+2024-09-07,expense,Dining/Coffee,makan siang di Mie Gacoan,45000
+2024-09-07,expense,Other,Biaya admin transfer,6500
+2024-09-08,expense,Subscriptions,QRIS NETFLIX SUBSCRIPTION JKT,186000
+2024-09-09,expense,Healthcare,Belanja,65000
+2024-09-09,expense,Other,SHOPEEPAY Biaya admin,6000
+2024-09-09,expense,Transportation,Parkir parkir mall,12000
+2024-09-09,expense,Transportation,Unknown merchant,20000
+2024-09-10,expense,Entertainment,top up diamond di Mobile Legends,178500
+2024-09-10,expense,Shopping,Transfer 7172,346000
+2024-09-11,expense,Dining/Coffee,KARTU DEBIT GOJEK 1656,69500
+2024-09-11,expense,Healthcare,Apotek K24 #6959,78000
+2024-09-12,expense,Subscriptions,YouTube Premium #9305,59000
+2024-09-13,expense,Dining/Coffee,nasi rendang di Warung Padang,32000
+2024-09-13,expense,Groceries,DANA Indomaret,108500
+2024-09-13,expense,Shopping,KARTU DEBIT SHOPEE 3375,158000
+2024-09-13,expense,Transportation,SHOPEEPAY Gojek,62000
+2024-09-14,expense,Transportation,Gojek GoRide,36000
+2024-09-15,expense,Dining/Coffee,Warteg Bahari makan siang,18500
+2024-09-15,expense,Groceries,Sayurbox #7205,203000
+2024-09-15,expense,Subscriptions,iCloud storage #9295,15000
+2024-09-15,expense,Transportation,top up e-money di KRL Commuterline,176500
+2024-09-16,expense,Transportation,Gojek GoRide,47500
+2024-09-16,expense,Transportation,Grab GrabBike,89000
+2024-09-17,expense,Entertainment,Ancol jalan-jalan akhir pekan,241500
+2024-09-18,expense,Other,GOPAY Masjid,70000
+2024-09-18,expense,Transportation,QRIS GRAB TANGERANG,80500
+2024-09-19,expense,Transportation,QRIS GRAB BSD,60000
+2024-09-20,expense,Subscriptions,QRIS DISNEY HOTSTAR PLAN TANGERANG,39000
+2024-09-20,expense,Transportation,SPBU Pertamina #2240,52000
+2024-09-20,income,Freelance,Pembayaran proyek desain logo,2450000
+2024-09-21,expense,Dining/Coffee,QRIS KFC TANGERANG,39000
+2024-09-21,expense,Dining/Coffee,QRIS WARTEG BAHARI BANDUNG,31500
+2024-09-21,expense,Groceries,daging ayam di Superindo,229500
+2024-09-21,income,Investment,Bunga deposito,210000
+2024-09-22,expense,Transportation,QRIS MRT JAKARTA BOGOR,26000
+2024-09-23,expense,Dining/Coffee,QRIS AYAM GEPREK TANGERANG,27500
+2024-09-23,expense,Entertainment,QRIS CGV TANGERANG,67000
+2024-09-23,expense,Shopping,rak di IKEA,259000
+2024-09-23,expense,Transportation,QRIS GOJEK DEPOK,47000
+2024-09-24,expense,Dining/Coffee,Kopi Kenangan #3887,22500
+2024-09-24,expense,Groceries,OVO Alfamidi,118500
+2024-09-25,income,Salary,Payroll deposit,7950000
+2024-09-26,expense,Dining/Coffee,makan siang di Warteg Bahari,20000
+2024-09-26,expense,Transportation,SHOPEEPAY KRL Commuterline,100000
+2024-09-26,expense,Transportation,top up kartu di KRL Commuterline,88000
+2024-09-27,expense,Other,Transfer 4660,555000
+2024-09-28,expense,Dining/Coffee,Kopi Kenangan latte,23500
+2024-09-28,expense,Utilities,PLN beli token PLN,159000
+2024-09-29,expense,Groceries,Alfamart susu dan roti,98500
+2024-09-30,expense,Dining/Coffee,KARTU DEBIT MCDONALDS 2543,48000
+2024-09-30,expense,Other,QRIS BIAYA ADMIN BANDUNG,5500
+2024-10-01,expense,Dining/Coffee,Janji Jiwa #8900,23500
+2024-10-01,expense,Other,transfer di Biaya admin,5500
+2024-10-03,expense,Dining/Coffee,QRIS KOPI KENANGAN JKT,21500
+2024-10-03,expense,Housing,Bu Ratna bayar kos bulan Oktober,1800000
+2024-10-03,expense,Subscriptions,Spotify Premium #9539,55000
+2024-10-04,expense,Dining/Coffee,KARTU DEBIT WARTEG BAHARI 1136,27000
+2024-10-04,expense,Transportation,QRIS KRL COMMUTERLINE BOGOR,137500
+2024-10-05,expense,Transportation,OVO Gojek,27500
+2024-10-06,expense,Other,infaq di Masjid,85000
+2024-10-08,expense,Subscriptions,KARTU DEBIT NETFLIX SUBSCRIPTION 4270,186000
+2024-10-08,expense,Transportation,LINKAJA Parkir,8500
+2024-10-08,expense,Transportation,QRIS SPBU PERTAMINA JKT,57500
+2024-10-09,expense,Dining/Coffee,Fore Coffee latte,31500
+2024-10-09,expense,Other,QRIS BIAYA ADMIN BANDUNG,5000
+2024-10-10,expense,Dining/Coffee,GOPAY Ayam Geprek,37000
+2024-10-10,expense,Transportation,QRIS GRAB TANGERANG,60000
+2024-10-11,expense,Dining/Coffee,QRIS GRAB TANGERANG,72500
+2024-10-11,expense,Groceries,QRIS INDOMARET BANDUNG,90000
+2024-10-12,expense,Dining/Coffee,QRIS SHOPEEFOOD DEPOK,46000
+2024-10-12,expense,Subscriptions,QRIS YOUTUBE PREMIUM DEPOK,59000
+2024-10-12,expense,Transportation,Gojek pulang kantor,25000
+2024-10-12,expense,Transportation,SPBU Pertamina isi bensin,82500
+2024-10-13,expense,Other,SHOPEEPAY Masjid,155000
+2024-10-13,expense,Transportation,Grab #4013,53000
+2024-10-14,expense,Groceries,minyak goreng di Alfamart,104000
+2024-10-14,expense,Other,transfer di Biaya admin,5000
+2024-10-14,expense,Utilities,QRIS XL BOGOR,57500
+2024-10-15,expense,Subscriptions,iCloud storage #9008,15000
+2024-10-17,expense,Dining/Coffee,OVO McDonalds,49500
+2024-10-17,expense,Shopping,QRIS SHOPEE DEPOK,255500
+2024-10-17,expense,Utilities,token listrik di PLN,120500
+2024-10-18,expense,Dining/Coffee,Warung Padang #9041,34000
+2024-10-18,expense,Groceries,Alfamart belanja harian,142500
+2024-10-18,expense,Shopping,Miniso perlengkapan,187000
+2024-10-19,expense,Healthcare,obat flu di Kimia Farma,128000
+2024-10-20,expense,Education,Transfer 6235,35000
+2024-10-21,expense,Groceries,KARTU DEBIT INDOMARET 4094,122500
+2024-10-21,expense,Transportation,pulang kantor di Gojek,34000
+2024-10-22,expense,Dining/Coffee,OVO Janji Jiwa,28000
+2024-10-22,expense,Dining/Coffee,QRIS JANJI JIWA BEKASI,26500
+2024-10-22,expense,Dining/Coffee,QRIS KOPI KENANGAN TANGERANG,22000
+2024-10-22,expense,Transportation,parkir mall di Parkir,6000
+2024-10-22,expense,Transportation,parkir mall di Parkir,12000
+2024-10-23,expense,Groceries,snack dan minuman di Indomaret,88500
+2024-10-24,expense,Dining/Coffee,Warteg Bahari nasi telur,30500
+2024-10-24,expense,Utilities,POS 9359,38500
+2024-10-25,income,Salary,Monthly salary,7950000
+2024-10-26,expense,Other,QRIS IBU BOGOR,685000
+2024-10-26,expense,Transportation,GrabCar di Grab,53000
+2024-10-28,expense,Dining/Coffee,DANA Kopi Kenangan,22000
+2024-10-28,expense,Dining/Coffee,SHOPEEPAY Bakso Pak Kumis,37500
+2024-10-28,expense,Transportation,GOPAY E-toll,238000
+2024-10-29,expense,Dining/Coffee,Kopi Kenangan #8519,30000
+2024-10-29,expense,Shopping,QRIS LAZADA BEKASI,331500
+2024-10-29,expense,Transportation,MRT Jakarta tiket MRT,16500
+2024-10-29,expense,Transportation,QRIS GOJEK JKT,25500
+2024-10-30,expense,Entertainment,nonton film di XXI,76500
+2024-10-30,expense,Groceries,QRIS ALFAMART BANDUNG,101500
+2024-10-30,expense,Groceries,QRIS ALFAMART DEPOK,137500
+2024-10-30,expense,Transportation,Maxim taksi online,16000
+2024-10-31,expense,Dining/Coffee,QRIS JANJI JIWA BSD,26000
+2024-10-31,expense,Dining/Coffee,Unknown merchant,45500
+2024-10-31,expense,Transportation,SHOPEEPAY SPBU Pertamina,85000
+2024-10-31,expense,Utilities,token listrik di PLN,160500
+2024-11-01,expense,Housing,QRIS BU RATNA BEKASI,1950000
+2024-11-01,expense,Other,Teman patungan,175000
+2024-11-01,expense,Other,infaq di Masjid,45000
+2024-11-01,expense,Transportation,GoRide di Gojek,16000
+2024-11-02,expense,Entertainment,XXI #8684,49000
+2024-11-02,expense,Transportation,LINKAJA E-toll,243000
+2024-11-03,expense,Dining/Coffee,Janji Jiwa kopi susu,22000
+2024-11-03,expense,Dining/Coffee,QRIS JANJI JIWA BANDUNG,23000
+2024-11-03,expense,Dining/Coffee,ShopeeFood ayam bakar,99000
+2024-11-03,expense,Subscriptions,Spotify Premium #6221,55000
+2024-11-03,expense,Transportation,Belanja,44500
+2024-11-03,expense,Utilities,Telkomsel #7698,88500
+2024-11-04,expense,Other,Biaya admin transfer,5500
+2024-11-05,expense,Transportation,KARTU DEBIT GRAB 8570,117000
+2024-11-06,expense,Education,beli buku di Gramedia,228500
+2024-11-06,expense,Healthcare,Kimia Farma vitamin C,77500
+2024-11-07,expense,Transportation,KARTU DEBIT GOJEK 1677,51000
+2024-11-07,expense,Transportation,KARTU DEBIT PARKIR 5933,6500
+2024-11-08,expense,Dining/Coffee,QRIS MIE GACOAN BSD,43500
+2024-11-08,expense,Groceries,Indomaret telur dan mie instan,94500
+2024-11-08,expense,Subscriptions,Netflix subscription #9284,186000
+2024-11-09,expense,Dining/Coffee,GrabFood di Grab,58000
+2024-11-09,expense,Other,OVO Biaya admin,3000
+2024-11-09,expense,Other,kado ulang tahun teman di Toko Kado,140000
+2024-11-10,expense,Shopping,Shopee skincare,61500
+2024-11-10,expense,Transportation,isi bensin di SPBU Pertamina,74500
+2024-11-11,expense,Entertainment,QRIS TIMEZONE DEPOK,162500
+2024-11-11,expense,Shopping,kaos di Shopee,489500
+2024-11-11,expense,Shopping,kemeja di Tokopedia,562000
+2024-11-11,expense,Transportation,Parkir parkir kantor,7500
+2024-11-12,expense,Subscriptions,KARTU DEBIT YOUTUBE PREMIUM 2775,59000
+2024-11-12,expense,Transportation,QRIS MRT JAKARTA BSD,33000
+2024-11-13,expense,Transportation,OVO Grab,43000
+2024-11-15,expense,Dining/Coffee,LINKAJA McDonalds,39500
+2024-11-15,expense,Groceries,QRIS HYPERMART BSD,544500
+2024-11-15,expense,Subscriptions,iCloud storage #6485,15000
+2024-11-16,expense,Shopping,IKEA lampu meja,288000
+2024-11-16,expense,Transportation,KARTU DEBIT PARKIR 6618,6000
+2024-11-17,expense,Dining/Coffee,Ayam Geprek makan siang,24500
+2024-11-17,expense,Dining/Coffee,ayam bakar di ShopeeFood,63000
+2024-11-17,expense,Transportation,QRIS GOJEK JKT,50500
+2024-11-18,expense,Dining/Coffee,QRIS FORE COFFEE BEKASI,38000
+2024-11-18,expense,Utilities,PLN beli token PLN,174000
+2024-11-20,expense,Entertainment,nonton film di CGV,60000
+2024-11-20,expense,Groceries,HappyFresh #9888,228000
+2024-11-21,expense,Entertainment,QRIS XXI JKT,58000
+2024-11-21,expense,Healthcare,QRIS KIMIA FARMA TANGERANG,81500
+2024-11-22,expense,Transportation,QRIS GRAB TANGERANG,81500
+2024-11-22,expense,Transportation,parkir mall di Parkir,6500
+2024-11-22,expense,Utilities,QRIS PLN BOGOR,232500
+2024-11-23,expense,Entertainment,QRIS CGV BEKASI,78000
+2024-11-24,expense,Education,Pembayaran,513500
+2024-11-25,expense,Dining/Coffee,SHOPEEPAY Bakso Pak Kumis,31000
+2024-11-25,expense,Utilities,KARTU DEBIT TELKOMSEL 8463,83500
+2024-11-25,income,Salary,Monthly salary,7950000
+2024-11-26,expense,Groceries,Pasar Minggu ikan dan tempe,67500
+2024-11-26,expense,Groceries,Superindo sayur dan buah,149500
+2024-11-26,expense,Other,QRIS BIAYA ADMIN DEPOK,4500
+2024-11-27,expense,Dining/Coffee,McDonalds paket hemat,57000
+2024-11-27,expense,Other,KARTU DEBIT IBU 4024,430000
+2024-11-28,expense,Transportation,ke stasiun di Grab,47000
+2024-11-30,expense,Dining/Coffee,QRIS GOJEK BSD,77500
+2024-11-30,expense,Dining/Coffee,Starbucks latte,77500
+2024-12-01,expense,Dining/Coffee,Warung Padang nasi rendang,38000
+2024-12-01,expense,Housing,Bu Ratna bayar kos bulan Desember,1950000
+2024-12-02,expense,Dining/Coffee,Fore Coffee latte,39000
+2024-12-02,expense,Dining/Coffee,QRIS AYAM GEPREK BSD,35500
+2024-12-02,expense,Healthcare,DANA Kimia Farma,68500
+2024-12-02,expense,Transportation,QRIS KRL COMMUTERLINE BOGOR,101500
+2024-12-03,expense,Dining/Coffee,QRIS WARTEG BAHARI BSD,33500
+2024-12-03,expense,Subscriptions,Spotify Premium #4153,55000
+2024-12-03,expense,Transportation,taksi online di Maxim,24500
+2024-12-05,expense,Other,Masjid infaq,95000
+2024-12-05,expense,Other,patungan di Teman,195000
+2024-12-05,expense,Transportation,parkir kantor di Parkir,5500
+2024-12-06,expense,Dining/Coffee,QRIS KOPI KENANGAN BANDUNG,32500
+2024-12-06,expense,Utilities,isi ulang gas di Gas LPG,95500
+2024-12-07,expense,Dining/Coffee,QRIS JANJI JIWA BOGOR,21500
+2024-12-07,expense,Dining/Coffee,paket hemat di McDonalds,66500
+2024-12-07,expense,Transportation,Maxim taksi online,40500
+2024-12-08,expense,Subscriptions,KARTU DEBIT NETFLIX SUBSCRIPTION 8127,186000
+2024-12-09,expense,Utilities,beli token PLN di PLN,198000
+2024-12-10,expense,Dining/Coffee,KARTU DEBIT JANJI JIWA 7539,31000
+2024-12-10,expense,Dining/Coffee,kopi susu di Kopi Kenangan,25500
+2024-12-11,expense,Other,transfer di Biaya admin,5500
+2024-12-12,expense,Dining/Coffee,KARTU DEBIT KFC 746,82000
+2024-12-12,expense,Shopping,kaos di Shopee,656000
+2024-12-12,expense,Shopping,kaos di Shopee,391500
+2024-12-12,expense,Subscriptions,KARTU DEBIT YOUTUBE PREMIUM 401,59000
+2024-12-12,expense,Utilities,QRIS TELKOMSEL BOGOR,87000
+2024-12-13,expense,Dining/Coffee,Fore Coffee #9439,33000
+2024-12-13,expense,Transportation,Grab #4262,81000
+2024-12-13,expense,Transportation,GrabBike di Grab,15500
+2024-12-14,expense,Dining/Coffee,KFC paket ayam,92500
+2024-12-15,expense,Dining/Coffee,nasi telur di Warteg Bahari,27000
+2024-12-15,expense,Subscriptions,iCloud storage #5922,15000
+2024-12-16,expense,Groceries,sabun dan shampo di Indomaret,72500
+2024-12-17,expense,Dining/Coffee,OVO Janji Jiwa,28500
+2024-12-17,expense,Entertainment,KARTU DEBIT CGV 2415,90000
+2024-12-18,expense,Dining/Coffee,QRIS AYAM GEPREK BSD,41000
+2024-12-18,expense,Dining/Coffee,QRIS AYAM GEPREK DEPOK,36500
+2024-12-18,expense,Dining/Coffee,QRIS MIE GACOAN BEKASI,39000
+2024-12-18,expense,Dining/Coffee,makan malam di Warteg Bahari,36500
+2024-12-18,expense,Transportation,QRIS KRL COMMUTERLINE DEPOK,200500
+2024-12-19,expense,Entertainment,tiket nonton di CGV,103000
+2024-12-19,expense,Transportation,QRIS GRAB JKT,46500
+2024-12-19,expense,Transportation,QRIS KAI ACCESS BOGOR,597000
+2024-12-19,expense,Transportation,SHOPEEPAY MRT Jakarta,24000
+2024-12-19,expense,Transportation,pulang kantor di Gojek,47500
+2024-12-19,income,Investment,Bagi hasil reksa dana Bibit,165000
+2024-12-20,expense,Other,infaq di Masjid,175000
+2024-12-21,expense,Dining/Coffee,Kopi Kenangan latte,27500
+2024-12-22,expense,Entertainment,DANA Tiket.com,1375000
+2024-12-23,expense,Entertainment,CGV #7717,82500
+2024-12-23,expense,Groceries,HappyFresh #4149,164000
+2024-12-23,expense,Healthcare,vitamin C di Kimia Farma,126500
+2024-12-23,expense,Transportation,KARTU DEBIT GOJEK 6536,29000
+2024-12-23,expense,Transportation,Parkir parkir mall,9000
+2024-12-24,expense,Dining/Coffee,QRIS MIE GACOAN BANDUNG,40000
+2024-12-24,expense,Groceries,Indomaret telur dan mie instan,146500
+2024-12-25,expense,Transportation,GrabBike di Grab,75000
+2024-12-25,income,Salary,Payroll deposit,7950000
+2024-12-27,expense,Dining/Coffee,GrabFood di Grab,77500
+2024-12-27,expense,Dining/Coffee,KARTU DEBIT GRAB 6013,58000
+2024-12-27,expense,Groceries,KARTU DEBIT ALFAMART 1018,131000
+2024-12-28,expense,Other,kirim uang bulanan di Ibu,510000
+2024-12-28,expense,Transportation,QRIS GRAB JKT,36500
+2024-12-28,expense,Transportation,parkir kantor di Parkir,7500
+2024-12-28,income,Salary,Bonus akhir tahun,4000000
+2024-12-29,expense,Other,Biaya admin #582,3500
+2024-12-29,expense,Shopping,Tokopedia #6337,334500
+2024-12-29,expense,Transportation,GOPAY Gojek,31500
+2024-12-30,expense,Groceries,belanja online di HappyFresh,175500
+2024-12-31,expense,Transportation,QRIS SPBU PERTAMINA BOGOR,103500
+2025-01-01,expense,Dining/Coffee,nasi telur di Warteg Bahari,22000
+2025-01-01,expense,Groceries,QRIS INDOMARET BOGOR,145500
+2025-01-01,expense,Housing,bayar kos bulan Januari di Bu Ratna,1950000
+2025-01-02,expense,Dining/Coffee,QRIS AYAM GEPREK BANDUNG,35500
+2025-01-03,expense,Subscriptions,Spotify Premium #926,59000
+2025-01-03,expense,Transportation,DANA E-toll,169000
+2025-01-03,expense,Transportation,GrabBike di Grab,68000
+2025-01-03,expense,Transportation,QRIS GOJEK BSD,20000
+2025-01-03,expense,Transportation,SHOPEEPAY Parkir,10500
+2025-01-04,expense,Other,kado ulang tahun teman di Toko Kado,205000
+2025-01-04,expense,Shopping,perlengkapan rumah di Lazada,161000
+2025-01-05,expense,Dining/Coffee,Janji Jiwa kopi susu,20000
+2025-01-05,expense,Transportation,QRIS GOJEK BANDUNG,53500
+2025-01-07,expense,Dining/Coffee,Janji Jiwa #345,20500
+2025-01-07,expense,Transportation,Gojek GoCar ke kantor,45000
+2025-01-07,expense,Transportation,OVO Gojek,14000
+2025-01-08,expense,Groceries,KARTU DEBIT INDOMARET 5986,79000
+2025-01-08,expense,Subscriptions,Netflix subscription #1510,186000
+2025-01-09,expense,Other,KARTU DEBIT MASJID 6523,185000
+2025-01-10,expense,Dining/Coffee,Warteg Bahari makan malam,31500
+2025-01-10,expense,Other,transfer di Biaya admin,3500
+2025-01-10,expense,Utilities,beli token PLN di PLN,141000
+2025-01-11,expense,Entertainment,tiket bioskop di XXI,92000
+2025-01-12,expense,Dining/Coffee,Warung Padang #8483,31000
+2025-01-12,expense,Subscriptions,QRIS YOUTUBE PREMIUM BOGOR,59000
+2025-01-13,expense,Dining/Coffee,OVO Warteg Bahari,18500
+2025-01-13,expense,Utilities,PLN token listrik,181000
+2025-01-14,expense,Transportation,OVO SPBU Pertamina,84500
+2025-01-15,expense,Dining/Coffee,Bakso Pak Kumis #2026,30500
+2025-01-15,expense,Entertainment,QRIS CGV BANDUNG,101500
+2025-01-15,expense,Subscriptions,iCloud storage #7404,15000
+2025-01-16,expense,Utilities,Telkomsel #7504,125500
+2025-01-17,expense,Dining/Coffee,QRIS 5544,23000
+2025-01-17,expense,Groceries,SHOPEEPAY Alfamart,147000
+2025-01-17,expense,Transportation,QRIS GOJEK BSD,40500
+2025-01-17,expense,Transportation,QRIS GRAB JKT,44000
+2025-01-17,expense,Transportation,QRIS PARKIR BEKASI,14500
+2025-01-18,expense,Dining/Coffee,Bakso Pak Kumis sate ayam,32000
+2025-01-18,expense,Shopping,Miniso #575,133500
+2025-01-18,expense,Transportation,parkir kantor di Parkir,12000
+2025-01-19,expense,Entertainment,Pembayaran,91000
+2025-01-19,expense,Other,SHOPEEPAY Biaya admin,3000
+2025-01-19,expense,Transportation,GrabCar di Grab,77500
+2025-01-20,expense,Dining/Coffee,QRIS BAKSO PAK KUMIS BEKASI,38500
+2025-01-20,expense,Dining/Coffee,QRIS GOJEK BOGOR,99500
+2025-01-20,expense,Dining/Coffee,sate ayam di Bakso Pak Kumis,34500
+2025-01-21,expense,Dining/Coffee,makan siang di Warteg Bahari,35000
+2025-01-22,expense,Dining/Coffee,Fore Coffee #1183,44000
+2025-01-22,expense,Other,Masjid infaq,80000
+2025-01-23,expense,Transportation,QRIS MAXIM TANGERANG,39000
+2025-01-23,income,Freelance,Pembayaran proyek desain logo,1300000
+2025-01-24,expense,Groceries,deterjen di Alfamart,167500
+2025-01-24,expense,Transportation,Belanja,70000
+2025-01-25,expense,Dining/Coffee,POS 1161,25500
+2025-01-25,expense,Transportation,Grab ke stasiun,19500
+2025-01-25,income,Salary,Payroll deposit,8400000
+2025-01-26,expense,Shopping,Watsons skincare,125500
+2025-01-26,expense,Transportation,QRIS PARKIR BSD,4500
+2025-01-26,expense,Utilities,XL paket data,106500
+2025-01-27,expense,Groceries,Indomaret #5321,169000
+2025-01-27,expense,Other,Ibu #8840,725000
+2025-01-27,expense,Transportation,top up kartu di KRL Commuterline,154000
+2025-01-28,expense,Dining/Coffee,Sushi Tei makan malam bareng teman,242000
+2025-01-28,expense,Education,KARTU DEBIT GRAMEDIA 5195,165500
+2025-01-28,expense,Utilities,pulsa di Telkomsel,115500
+2025-01-29,expense,Dining/Coffee,Warung Padang nasi padang,29500
+2025-01-30,expense,Healthcare,Kimia Farma obat sakit kepala,90000
+2025-01-31,expense,Education,kursus online di Udemy,238500
+2025-01-31,expense,Transportation,Transfer 2493,15500
+2025-02-01,expense,Housing,QRIS BU RATNA TANGERANG,1950000
+2025-02-01,expense,Other,QRIS MASJID TANGERANG,180000
+2025-02-02,expense,Dining/Coffee,QRIS KOPI KENANGAN JKT,29000
+2025-02-02,expense,Transportation,Gojek GoCar ke kantor,44000
+2025-02-03,expense,Dining/Coffee,Grab pesan makan siang,78000
+2025-02-03,expense,Entertainment,KARTU DEBIT ANCOL 6259,318000
+2025-02-03,expense,Groceries,Alfamart #7163,84500
+2025-02-03,expense,Subscriptions,Spotify Premium #1122,59000
+2025-02-03,expense,Transportation,QRIS GOJEK BSD,53500
+2025-02-03,expense,Transportation,QRIS PARKIR BANDUNG,6500
+2025-02-04,expense,Groceries,susu dan roti di Alfamart,143000
+2025-02-05,expense,Dining/Coffee,Starbucks frappuccino,71500
+2025-02-05,expense,Subscriptions,ChatGPT subscription #3023,340000
+2025-02-05,expense,Utilities,Telkomsel #294,97500
+2025-02-07,expense,Groceries,telur dan mie instan di Indomaret,155500
+2025-02-08,expense,Subscriptions,Netflix subscription #1084,186000
+2025-02-09,expense,Shopping,DANA TikTok Shop,197500
+2025-02-09,expense,Transportation,Debit 2059,16500
+2025-02-10,expense,Dining/Coffee,KARTU DEBIT WARUNG PADANG 3305,37000
+2025-02-10,expense,Dining/Coffee,QRIS JANJI JIWA TANGERANG,28000
+2025-02-11,expense,Groceries,QRIS ALFAMIDI TANGERANG,140000
+2025-02-11,expense,Healthcare,Dokter Gigi scaling gigi,395000
+2025-02-11,expense,Transportation,QRIS MAXIM BEKASI,33500
+2025-02-12,expense,Education,alat tulis di Gramedia,123000
+2025-02-12,expense,Subscriptions,YouTube Premium #4436,59000
+2025-02-13,expense,Groceries,beras 5kg di Alfamidi,146000
+2025-02-13,income,Freelance,Ngajar privat,500000
+2025-02-14,expense,Utilities,iuran kebersihan dan keamanan di Iuran RT,77000
+2025-02-15,expense,Dining/Coffee,QRIS MIE GACOAN BEKASI,39000
+2025-02-15,expense,Dining/Coffee,QRIS WARUNG PADANG BEKASI,48500
+2025-02-15,expense,Other,transfer di Biaya admin,3000
+2025-02-15,expense,Subscriptions,QRIS ICLOUD STORAGE BSD,15000
+2025-02-16,expense,Dining/Coffee,QRIS JANJI JIWA BSD,24500
+2025-02-18,expense,Dining/Coffee,Warteg Bahari #9275,37500
+2025-02-19,expense,Dining/Coffee,KARTU DEBIT WARTEG BAHARI 5089,32000
+2025-02-20,expense,Entertainment,tiket nonton di CGV,85000
+2025-02-20,expense,Transportation,TransJakarta isi saldo kartu,113000
+2025-02-22,expense,Healthcare,QRIS KIMIA FARMA DEPOK,100500
+2025-02-22,expense,Transportation,KARTU DEBIT MRT JAKARTA 4380,25000
+2025-02-22,expense,Utilities,QRIS TELKOMSEL BOGOR,86000
+2025-02-23,expense,Dining/Coffee,ayam geprek di Ayam Geprek,31500
+2025-02-23,expense,Groceries,QRIS HYPERMART BOGOR,477500
+2025-02-24,expense,Transportation,GOPAY KRL Commuterline,131000
+2025-02-24,expense,Transportation,GoCar ke kantor di Gojek,39000
+2025-02-24,expense,Transportation,GrabCar di Grab,51500
+2025-02-25,expense,Transportation,KRL Commuterline top up kartu,153500
+2025-02-25,expense,Utilities,KARTU DEBIT TELKOMSEL 6322,131500
+2025-02-25,income,Salary,Transfer gaji PT Maju Jaya,8400000
+2025-02-26,expense,Entertainment,Steam beli game,227500
+2025-02-26,expense,Other,QRIS IBU BSD,615000
+2025-02-26,expense,Transportation,Grab #5717,63000
+2025-02-27,expense,Groceries,QRIS INDOMARET BEKASI,121000
+2025-02-27,expense,Transportation,Maxim taksi online,22500
+2025-02-28,expense,Dining/Coffee,QRIS AYAM GEPREK BOGOR,36500
+2025-02-28,expense,Dining/Coffee,QRIS WARTEG BAHARI JKT,29500
+2025-03-01,expense,Dining/Coffee,QRIS MIE GACOAN TANGERANG,50500
+2025-03-01,expense,Transportation,KARTU DEBIT GOJEK 1260,37500
+2025-03-01,expense,Utilities,XL paket data,102000
+2025-03-02,expense,Dining/Coffee,Bakso Pak Kumis #8670,40000
+2025-03-02,expense,Dining/Coffee,latte di Fore Coffee,42500
+2025-03-02,expense,Dining/Coffee,pesan makan siang di Grab,101000
+2025-03-02,expense,Transportation,Maxim ojek online,48000
+2025-03-02,income,Freelance,Honor narasumber,1300000
+2025-03-03,expense,Dining/Coffee,QRIS GOJEK BEKASI,115500
+2025-03-03,expense,Dining/Coffee,SHOPEEPAY Ayam Geprek,47000
+2025-03-03,expense,Entertainment,QRIS XXI BOGOR,71000
+2025-03-03,expense,Groceries,QRIS HAPPYFRESH BSD,348500
+2025-03-03,expense,Housing,Bu Ratna bayar kos bulan Maret,1950000
+2025-03-03,expense,Subscriptions,LINKAJA Spotify Premium,59000
+2025-03-04,expense,Dining/Coffee,KARTU DEBIT FORE COFFEE 6029,54500
+2025-03-05,expense,Dining/Coffee,GOPAY Ayam Geprek,33500
+2025-03-05,expense,Subscriptions,ChatGPT subscription #451,340000
+2025-03-05,expense,Transportation,GrabBike di Grab,59000
+2025-03-05,expense,Utilities,SHOPEEPAY Telkomsel,125500
+2025-03-06,expense,Dining/Coffee,Kopi Kenangan latte,45000
+2025-03-06,expense,Dining/Coffee,sate ayam di Bakso Pak Kumis,47000
+2025-03-07,expense,Transportation,KARTU DEBIT PARKIR 4673,9000
+2025-03-08,expense,Dining/Coffee,mie dan es teh di Mie Gacoan,50000
+2025-03-08,expense,Subscriptions,Netflix subscription #471,186000
+2025-03-08,expense,Transportation,GoRide di Gojek,47500
+2025-03-08,expense,Transportation,LINKAJA MRT Jakarta,22500
+2025-03-11,expense,Other,Biaya admin transfer,5000
+2025-03-11,expense,Other,QRIS BIAYA ADMIN BOGOR,4500
+2025-03-11,expense,Transportation,taksi online di Maxim,30500
+2025-03-12,expense,Subscriptions,YouTube Premium #8970,59000
+2025-03-12,income,Investment,Bagi hasil reksa dana Bibit,180000
+2025-03-13,expense,Groceries,belanja harian di Alfamart,189000
+2025-03-14,expense,Dining/Coffee,mie dan es teh di Mie Gacoan,45000
+2025-03-14,expense,Utilities,Transfer 5461,196000
+2025-03-15,expense,Subscriptions,KARTU DEBIT ICLOUD STORAGE 6983,15000
+2025-03-17,income,Salary,THR Lebaran,8400000
+2025-03-18,expense,Dining/Coffee,KARTU DEBIT GOJEK 1280,69500
+2025-03-18,expense,Groceries,Alfamart minyak goreng,228500
+2025-03-18,expense,Other,Biaya admin transfer,3000
+2025-03-19,expense,Groceries,QRIS SUPERINDO BANDUNG,247500
+2025-03-19,expense,Transportation,SHOPEEPAY Parkir,14000
+2025-03-21,expense,Dining/Coffee,QRIS KOPI KENANGAN BEKASI,26500
+2025-03-22,expense,Dining/Coffee,Warteg Bahari #5368,34500
+2025-03-22,expense,Dining/Coffee,soto ayam di Bakso Pak Kumis,51500
+2025-03-22,expense,Groceries,KARTU DEBIT HAPPYFRESH 1849,198000
+2025-03-22,expense,Groceries,QRIS ALFAMART DEPOK,104000
+2025-03-23,expense,Entertainment,CGV nonton film,78500
+2025-03-23,expense,Entertainment,top up diamond di Mobile Legends,172500
+2025-03-23,expense,Transportation,SHOPEEPAY Gojek,40500
+2025-03-24,expense,Transportation,Gojek GoRide,35000
+2025-03-25,expense,Dining/Coffee,QRIS GOJEK BSD,90000
+2025-03-25,expense,Healthcare,Unknown merchant,56500
+2025-03-25,expense,Other,Masjid infaq,170000
+2025-03-25,expense,Transportation,Grab GrabCar,62000
+2025-03-25,expense,Transportation,LINKAJA Grab,52500
+2025-03-25,income,Salary,Transfer gaji PT Maju Jaya,8400000
+2025-03-26,expense,Other,Ibu #3906,750000
+2025-03-26,expense,Other,Masjid #8033,65000
+2025-03-26,expense,Transportation,KAI Access tiket kereta mudik,669500
+2025-03-27,expense,Groceries,Sayurbox #9393,277000
+2025-03-27,expense,Transportation,QRIS SPBU PERTAMINA JKT,62500
+2025-03-28,expense,Other,zakat fitrah di BAZNAS,45000
+2025-03-29,expense,Dining/Coffee,makan siang di Ayam Geprek,46000
+2025-03-29,expense,Groceries,susu dan roti di Alfamart,148500
+2025-03-30,expense,Transportation,parkir mall di Parkir,9000
+2025-03-30,expense,Utilities,Telkomsel paket data,107500
+2025-03-31,expense,Dining/Coffee,makan siang di Mie Gacoan,39500
+2025-03-31,expense,Healthcare,Apotek K24 obat batuk,101000
+2025-03-31,expense,Other,Keluarga angpao Lebaran keponakan,1495000
+2025-03-31,expense,Shopping,KARTU DEBIT TOKOPEDIA 4621,222000
+2025-04-01,expense,Other,angpao Lebaran keponakan di Keluarga,1340000
+2025-04-01,expense,Transportation,LINKAJA Gojek,37500
+2025-04-01,expense,Transportation,SHOPEEPAY MRT Jakarta,38000
+2025-04-02,expense,Dining/Coffee,Mie Gacoan makan siang,50000
+2025-04-02,expense,Transportation,Pertalite di SPBU Pertamina,71500
+2025-04-03,expense,Dining/Coffee,Starbucks frappuccino,82500
+2025-04-03,expense,Housing,Bu Ratna #5211,1950000
+2025-04-03,expense,Subscriptions,QRIS SPOTIFY PREMIUM BEKASI,59000
+2025-04-03,expense,Utilities,PDAM tagihan air,93500
+2025-04-04,expense,Entertainment,Mobile Legends #1160,159000
+2025-04-04,expense,Groceries,Bayar,209500
+2025-04-04,expense,Transportation,QRIS KAI ACCESS BANDUNG,857000
+2025-04-04,expense,Transportation,isi saldo kartu di TransJakarta,98500
+2025-04-04,expense,Utilities,PLN beli token PLN,172000
+2025-04-05,expense,Subscriptions,ChatGPT subscription #8618,340000
+2025-04-06,expense,Utilities,XL paket data,80500
+2025-04-07,expense,Dining/Coffee,Kopi Kenangan #5595,26000
+2025-04-07,expense,Utilities,PLN #1948,171500
+2025-04-08,expense,Dining/Coffee,Bakso Pak Kumis bakso,23500
+2025-04-08,expense,Dining/Coffee,QRIS KFC JKT,42500
+2025-04-08,expense,Shopping,KARTU DEBIT TOKOPEDIA 586,328500
+2025-04-08,expense,Subscriptions,QRIS NETFLIX SUBSCRIPTION BEKASI,186000
+2025-04-09,expense,Transportation,GoCar ke kantor di Gojek,20000
+2025-04-10,expense,Dining/Coffee,LINKAJA Gojek,57500
+2025-04-10,expense,Groceries,beras 5kg di Alfamidi,61500
+2025-04-11,expense,Groceries,Misc payment,64500
+2025-04-11,expense,Other,transfer di Biaya admin,5500
+2025-04-11,expense,Transportation,KARTU DEBIT GOJEK 5032,52500
+2025-04-11,expense,Transportation,OVO Grab,41500
+2025-04-12,expense,Dining/Coffee,Gojek GoFood makan malam,68500
+2025-04-12,expense,Subscriptions,YouTube Premium #5456,59000
+2025-04-12,expense,Transportation,KRL Commuterline #8777,72000
+2025-04-13,expense,Dining/Coffee,ayam geprek di Ayam Geprek,27000
+2025-04-13,expense,Entertainment,Mobile Legends top up diamond,112000
+2025-04-14,expense,Other,Biaya admin transfer,6000
+2025-04-14,expense,Transportation,KARTU DEBIT PARKIR 1373,10000
+2025-04-15,expense,Groceries,sayur organik di Sayurbox,147500
+2025-04-15,expense,Other,transfer di Biaya admin,4500
+2025-04-15,expense,Subscriptions,iCloud storage #1678,15000
+2025-04-16,expense,Dining/Coffee,DANA Warteg Bahari,27500
+2025-04-16,expense,Shopping,skincare di Watsons,159000
+2025-04-18,income,Freelance,Honor narasumber,1850000
+2025-04-19,expense,Dining/Coffee,DANA Warung Padang,44500
+2025-04-19,expense,Dining/Coffee,makan siang di Mie Gacoan,28500
+2025-04-19,expense,Shopping,QRIS ERIGO BEKASI,251500
+2025-04-20,expense,Dining/Coffee,mie dan es teh di Mie Gacoan,44000
+2025-04-20,expense,Entertainment,SHOPEEPAY XXI,98000
+2025-04-20,expense,Transportation,Gojek GoRide,28500
+2025-04-21,expense,Dining/Coffee,McDonalds makan malam,62000
+2025-04-21,expense,Groceries,Indomaret #3739,75000
+2025-04-23,expense,Transportation,Bayar,26000
+2025-04-25,expense,Transportation,GoCar ke kantor di Gojek,37500
+2025-04-25,expense,Transportation,GrabBike di Grab,70500
+2025-04-25,expense,Transportation,GrabCar di Grab,85000
+2025-04-25,expense,Transportation,Pertalite di SPBU Pertamina,49500
+2025-04-25,expense,Transportation,top up e-toll di E-toll,223500
+2025-04-25,income,Salary,Gaji bulan April,8400000
+2025-04-27,expense,Other,QRIS IBU BEKASI,480000
+2025-04-27,expense,Transportation,QRIS GRAB BANDUNG,42500
+2025-04-28,expense,Dining/Coffee,ShopeeFood #7378,65000
+2025-04-28,expense,Healthcare,Kimia Farma obat flu,85500
+2025-04-28,expense,Transportation,Gojek GoCar ke kantor,48000
+2025-04-29,expense,Dining/Coffee,makan malam di Warteg Bahari,30000
+2025-04-29,expense,Groceries,QRIS ALFAMART BANDUNG,80000
+2025-04-29,expense,Other,infaq di Masjid,145000
+2025-05-01,expense,Dining/Coffee,Debit 9537,86000
+2025-05-01,expense,Entertainment,Mobile Legends top up diamond,93500
+2025-05-02,expense,Housing,LINKAJA Bu Ratna,1950000
+2025-05-02,expense,Shopping,Shopee #7815,106500
+2025-05-02,expense,Transportation,top up e-money di KRL Commuterline,93500
+2025-05-03,expense,Dining/Coffee,Gojek pesan makanan,81500
+2025-05-03,expense,Groceries,Alfamart belanja harian,162500
+2025-05-03,expense,Subscriptions,KARTU DEBIT SPOTIFY PREMIUM 9901,59000
+2025-05-04,expense,Transportation,Parkir parkir kantor,11500
+2025-05-04,expense,Transportation,QRIS GOJEK BOGOR,41000
+2025-05-05,expense,Dining/Coffee,Janji Jiwa es kopi,26000
+2025-05-05,expense,Other,ATM BCA tarik tunai,550000
+2025-05-05,expense,Subscriptions,QRIS CHATGPT SUBSCRIPTION JKT,340000
+2025-05-06,expense,Healthcare,POS 3178,38500
+2025-05-06,expense,Healthcare,QRIS DOKTER GIGI TANGERANG,545500
+2025-05-07,expense,Entertainment,nonton film di CGV,120000
+2025-05-08,expense,Subscriptions,Netflix subscription #845,186000
+2025-05-09,expense,Entertainment,Shopee top up diamond game,60000
+2025-05-09,expense,Transportation,Grab GrabBike,91500
+2025-05-09,expense,Utilities,tagihan air di PDAM,85500
+2025-05-10,expense,Groceries,belanja bulanan di Hypermart,415500
+2025-05-10,expense,Other,DANA Masjid,185000
+2025-05-10,expense,Transportation,SPBU Pertamina Pertalite,72500
+2025-05-11,expense,Dining/Coffee,soto ayam di Bakso Pak Kumis,28500
+2025-05-11,expense,Groceries,Misc payment,44500
+2025-05-11,expense,Other,transfer di Biaya admin,3000
+2025-05-11,expense,Transportation,OVO Parkir,9000
+2025-05-12,expense,Groceries,belanja harian di Alfamart,92000
+2025-05-12,expense,Subscriptions,YouTube Premium #6341,59000
+2025-05-13,expense,Dining/Coffee,KARTU DEBIT STARBUCKS 7525,74000
+2025-05-13,expense,Dining/Coffee,QRIS SUSHI TEI JKT,278000
+2025-05-13,expense,Groceries,QRIS ALFAMART BOGOR,77500
+2025-05-14,expense,Transportation,Gojek #2969,29000
+2025-05-15,expense,Subscriptions,iCloud storage #6176,15000
+2025-05-16,expense,Dining/Coffee,Kopi Kenangan es kopi,29500
+2025-05-16,expense,Transportation,SPBU Pertamina Pertamax,88500
+2025-05-18,expense,Utilities,tagihan air di PDAM,117000
+2025-05-19,expense,Dining/Coffee,Warteg Bahari makan malam,32000
+2025-05-19,expense,Entertainment,CGV nonton film,87000
+2025-05-19,expense,Utilities,KARTU DEBIT PLN 4189,130000
+2025-05-21,expense,Healthcare,periksa dokter di Klinik Sehat,310500
+2025-05-21,expense,Transportation,Pertalite di SPBU Pertamina,84500
+2025-05-21,expense,Utilities,PDAM tagihan air,119000
+2025-05-21,expense,Utilities,paket data di XL,81000
+2025-05-22,expense,Dining/Coffee,es kopi di Janji Jiwa,24000
+2025-05-22,expense,Transportation,KARTU DEBIT PARKIR 6602,9500
+2025-05-22,expense,Transportation,SPBU Pertamina isi bensin,94000
+2025-05-23,expense,Entertainment,Timezone main bareng teman,116500
+2025-05-23,expense,Transportation,Grab #445,54000
+2025-05-25,expense,Dining/Coffee,Ayam Geprek makan siang,41000
+2025-05-25,expense,Transportation,taksi online di Maxim,51500
+2025-05-25,income,Freelance,Invoice klien,1900000
+2025-05-25,income,Salary,Payroll deposit,8400000
+2025-05-26,expense,Dining/Coffee,Kopi Kenangan #8052,34000
+2025-05-26,expense,Dining/Coffee,QRIS AYAM GEPREK BEKASI,33000
+2025-05-26,expense,Dining/Coffee,paket hemat di McDonalds,46500
+2025-05-26,expense,Groceries,belanja harian di Alfamart,131000
+2025-05-26,expense,Transportation,KARTU DEBIT GOJEK 6488,32500
+2025-05-27,expense,Dining/Coffee,QRIS KOPI KENANGAN TANGERANG,26000
+2025-05-27,expense,Dining/Coffee,QRIS MCDONALDS TANGERANG,73000
+2025-05-27,expense,Education,print dan jilid di Fotokopi,38500
+2025-05-27,expense,Other,QRIS 3677,470000
+2025-05-27,expense,Transportation,QRIS MAXIM DEPOK,41000
+2025-05-28,expense,Transportation,SHOPEEPAY Gojek,57000
+2025-05-30,expense,Transportation,Grab #5029,107000
+2025-05-31,expense,Transportation,SHOPEEPAY Gojek,46000
+2025-06-01,expense,Housing,KARTU DEBIT BU RATNA 3494,1950000
+2025-06-01,expense,Transportation,GoRide di Gojek,28000
+2025-06-02,expense,Dining/Coffee,Warteg Bahari #5423,29500
+2025-06-02,expense,Dining/Coffee,nasi telur di Warteg Bahari,31000
+2025-06-02,expense,Transportation,QRIS GOJEK JKT,40000
+2025-06-03,expense,Dining/Coffee,makan malam di McDonalds,44000
+2025-06-03,expense,Entertainment,tiket konser di Tiket.com,595000
+2025-06-03,expense,Groceries,minyak goreng di Alfamart,75500
+2025-06-03,expense,Subscriptions,Spotify Premium #2836,59000
+2025-06-04,expense,Transportation,KARTU DEBIT GOJEK 7917,16500
+2025-06-05,expense,Dining/Coffee,KFC paket ayam,85500
+2025-06-05,expense,Groceries,snack dan minuman di Indomaret,49500
+2025-06-05,expense,Subscriptions,KARTU DEBIT CHATGPT SUBSCRIPTION 8388,340000
+2025-06-05,expense,Transportation,GrabCar di Grab,72000
+2025-06-05,expense,Transportation,SPBU Pertamina #2008,89000
+2025-06-06,expense,Healthcare,Kimia Farma obat flu,103000
+2025-06-08,expense,Dining/Coffee,OVO Fore Coffee,43000
+2025-06-09,expense,Shopping,DANA Shopee,585500
+2025-06-10,expense,Groceries,snack dan minuman di Indomaret,73000
+2025-06-10,expense,Other,Masjid infaq,110000
+2025-06-10,expense,Transportation,GoCar ke kantor di Gojek,41000
+2025-06-10,expense,Transportation,QRIS MRT JAKARTA BOGOR,17500
+2025-06-12,expense,Dining/Coffee,Kopi Kenangan es kopi,28500
+2025-06-12,expense,Subscriptions,YouTube Premium #3465,59000
+2025-06-13,expense,Dining/Coffee,Warteg Bahari nasi telur,24000
+2025-06-14,expense,Dining/Coffee,ayam geprek di Ayam Geprek,27000
+2025-06-14,expense,Groceries,Superindo daging ayam,160500
+2025-06-14,expense,Transportation,KARTU DEBIT GOJEK 5243,55500
+2025-06-14,expense,Utilities,Telkomsel #7838,121500
+2025-06-14,income,Freelance,Invoice klien,850000
+2025-06-14,income,Investment,Kupon SBN ORI,330000
+2025-06-15,expense,Groceries,Indomaret #7539,159500
+2025-06-15,expense,Other,KARTU DEBIT BIAYA ADMIN 6911,3500
+2025-06-15,expense,Subscriptions,iCloud storage #4886,15000
+2025-06-15,expense,Transportation,MRT Jakarta naik MRT,37500
+2025-06-15,expense,Transportation,OVO SPBU Pertamina,99500
+2025-06-15,expense,Transportation,ke stasiun di Grab,73000
+2025-06-16,expense,Dining/Coffee,GrabFood di Grab,65000
+2025-06-16,expense,Groceries,Superindo sayur dan buah,239500
+2025-06-17,expense,Transportation,SHOPEEPAY Gojek,17000
+2025-06-19,expense,Groceries,QRIS PASAR MINGGU BANDUNG,49000
+2025-06-19,expense,Transportation,Gojek GoRide,32500
+2025-06-20,expense,Utilities,PLN beli token PLN,229000
+2025-06-22,expense,Groceries,OVO Superindo,162500
+2025-06-22,expense,Transportation,Grab ke stasiun,107500
+2025-06-22,expense,Transportation,taksi online di Maxim,49500
+2025-06-22,expense,Utilities,KARTU DEBIT TELKOMSEL 2248,88000
+2025-06-23,expense,Transportation,QRIS KRL COMMUTERLINE TANGERANG,113000
+2025-06-24,expense,Dining/Coffee,Gojek pesan makanan,93500
+2025-06-24,expense,Transportation,LINKAJA Parkir,9000
+2025-06-24,expense,Transportation,QRIS GOJEK BEKASI,66500
+2025-06-24,expense,Utilities,QRIS PLN BSD,144500
+2025-06-25,income,Salary,Payroll deposit,8400000
+2025-06-26,expense,Dining/Coffee,QRIS GRAB BANDUNG,78000
+2025-06-26,expense,Other,GOPAY Ibu,460000
+2025-06-26,expense,Shopping,QRIS WATSONS JKT,176000
+2025-06-28,expense,Shopping,GOPAY Miniso,166500
+2025-06-29,expense,Entertainment,LINKAJA CGV,66500
+2025-07-01,expense,Other,POS 4149,220000
+2025-07-01,expense,Transportation,QRIS GOJEK BOGOR,41000
+2025-07-02,expense,Housing,Bu Ratna #4325,1950000
+2025-07-02,expense,Transportation,GoCar ke kantor di Gojek,63000
+2025-07-03,expense,Subscriptions,KARTU DEBIT SPOTIFY PREMIUM 845,59000
+2025-07-03,expense,Transportation,top up kartu di KRL Commuterline,92500
+2025-07-04,expense,Dining/Coffee,Belanja,61500
+2025-07-04,expense,Entertainment,Steam beli game,113500
+2025-07-05,expense,Dining/Coffee,KFC paket ayam,90000
+2025-07-05,expense,Groceries,Sayurbox sayur organik,249500
+2025-07-05,expense,Subscriptions,QRIS CHATGPT SUBSCRIPTION TANGERANG,340000
+2025-07-06,expense,Shopping,headset di Tokopedia,34500
+2025-07-06,expense,Transportation,pulang kantor di Gojek,35500
+2025-07-07,expense,Transportation,pulang kantor di Gojek,30000
+2025-07-08,expense,Education,Pembayaran,163000
+2025-07-09,expense,Dining/Coffee,KARTU DEBIT WARTEG BAHARI 7037,28000
+2025-07-10,expense,Dining/Coffee,QRIS WARTEG BAHARI BANDUNG,26500
+2025-07-10,expense,Transportation,KARTU DEBIT PARKIR 3099,12500
+2025-07-11,expense,Transportation,Grab #8152,56000
+2025-07-11,expense,Transportation,Parkir #6444,5500
+2025-07-12,expense,Dining/Coffee,QRIS WARUNG PADANG BOGOR,43000
+2025-07-12,expense,Dining/Coffee,latte di Kopi Kenangan,25500
+2025-07-12,expense,Shopping,QRIS TIKTOK SHOP BANDUNG,219000
+2025-07-12,expense,Subscriptions,YouTube Premium #9325,68000
+2025-07-14,expense,Dining/Coffee,Warung Padang nasi padang,31500
+2025-07-15,expense,Groceries,sayur organik di Sayurbox,119000
+2025-07-15,expense,Other,QRIS BIAYA ADMIN BSD,4000
+2025-07-15,expense,Subscriptions,iCloud storage #6576,15000
+2025-07-16,expense,Entertainment,QRIS XXI DEPOK,50000
+2025-07-17,expense,Dining/Coffee,es kopi di Janji Jiwa,24000
+2025-07-17,expense,Groceries,QRIS ALFAMART BEKASI,114000
+2025-07-18,expense,Dining/Coffee,es kopi di Kopi Kenangan,26500
+2025-07-18,expense,Transportation,QRIS GOJEK BEKASI,33500
+2025-07-18,expense,Utilities,KARTU DEBIT IURAN RT 3092,64500
+2025-07-19,expense,Dining/Coffee,Gojek GoFood makan malam,78000
+2025-07-19,expense,Dining/Coffee,Janji Jiwa kopi susu,21500
+2025-07-19,expense,Dining/Coffee,soto ayam di Bakso Pak Kumis,30000
+2025-07-20,expense,Groceries,Pasar Minggu ikan dan tempe,86500
+2025-07-21,expense,Entertainment,CGV #6216,77500
+2025-07-21,expense,Groceries,sayur dan lauk di Pasar Minggu,60000
+2025-07-21,income,Freelance,Honor narasumber,700000
+2025-07-23,expense,Dining/Coffee,KARTU DEBIT BAKSO PAK KUMIS 6287,35500
+2025-07-23,expense,Groceries,buah di Pasar Minggu,69000
+2025-07-23,expense,Utilities,beli token PLN di PLN,126500
+2025-07-24,expense,Dining/Coffee,Warteg Bahari makan siang,31000
+2025-07-24,expense,Dining/Coffee,pesan makanan di ShopeeFood,94500
+2025-07-25,expense,Groceries,belanja harian di Alfamart,66000
+2025-07-25,expense,Transportation,Maxim taksi online,22000
+2025-07-25,income,Salary,Monthly salary,8400000
+2025-07-27,expense,Other,QRIS IBU BOGOR,750000
+2025-07-27,income,Other,Refund Tokopedia,275000
+2025-07-29,expense,Other,transfer di Biaya admin,5500
+2025-07-29,expense,Transportation,Grab #8813,23500
+2025-07-29,expense,Transportation,KARTU DEBIT MAXIM 7886,28500
+2025-07-31,expense,Dining/Coffee,Bakso Pak Kumis bakso,35500
+2025-07-31,expense,Other,tarik tunai di ATM BCA,640000
+2025-07-31,expense,Shopping,LINKAJA Watsons,247500
+2025-07-31,expense,Utilities,PLN #1065,163500
+2025-08-01,expense,Dining/Coffee,pesan makanan di Gojek,119000
+2025-08-01,expense,Housing,OVO Bu Ratna,1950000
+2025-08-01,expense,Other,Masjid #8499,105000
+2025-08-01,expense,Transportation,OVO Gojek,27500
+2025-08-01,expense,Transportation,QRIS SPBU PERTAMINA JKT,82500
+2025-08-01,expense,Transportation,isi saldo kartu di TransJakarta,94500
+2025-08-02,expense,Transportation,SPBU Pertamina #7240,66000
+2025-08-03,expense,Entertainment,nonton film di CGV,68500
+2025-08-03,expense,Subscriptions,QRIS SPOTIFY PREMIUM BOGOR,59000
+2025-08-05,expense,Subscriptions,QRIS CHATGPT SUBSCRIPTION JKT,340000
+2025-08-07,expense,Healthcare,QRIS KLINIK SEHAT BSD,338000
+2025-08-08,expense,Dining/Coffee,Grab pesan makan siang,48000
+2025-08-08,expense,Groceries,Pasar Minggu buah,51000
+2025-08-08,expense,Utilities,DANA Iuran RT,92500
+2025-08-09,expense,Groceries,air mineral di Indomaret,119000
+2025-08-10,expense,Transportation,MRT Jakarta tiket MRT,27500
+2025-08-10,expense,Transportation,OVO Gojek,27500
+2025-08-11,expense,Dining/Coffee,nasi telur di Warteg Bahari,20000
+2025-08-12,expense,Groceries,KARTU DEBIT INDOMARET 253,187000
+2025-08-12,expense,Healthcare,vitamin C di Kimia Farma,95000
+2025-08-12,expense,Subscriptions,YouTube Premium #1380,68000
+2025-08-12,expense,Transportation,QRIS GOJEK TANGERANG,64500
+2025-08-13,expense,Groceries,GOPAY HappyFresh,271000
+2025-08-13,expense,Transportation,QRIS GOJEK DEPOK,37500
+2025-08-14,expense,Entertainment,QRIS CGV DEPOK,103000
+2025-08-14,expense,Transportation,Maxim #7543,28000
+2025-08-14,expense,Transportation,pulang kantor di Gojek,38000
+2025-08-15,expense,Shopping,Shopee order case HP,198000
+2025-08-15,expense,Shopping,headset di Tokopedia,261500
+2025-08-15,expense,Subscriptions,iCloud storage #3831,15000
+2025-08-15,expense,Transportation,POS 2928,28500
+2025-08-15,expense,Transportation,TransJakarta #9576,103500
+2025-08-17,expense,Transportation,Gojek pulang kantor,52500
+2025-08-19,expense,Education,Fotokopi print dan jilid,37500
+2025-08-20,expense,Dining/Coffee,kopi susu di Kopi Kenangan,30500
+2025-08-20,expense,Transportation,GoRide di Gojek,43000
+2025-08-21,expense,Dining/Coffee,es kopi di Kopi Kenangan,23000
+2025-08-21,expense,Healthcare,Halodoc konsultasi dokter,87500
+2025-08-21,expense,Transportation,QRIS PARKIR BSD,12500
+2025-08-22,expense,Dining/Coffee,KARTU DEBIT WARTEG BAHARI 6022,27000
+2025-08-22,expense,Dining/Coffee,SHOPEEPAY Warung Padang,51500
+2025-08-22,expense,Groceries,DANA Hypermart,624500
+2025-08-22,expense,Groceries,belanja bulanan di Hypermart,517000
+2025-08-22,expense,Utilities,isi ulang gas di Gas LPG,43000
+2025-08-23,expense,Groceries,QRIS PASAR MINGGU BANDUNG,72500
+2025-08-23,expense,Transportation,QRIS GOJEK BSD,22000
+2025-08-24,expense,Transportation,Gojek GoCar ke kantor,49500
+2025-08-25,income,Salary,Monthly salary,8400000
+2025-08-26,expense,Utilities,QRIS IURAN RT DEPOK,65500
+2025-08-27,expense,Dining/Coffee,ayam bakar di ShopeeFood,41500
+2025-08-27,expense,Other,Biaya admin #5779,6500
+2025-08-27,expense,Other,Ibu kirim uang bulanan,480000
+2025-08-28,expense,Other,KARTU DEBIT BIAYA ADMIN 4596,6500
+2025-08-28,expense,Other,KARTU DEBIT MASJID 3817,90000
+2025-08-28,expense,Other,transfer di Biaya admin,3500
+2025-08-28,expense,Transportation,LINKAJA Gojek,34500
+2025-08-29,expense,Utilities,paket data di XL,66500
+2025-08-30,expense,Dining/Coffee,Bakso Pak Kumis soto ayam,31500
+2025-08-30,expense,Dining/Coffee,OVO Janji Jiwa,24000
+2025-08-30,expense,Dining/Coffee,ayam bakar di ShopeeFood,39000
+2025-08-30,expense,Transportation,QRIS GRAB BEKASI,18500
+2025-08-31,expense,Dining/Coffee,KFC paket ayam,46500
+2025-09-01,expense,Dining/Coffee,Warteg Bahari makan malam,40000
+2025-09-01,expense,Transportation,QRIS GOJEK JKT,42500
+2025-09-02,expense,Dining/Coffee,makan siang di Mie Gacoan,50500
+2025-09-02,expense,Entertainment,LINKAJA CGV,105000
+2025-09-02,expense,Housing,Bu Ratna bayar kos bulan September,1950000
+2025-09-03,expense,Dining/Coffee,McDonalds #8185,71500
+2025-09-03,expense,Shopping,KARTU DEBIT SHOPEE 5203,260500
+2025-09-03,expense,Subscriptions,Spotify Premium #4112,59000
+2025-09-03,expense,Transportation,GOPAY Gojek,17000
+2025-09-03,expense,Transportation,Grab GrabBike,74500
+2025-09-03,expense,Transportation,GrabCar di Grab,73000
+2025-09-04,expense,Dining/Coffee,makan malam di Warteg Bahari,21000
+2025-09-04,expense,Transportation,GrabCar di Grab,87000
+2025-09-05,expense,Entertainment,Unknown merchant,1060000
+2025-09-05,expense,Other,DANA Masjid,185000
+2025-09-05,expense,Subscriptions,ChatGPT subscription #7983,340000
+2025-09-06,expense,Dining/Coffee,nasi padang di Warung Padang,35500
+2025-09-06,expense,Transportation,Grab ke stasiun,22500
+2025-09-07,expense,Dining/Coffee,pesan makanan di ShopeeFood,91000
+2025-09-07,expense,Groceries,Alfamart minyak goreng,94500
+2025-09-07,expense,Utilities,KARTU DEBIT PLN 9898,186000
+2025-09-08,expense,Dining/Coffee,QRIS GRAB TANGERANG,101500
+2025-09-10,expense,Dining/Coffee,DANA Bakso Pak Kumis,37000
+2025-09-10,expense,Transportation,QRIS GOJEK TANGERANG,49500
+2025-09-11,expense,Transportation,parkir kantor di Parkir,14000
+2025-09-12,expense,Dining/Coffee,KARTU DEBIT MIE GACOAN 8364,32000
+2025-09-12,expense,Dining/Coffee,Warung Padang #5453,40000
+2025-09-12,expense,Groceries,Pembayaran,90500
+2025-09-12,expense,Subscriptions,YouTube Premium #4179,68000
+2025-09-12,income,Investment,Kupon SBN ORI,210000
+2025-09-13,expense,Dining/Coffee,QRIS GRAB TANGERANG,64500
+2025-09-13,expense,Other,ATM BCA tarik tunai,515000
+2025-09-13,expense,Transportation,QRIS KRL COMMUTERLINE BSD,137500
+2025-09-14,expense,Dining/Coffee,Ayam Geprek makan siang,33000
+2025-09-15,expense,Entertainment,XXI #8155,84500
+2025-09-15,expense,Subscriptions,iCloud storage #7444,15000
+2025-09-15,expense,Transportation,KARTU DEBIT PARKIR 8348,7500
+2025-09-16,expense,Other,Biaya admin transfer,6000
+2025-09-16,expense,Other,Masjid infaq,35000
+2025-09-17,expense,Dining/Coffee,QRIS GOJEK BEKASI,67000
+2025-09-18,expense,Transportation,Misc payment,35000
+2025-09-19,expense,Dining/Coffee,KARTU DEBIT JANJI JIWA 8332,30000
+2025-09-19,expense,Dining/Coffee,es kopi di Janji Jiwa,30500
+2025-09-20,expense,Other,Belanja,6500
+2025-09-20,expense,Transportation,Grab GrabCar,19000
+2025-09-20,expense,Utilities,KARTU DEBIT PLN 5160,199500
+2025-09-20,expense,Utilities,PDAM tagihan air,78500
+2025-09-21,expense,Transportation,KARTU DEBIT GOJEK 1784,52000
+2025-09-22,expense,Transportation,OVO Gojek,30000
+2025-09-23,expense,Transportation,Gojek pulang kantor,19000
+2025-09-24,expense,Transportation,GrabBike di Grab,56000
+2025-09-25,expense,Groceries,deterjen di Alfamart,124500
+2025-09-25,expense,Other,QRIS BIAYA ADMIN BOGOR,4500
+2025-09-25,income,Salary,Monthly salary,8400000
+2025-09-27,expense,Dining/Coffee,Transfer 5105,32500
+2025-09-27,expense,Education,KARTU DEBIT GRAMEDIA 3852,135500
+2025-09-27,expense,Groceries,KARTU DEBIT PASAR MINGGU 6967,58000
+2025-09-27,expense,Other,Ibu kirim uang bulanan,560000
+2025-09-28,expense,Dining/Coffee,SHOPEEPAY ShopeeFood,51000
+2025-09-28,expense,Transportation,Parkir parkir kantor,9000
+2025-09-29,expense,Transportation,pulang kantor di Gojek,23500
+2025-09-30,expense,Groceries,LINKAJA Pasar Minggu,44000
+2025-09-30,expense,Transportation,Gojek pulang kantor,26000
+2025-10-02,expense,Dining/Coffee,POS 2246,21000
+2025-10-02,expense,Entertainment,nonton film di CGV,57500
+2025-10-02,expense,Groceries,belanja harian di Alfamart,196500
+2025-10-02,expense,Housing,SHOPEEPAY Bu Ratna,1950000
+2025-10-03,expense,Dining/Coffee,QRIS JANJI JIWA BEKASI,22000
+2025-10-03,expense,Subscriptions,Spotify Premium #1568,59000
+2025-10-04,expense,Transportation,KARTU DEBIT GOJEK 9802,23500
+2025-10-04,expense,Transportation,KARTU DEBIT PARKIR 1581,10000
+2025-10-04,expense,Transportation,Parkir parkir kantor,7000
+2025-10-05,expense,Entertainment,KARTU DEBIT XXI 249,64500
+2025-10-05,expense,Groceries,KARTU DEBIT SAYURBOX 302,138000
+2025-10-05,expense,Shopping,perlengkapan rumah di Lazada,281500
+2025-10-05,expense,Subscriptions,ChatGPT subscription #2010,340000
+2025-10-06,expense,Dining/Coffee,Debit 5163,33000
+2025-10-06,expense,Other,QRIS MASJID BEKASI,95000
+2025-10-07,expense,Dining/Coffee,Debit 1664,63000
+2025-10-09,expense,Dining/Coffee,KARTU DEBIT GOJEK 9702,86000
+2025-10-10,expense,Shopping,KARTU DEBIT TOKOPEDIA 6250,357500
+2025-10-10,expense,Transportation,LINKAJA MRT Jakarta,28000
+2025-10-11,expense,Dining/Coffee,QRIS GRAB BEKASI,95000
+2025-10-12,expense,Subscriptions,QRIS YOUTUBE PREMIUM DEPOK,68000
+2025-10-12,expense,Transportation,KARTU DEBIT GOJEK 6329,25500
+2025-10-12,expense,Utilities,KARTU DEBIT XL 1276,96500
+2025-10-13,expense,Transportation,Gojek GoRide,49500
+2025-10-14,expense,Dining/Coffee,Warung Padang nasi rendang,42500
+2025-10-14,expense,Other,transfer di Biaya admin,4000
+2025-10-15,expense,Subscriptions,iCloud storage #7392,15000
+2025-10-16,expense,Transportation,Gojek GoCar ke kantor,51500
+2025-10-16,expense,Transportation,Pertalite di SPBU Pertamina,104500
+2025-10-17,expense,Dining/Coffee,Kopi Kenangan #9979,33500
+2025-10-18,expense,Other,infaq di Masjid,160000
+2025-10-18,expense,Transportation,Grab #2470,91500
+2025-10-19,expense,Dining/Coffee,OVO Warteg Bahari,38500
+2025-10-19,expense,Other,Biaya admin transfer,5000
+2025-10-19,expense,Other,KARTU DEBIT BIAYA ADMIN 7956,3000
+2025-10-19,expense,Transportation,KARTU DEBIT GOJEK 7041,40000
+2025-10-20,expense,Dining/Coffee,makan siang di Ayam Geprek,28000
+2025-10-22,expense,Entertainment,QRIS STEAM BEKASI,183500
+2025-10-22,expense,Transportation,QRIS GRAB JKT,43000
+2025-10-22,income,Other,Cashback ShopeePay,90000
+2025-10-23,expense,Groceries,daging ayam di Superindo,139000
+2025-10-23,expense,Transportation,Parkir #578,5500
+2025-10-24,expense,Dining/Coffee,Starbucks latte,72000
+2025-10-24,expense,Transportation,naik MRT di MRT Jakarta,24500
+2025-10-25,expense,Dining/Coffee,KARTU DEBIT SHOPEEFOOD 7504,79500
+2025-10-25,expense,Utilities,Iuran RT #6519,65500
+2025-10-25,income,Salary,Gaji bulan Oktober,8400000
+2025-10-26,expense,Transportation,GOPAY MRT Jakarta,19500
+2025-10-26,expense,Transportation,KRL Commuterline top up kartu,157000
+2025-10-26,expense,Transportation,Parkir parkir kantor,10500
+2025-10-26,expense,Utilities,KARTU DEBIT PLN 3787,158500
+2025-10-27,expense,Dining/Coffee,Bakso Pak Kumis sate ayam,28000
+2025-10-28,expense,Dining/Coffee,SHOPEEPAY ShopeeFood,56500
+2025-10-28,expense,Healthcare,konsultasi dokter di Halodoc,92000
+2025-10-28,expense,Other,kirim uang bulanan di Ibu,670000
+2025-10-28,expense,Utilities,Transfer 5230,69500
+2025-10-29,expense,Dining/Coffee,DANA KFC,85500
+2025-10-30,expense,Dining/Coffee,Bakso Pak Kumis soto ayam,34000
+2025-10-30,expense,Dining/Coffee,QRIS BAKSO PAK KUMIS TANGERANG,39000
+2025-10-30,expense,Groceries,QRIS ALFAMART DEPOK,144000
+2025-10-30,expense,Transportation,Parkir #5723,9000
+2025-10-30,expense,Transportation,isi bensin di SPBU Pertamina,115500
+2025-10-31,expense,Groceries,Hypermart belanja bulanan,403000
+2025-10-31,expense,Transportation,parkir mall di Parkir,5500
+2025-11-01,expense,Transportation,GoCar ke kantor di Gojek,43000
+2025-11-02,expense,Transportation,Gojek #2893,36000
+2025-11-03,expense,Dining/Coffee,KARTU DEBIT MIE GACOAN 6044,38500
+2025-11-03,expense,Groceries,QRIS SUPERINDO JKT,265500
+2025-11-03,expense,Housing,KARTU DEBIT BU RATNA 8219,2100000
+2025-11-03,expense,Subscriptions,Spotify Premium #5369,59000
+2025-11-04,expense,Dining/Coffee,KARTU DEBIT FORE COFFEE 2979,38000
+2025-11-04,expense,Other,Belanja,215000
+2025-11-05,expense,Dining/Coffee,QRIS JANJI JIWA TANGERANG,19500
+2025-11-05,expense,Entertainment,KARTU DEBIT CGV 4187,91000
+2025-11-05,expense,Healthcare,QRIS HALODOC JKT,53500
+2025-11-05,expense,Subscriptions,ChatGPT subscription #6056,340000
+2025-11-05,expense,Transportation,QRIS PARKIR JKT,8500
+2025-11-05,expense,Utilities,OVO Telkomsel,89500
+2025-11-06,expense,Dining/Coffee,QRIS BAKSO PAK KUMIS BOGOR,32000
+2025-11-06,expense,Utilities,QRIS TELKOMSEL BEKASI,100000
+2025-11-07,expense,Shopping,QRIS SHOPEE BEKASI,134000
+2025-11-07,expense,Transportation,pulang kantor di Gojek,14500
+2025-11-08,expense,Entertainment,Steam #728,95500
+2025-11-08,expense,Shopping,QRIS TIKTOK SHOP JKT,103000
+2025-11-08,expense,Transportation,MRT Jakarta naik MRT,29500
+2025-11-10,expense,Transportation,QRIS 2039,40500
+2025-11-10,expense,Utilities,PLN beli token PLN,123500
+2025-11-11,expense,Shopping,Shopee #6056,312500
+2025-11-11,expense,Shopping,belanja online di Tokopedia,285500
+2025-11-12,expense,Other,Misc payment,5000
+2025-11-12,expense,Subscriptions,YouTube Premium #4690,68000
+2025-11-13,expense,Healthcare,Halodoc #2253,72000
+2025-11-14,expense,Entertainment,KARTU DEBIT MOBILE LEGENDS 8061,119000
+2025-11-15,expense,Groceries,QRIS INDOMARET BSD,155500
+2025-11-15,expense,Subscriptions,iCloud storage #3128,15000
+2025-11-15,expense,Transportation,Grab #7108,62500
+2025-11-16,expense,Dining/Coffee,QRIS GOJEK TANGERANG,80000
+2025-11-17,expense,Transportation,Gojek #6829,39500
+2025-11-17,expense,Transportation,LINKAJA Parkir,12500
+2025-11-18,expense,Dining/Coffee,Gojek GoFood makan malam,64000
+2025-11-18,expense,Dining/Coffee,Warung Padang nasi rendang,35500
+2025-11-18,expense,Groceries,belanja harian di Alfamart,67500
+2025-11-18,expense,Other,Masjid infaq,130000
+2025-11-18,income,Freelance,Honor narasumber,1150000
+2025-11-20,expense,Dining/Coffee,Gojek GoFood makan malam,58000
+2025-11-20,expense,Dining/Coffee,KARTU DEBIT SHOPEEFOOD 4644,65500
+2025-11-20,expense,Dining/Coffee,es kopi di Kopi Kenangan,25500
+2025-11-21,expense,Dining/Coffee,QRIS BAKSO PAK KUMIS BOGOR,38500
+2025-11-21,expense,Transportation,QRIS E-TOLL BSD,140000
+2025-11-22,expense,Dining/Coffee,GrabFood di Grab,71500
+2025-11-22,expense,Transportation,Gojek pulang kantor,30500
+2025-11-22,expense,Transportation,QRIS PARKIR BSD,13500
+2025-11-22,expense,Utilities,PLN beli token PLN,146500
+2025-11-23,expense,Entertainment,KARTU DEBIT TIMEZONE 3350,106500
+2025-11-23,expense,Entertainment,QRIS SHOPEE BANDUNG,98000
+2025-11-24,expense,Other,KARTU DEBIT BIAYA ADMIN 6020,4500
+2025-11-24,expense,Transportation,Gojek GoCar ke kantor,28000
+2025-11-24,expense,Transportation,Parkir parkir kantor,4000
+2025-11-25,expense,Transportation,Gojek GoRide,44500
+2025-11-25,income,Salary,Payroll deposit,8400000
+2025-11-26,expense,Dining/Coffee,Janji Jiwa #1704,21000
+2025-11-26,expense,Other,DANA Ibu,670000
+2025-11-27,expense,Dining/Coffee,KARTU DEBIT WARTEG BAHARI 8766,32500
+2025-11-27,expense,Groceries,Indomaret belanja harian,47500
+2025-11-27,expense,Other,infaq di Masjid,55000
+2025-11-27,expense,Transportation,KARTU DEBIT PARKIR 5107,6500
+2025-11-29,expense,Groceries,Sayurbox belanja online,220500
+2025-11-29,income,Freelance,Ngajar privat,2950000
+2025-11-30,expense,Groceries,deterjen di Alfamart,192000
+2025-11-30,expense,Transportation,SHOPEEPAY Gojek,63500
+2025-12-01,expense,Dining/Coffee,makan siang di Ayam Geprek,45000
+2025-12-01,expense,Education,print dan jilid di Fotokopi,22500
+2025-12-01,expense,Utilities,iuran kebersihan dan keamanan di Iuran RT,71500
+2025-12-02,expense,Dining/Coffee,GrabFood di Grab,95500
+2025-12-02,expense,Housing,KARTU DEBIT BU RATNA 6189,2100000
+2025-12-03,expense,Dining/Coffee,KARTU DEBIT KOPI KENANGAN 6694,32000
+2025-12-03,expense,Groceries,KARTU DEBIT PASAR MINGGU 6393,46500
+2025-12-03,expense,Subscriptions,Spotify Premium #6737,59000
+2025-12-04,expense,Dining/Coffee,Mie Gacoan #2423,48500
+2025-12-04,expense,Entertainment,tiket nonton di CGV,61500
+2025-12-04,expense,Groceries,QRIS SUPERINDO BEKASI,379500
+2025-12-04,expense,Utilities,tagihan air di PDAM,143000
+2025-12-05,expense,Entertainment,QRIS SHOPEE TANGERANG,102500
+2025-12-05,expense,Subscriptions,ChatGPT subscription #1810,340000
+2025-12-05,income,Investment,Dividen BBCA,170000
+2025-12-06,expense,Transportation,DANA Gojek,46000
+2025-12-07,expense,Dining/Coffee,makan malam di Warteg Bahari,32500
+2025-12-07,expense,Other,KARTU DEBIT BIAYA ADMIN 9883,3500
+2025-12-09,expense,Dining/Coffee,Grab #4931,101500
+2025-12-09,expense,Groceries,belanja harian di Alfamart,72000
+2025-12-09,expense,Transportation,KARTU DEBIT PARKIR 2189,6000
+2025-12-09,expense,Transportation,Parkir #4448,13000
+2025-12-10,expense,Dining/Coffee,QRIS WARTEG BAHARI TANGERANG,25500
+2025-12-10,expense,Groceries,belanja mingguan di Alfamidi,194500
+2025-12-10,expense,Other,Toko Kado kado ulang tahun teman,105000
+2025-12-11,expense,Dining/Coffee,Bakso Pak Kumis bakso,49500
+2025-12-12,expense,Dining/Coffee,soto ayam di Bakso Pak Kumis,32500
+2025-12-12,expense,Shopping,Pembayaran,591500
+2025-12-12,expense,Shopping,Shopee kaos,537500
+2025-12-12,expense,Subscriptions,YouTube Premium #995,68000
+2025-12-13,expense,Transportation,Gojek #4799,26500
+2025-12-15,expense,Dining/Coffee,ayam geprek di Ayam Geprek,45000
+2025-12-15,expense,Subscriptions,iCloud storage #7050,15000
+2025-12-16,expense,Entertainment,QRIS ANCOL BANDUNG,225500
+2025-12-16,expense,Transportation,Pembayaran,36500
+2025-12-16,expense,Transportation,QRIS GRAB JKT,65000
+2025-12-18,expense,Groceries,Indomaret #2527,82000
+2025-12-19,expense,Other,infaq di Masjid,30000
+2025-12-21,expense,Dining/Coffee,McDonalds #5417,78000
+2025-12-21,expense,Dining/Coffee,OVO Warteg Bahari,27000
+2025-12-22,expense,Dining/Coffee,KARTU DEBIT KOPI KENANGAN 1843,45500
+2025-12-22,expense,Shopping,LINKAJA Zalora,544500
+2025-12-22,expense,Transportation,TransJakarta #8157,129000
+2025-12-23,expense,Dining/Coffee,GOPAY Kopi Kenangan,30000
+2025-12-23,expense,Shopping,QRIS LAZADA JKT,171000
+2025-12-25,expense,Dining/Coffee,KARTU DEBIT GOJEK 2265,111000
+2025-12-25,expense,Dining/Coffee,kopi susu di Janji Jiwa,31500
+2025-12-25,income,Salary,Payroll deposit,8400000
+2025-12-26,expense,Groceries,KARTU DEBIT ALFAMIDI 6612,233500
+2025-12-26,expense,Groceries,belanja online di Sayurbox,85000
+2025-12-26,expense,Transportation,Pertalite di SPBU Pertamina,45500
+2025-12-26,expense,Transportation,QRIS GRAB JKT,84500
+2025-12-26,expense,Utilities,isi ulang gas di Gas LPG,72000
+2025-12-27,expense,Other,QRIS IBU BSD,410000
+2025-12-28,expense,Dining/Coffee,Belanja,83000
+2025-12-28,expense,Utilities,token listrik di PLN,213500
+2025-12-28,income,Salary,Bonus akhir tahun,8400000
+2025-12-29,expense,Groceries,KARTU DEBIT SUPERINDO 7561,389500
+2025-12-30,expense,Other,Masjid #4510,25000
+2025-12-30,expense,Transportation,Grab GrabBike,101000
+2025-12-30,expense,Utilities,beli pulsa di Tokopedia,92500
+2025-12-31,expense,Dining/Coffee,makan siang di Warteg Bahari,33500
+2025-12-31,expense,Transportation,Gojek GoCar ke kantor,63500
+2025-12-31,expense,Transportation,QRIS GOJEK BEKASI,44500
+2026-01-01,expense,Dining/Coffee,Kopi Kenangan #9064,24000
+2026-01-01,expense,Shopping,QRIS LAZADA TANGERANG,324500
+2026-01-01,expense,Transportation,KARTU DEBIT GOJEK 1798,43500
+2026-01-02,expense,Dining/Coffee,Warteg Bahari makan malam,40000
+2026-01-02,expense,Housing,KARTU DEBIT BU RATNA 8602,2100000
+2026-01-03,expense,Dining/Coffee,Bakso Pak Kumis #5239,34500
+2026-01-03,expense,Dining/Coffee,GOPAY Warteg Bahari,30000
+2026-01-03,expense,Dining/Coffee,Warung Padang nasi rendang,37500
+2026-01-03,expense,Entertainment,tiket nonton di CGV,50000
+2026-01-03,expense,Subscriptions,Spotify Premium #5967,59000
+2026-01-04,expense,Entertainment,QRIS XXI JKT,90000
+2026-01-04,expense,Other,transfer di Biaya admin,3000
+2026-01-05,expense,Subscriptions,ChatGPT subscription #4367,340000
+2026-01-06,expense,Other,ATM BCA tarik tunai,185000
+2026-01-07,expense,Transportation,QRIS GOJEK TANGERANG,49000
+2026-01-08,expense,Groceries,QRIS SAYURBOX BOGOR,247000
+2026-01-09,expense,Dining/Coffee,Bakso Pak Kumis #7342,49500
+2026-01-09,expense,Dining/Coffee,es kopi di Janji Jiwa,24500
+2026-01-10,expense,Groceries,GOPAY Pasar Minggu,46000
+2026-01-11,expense,Dining/Coffee,KARTU DEBIT KOPI KENANGAN 3583,41000
+2026-01-11,expense,Transportation,OVO Maxim,38500
+2026-01-11,expense,Transportation,QRIS GRAB DEPOK,37000
+2026-01-12,expense,Subscriptions,YouTube Premium #3733,68000
+2026-01-13,expense,Dining/Coffee,Misc payment,20000
+2026-01-13,expense,Transportation,QRIS GOJEK TANGERANG,29500
+2026-01-14,expense,Education,Fotokopi #2946,21500
+2026-01-14,expense,Transportation,Parkir parkir kantor,7500
+2026-01-15,expense,Dining/Coffee,QRIS JANJI JIWA BSD,18000
+2026-01-15,expense,Subscriptions,SHOPEEPAY iCloud storage,15000
+2026-01-15,expense,Transportation,Debit 3075,62000
+2026-01-15,expense,Transportation,GOPAY Parkir,12000
+2026-01-16,expense,Dining/Coffee,KARTU DEBIT WARUNG PADANG 475,35000
+2026-01-16,expense,Transportation,Grab #7256,65000
+2026-01-17,expense,Transportation,Grab GrabCar,112000
+2026-01-17,expense,Utilities,Gas LPG #5136,49000
+2026-01-18,expense,Education,beli buku di Gramedia,281500
+2026-01-18,expense,Transportation,DANA KRL Commuterline,82000
+2026-01-18,expense,Transportation,Unknown merchant,69000
+2026-01-19,expense,Dining/Coffee,Grab pesan makan siang,75000
+2026-01-20,expense,Dining/Coffee,Fore Coffee #9388,35000
+2026-01-20,expense,Groceries,KARTU DEBIT ALFAMART 755,153000
+2026-01-21,expense,Dining/Coffee,Warteg Bahari makan siang,22500
+2026-01-21,expense,Dining/Coffee,makan siang di Ayam Geprek,26500
+2026-01-21,expense,Groceries,daging ayam di Superindo,257500
+2026-01-21,expense,Transportation,TransJakarta isi saldo kartu,155500
+2026-01-21,income,Freelance,Pembayaran proyek desain logo,1050000
+2026-01-22,expense,Dining/Coffee,QRIS AYAM GEPREK BANDUNG,28500
+2026-01-22,expense,Transportation,GOPAY KRL Commuterline,115000
+2026-01-22,expense,Utilities,iuran kebersihan dan keamanan di Iuran RT,68000
+2026-01-24,expense,Dining/Coffee,Kopi Kenangan es kopi,23500
+2026-01-25,expense,Groceries,QRIS ALFAMART BEKASI,64500
+2026-01-25,expense,Utilities,GOPAY PLN,169500
+2026-01-25,income,Salary,Gaji bulan Januari,8900000
+2026-01-26,expense,Other,Ibu #479,775000
+2026-01-26,expense,Utilities,PLN #6584,226000
+2026-01-27,expense,Entertainment,Mobile Legends #9158,166000
+2026-01-27,expense,Transportation,GOPAY Gojek,34500
+2026-01-27,expense,Transportation,QRIS MAXIM TANGERANG,13500
+2026-02-01,expense,Other,KARTU DEBIT BIAYA ADMIN 5877,6000
+2026-02-01,expense,Transportation,Gojek GoCar ke kantor,45500
+2026-02-02,expense,Housing,QRIS BU RATNA BEKASI,2100000
+2026-02-02,expense,Transportation,Parkir parkir kantor,5500
+2026-02-03,expense,Subscriptions,Spotify Premium #4155,59000
+2026-02-04,expense,Healthcare,obat batuk di Apotek K24,96000
+2026-02-04,expense,Utilities,token listrik di PLN,229500
+2026-02-05,expense,Dining/Coffee,KARTU DEBIT WARTEG BAHARI 257,35000
+2026-02-05,expense,Other,Masjid #3708,195000
+2026-02-05,expense,Subscriptions,KARTU DEBIT CHATGPT SUBSCRIPTION 8343,340000
+2026-02-06,expense,Education,QRIS GRAMEDIA TANGERANG,218500
+2026-02-06,expense,Utilities,GOPAY PLN,192500
+2026-02-07,expense,Dining/Coffee,KARTU DEBIT WARTEG BAHARI 9290,30000
+2026-02-07,expense,Dining/Coffee,makan malam di KFC,68500
+2026-02-07,expense,Groceries,KARTU DEBIT SAYURBOX 8586,209000
+2026-02-07,expense,Healthcare,QRIS KIMIA FARMA BOGOR,85000
+2026-02-08,expense,Dining/Coffee,LINKAJA Ayam Geprek,38000
+2026-02-08,expense,Transportation,QRIS MRT JAKARTA DEPOK,19500
+2026-02-09,expense,Dining/Coffee,QRIS GRAB JKT,64500
+2026-02-09,expense,Dining/Coffee,QRIS KOPI KENANGAN BSD,30500
+2026-02-09,expense,Dining/Coffee,makan siang di Ayam Geprek,42500
+2026-02-09,expense,Housing,servis AC kamar di Tukang AC,215000
+2026-02-09,expense,Other,Teman #9027,270000
+2026-02-10,expense,Dining/Coffee,SHOPEEPAY Bakso Pak Kumis,31500
+2026-02-11,expense,Dining/Coffee,SHOPEEPAY Bakso Pak Kumis,45500
+2026-02-11,expense,Entertainment,OVO CGV,88500
+2026-02-11,expense,Transportation,pulang kantor di Gojek,55500
+2026-02-11,income,Freelance,Jasa edit video,1950000
+2026-02-12,expense,Groceries,QRIS 7644,70500
+2026-02-12,expense,Other,KARTU DEBIT MASJID 4103,110000
+2026-02-12,expense,Subscriptions,KARTU DEBIT YOUTUBE PREMIUM 384,68000
+2026-02-12,expense,Transportation,OVO Gojek,35000
+2026-02-13,expense,Dining/Coffee,QRIS AYAM GEPREK BANDUNG,34000
+2026-02-13,expense,Education,DANA Kursus Bahasa,787500
+2026-02-14,expense,Dining/Coffee,latte di Fore Coffee,34000
+2026-02-14,expense,Dining/Coffee,pesan makanan di Gojek,102000
+2026-02-14,expense,Other,Masjid #1562,85000
+2026-02-15,expense,Dining/Coffee,Sushi Tei #706,221500
+2026-02-15,expense,Groceries,Superindo #4994,373500
+2026-02-15,expense,Subscriptions,iCloud storage #4862,15000
+2026-02-15,expense,Utilities,QRIS PLN TANGERANG,146000
+2026-02-16,expense,Other,QRIS MASJID TANGERANG,40000
+2026-02-17,expense,Entertainment,CGV #5102,106000
+2026-02-17,expense,Transportation,Gojek GoCar ke kantor,30500
+2026-02-18,expense,Other,Biaya admin transfer,4000
+2026-02-19,expense,Healthcare,periksa dokter di Klinik Sehat,255000
+2026-02-20,expense,Groceries,KARTU DEBIT ALFAMART 2695,126500
+2026-02-21,expense,Dining/Coffee,DANA Kopi Kenangan,22500
+2026-02-21,expense,Dining/Coffee,Warteg Bahari #2840,36000
+2026-02-21,expense,Groceries,Superindo #2020,307500
+2026-02-22,expense,Entertainment,Ancol #441,237500
+2026-02-22,expense,Transportation,Parkir #1378,10000
+2026-02-23,expense,Groceries,SHOPEEPAY Indomaret,131000
+2026-02-23,expense,Groceries,sabun dan shampo di Indomaret,211000
+2026-02-23,expense,Transportation,Parkir #8365,8500
+2026-02-25,expense,Dining/Coffee,Warteg Bahari makan siang,27500
+2026-02-25,income,Salary,Payroll deposit,8900000
+2026-02-26,expense,Dining/Coffee,QRIS 7467,91000
+2026-02-26,expense,Other,Ibu kirim uang bulanan,440000
+2026-02-26,expense,Transportation,DANA Gojek,34500
+2026-02-26,expense,Transportation,Maxim ojek online,30000
+2026-02-27,expense,Dining/Coffee,QRIS 6592,75500
+2026-02-27,expense,Transportation,Gojek pulang kantor,42500
+2026-02-28,expense,Shopping,baju di TikTok Shop,69000
+2026-02-28,expense,Transportation,Gojek pulang kantor,26500
+2026-03-01,expense,Dining/Coffee,nasi telur di Warteg Bahari,31000
+2026-03-01,expense,Healthcare,DANA Kimia Farma,81000
+2026-03-01,expense,Transportation,parkir mall di Parkir,11500
+2026-03-01,expense,Utilities,Telkomsel pulsa,135000
+2026-03-02,expense,Dining/Coffee,QRIS WARTEG BAHARI BANDUNG,31000
+2026-03-02,expense,Groceries,LINKAJA Alfamart,132500
+2026-03-02,expense,Groceries,LINKAJA Pasar Minggu,62000
+2026-03-03,expense,Entertainment,tiket bioskop di XXI,82000
+2026-03-03,expense,Groceries,QRIS INDOMARET BEKASI,167500
+2026-03-03,expense,Groceries,belanja harian di Alfamart,169000
+2026-03-03,expense,Housing,bayar kos bulan Maret di Bu Ratna,2100000
+2026-03-03,expense,Subscriptions,DANA Spotify Premium,59000
+2026-03-04,expense,Groceries,Pasar Minggu buah,42000
+2026-03-04,expense,Transportation,Maxim ojek online,34000
+2026-03-04,expense,Utilities,Telkomsel paket data,65000
+2026-03-05,expense,Dining/Coffee,OVO Mie Gacoan,52000
+2026-03-05,expense,Dining/Coffee,latte di Starbucks,93000
+2026-03-05,expense,Other,infaq di Masjid,70000
+2026-03-05,expense,Subscriptions,ChatGPT subscription #6640,340000
+2026-03-05,income,Freelance,Pembayaran proyek desain logo,1600000
+2026-03-06,income,Salary,THR Lebaran,8900000
+2026-03-07,expense,Healthcare,POS 6363,48500
+2026-03-07,expense,Transportation,parkir kantor di Parkir,7500
+2026-03-08,expense,Transportation,QRIS GOJEK BANDUNG,54500
+2026-03-11,expense,Other,transfer di Biaya admin,6000
+2026-03-11,expense,Shopping,KARTU DEBIT LAZADA 4218,136500
+2026-03-12,expense,Subscriptions,QRIS YOUTUBE PREMIUM BOGOR,68000
+2026-03-13,expense,Dining/Coffee,QRIS WARTEG BAHARI DEPOK,44500
+2026-03-13,expense,Transportation,OVO KRL Commuterline,111500
+2026-03-14,expense,Dining/Coffee,KARTU DEBIT STARBUCKS 9572,103500
+2026-03-14,expense,Dining/Coffee,Warung Padang #7657,45500
+2026-03-15,expense,Subscriptions,QRIS ICLOUD STORAGE BOGOR,15000
+2026-03-15,expense,Transportation,Gojek GoCar ke kantor,25500
+2026-03-15,expense,Transportation,OVO KAI Access,977000
+2026-03-15,expense,Transportation,SPBU Pertamina Pertalite,85500
+2026-03-16,expense,Dining/Coffee,QRIS WARTEG BAHARI TANGERANG,35000
+2026-03-16,expense,Transportation,Gojek pulang kantor,32500
+2026-03-16,expense,Transportation,Grab #9537,70000
+2026-03-17,expense,Dining/Coffee,KARTU DEBIT KOPI KENANGAN 8354,32500
+2026-03-17,expense,Other,KARTU DEBIT BAZNAS 1006,45000
+2026-03-17,expense,Other,Masjid infaq,60000
+2026-03-17,expense,Transportation,SPBU Pertamina #5409,77500
+2026-03-20,expense,Entertainment,XXI tiket bioskop,105500
+2026-03-20,expense,Other,KARTU DEBIT KELUARGA 954,1050000
+2026-03-20,expense,Transportation,OVO Gojek,53500
+2026-03-21,expense,Dining/Coffee,SHOPEEPAY Ayam Geprek,38500
+2026-03-21,expense,Entertainment,LINKAJA Timezone,129500
+2026-03-21,expense,Other,Biaya admin transfer,3500
+2026-03-21,expense,Other,KARTU DEBIT KELUARGA 6315,1035000
+2026-03-21,expense,Transportation,OVO Gojek,48000
+2026-03-21,expense,Utilities,PLN token listrik,181000
+2026-03-22,expense,Groceries,sabun dan shampo di Indomaret,82500
+2026-03-22,expense,Transportation,GrabCar di Grab,71000
+2026-03-22,expense,Transportation,KARTU DEBIT GOJEK 7905,24500
+2026-03-23,expense,Dining/Coffee,QRIS MIE GACOAN BSD,36500
+2026-03-24,expense,Transportation,KAI Access #6392,1111000
+2026-03-24,expense,Transportation,KARTU DEBIT GOJEK 8480,45000
+2026-03-24,expense,Transportation,QRIS GRAB DEPOK,60500
+2026-03-25,expense,Dining/Coffee,kopi susu di Kopi Kenangan,32500
+2026-03-25,expense,Other,ATM BCA tarik tunai,695000
+2026-03-25,expense,Transportation,QRIS GOJEK BANDUNG,45000
+2026-03-25,income,Salary,Payroll deposit,8900000
+2026-03-26,expense,Groceries,HappyFresh #236,218000
+2026-03-27,expense,Dining/Coffee,kopi susu di Kopi Kenangan,46500
+2026-03-28,expense,Other,Ibu #9648,755000
+2026-03-29,expense,Other,Masjid #679,130000
+2026-03-29,expense,Transportation,Gojek GoRide,46000
+2026-03-29,expense,Transportation,KRL Commuterline #798,136500
+2026-03-29,income,Investment,Bunga deposito,175000
+2026-03-30,income,Other,Cashback ShopeePay,110000
+2026-03-31,expense,Other,Masjid infaq,95000
+2026-04-01,expense,Dining/Coffee,KARTU DEBIT WARTEG BAHARI 4401,36000
+2026-04-01,expense,Dining/Coffee,Misc payment,32000
+2026-04-01,expense,Dining/Coffee,sate ayam di Bakso Pak Kumis,28000
+2026-04-01,expense,Education,QRIS FOTOKOPI BANDUNG,23500
+2026-04-01,expense,Transportation,Gojek #4865,27500
+2026-04-01,expense,Transportation,Grab GrabCar,59500
+2026-04-01,income,Freelance,Fee freelance web,1000000
+2026-04-02,expense,Dining/Coffee,Bakso Pak Kumis #6458,42000
+2026-04-02,expense,Transportation,QRIS MRT JAKARTA JKT,37500
+2026-04-03,expense,Groceries,buah di Pasar Minggu,36000
+2026-04-03,expense,Housing,bayar kos bulan April di Bu Ratna,2100000
+2026-04-03,expense,Subscriptions,OVO Spotify Premium,59000
+2026-04-04,expense,Dining/Coffee,makan siang di Mie Gacoan,31500
+2026-04-04,expense,Entertainment,Steam #1308,252000
+2026-04-05,expense,Subscriptions,ChatGPT subscription #2813,340000
+2026-04-05,expense,Transportation,QRIS KRL COMMUTERLINE BSD,111000
+2026-04-06,expense,Transportation,POS 7703,26500
+2026-04-07,expense,Other,QRIS BIAYA ADMIN BANDUNG,3000
+2026-04-07,expense,Transportation,QRIS E-TOLL BOGOR,186500
+2026-04-08,expense,Entertainment,LINKAJA Mobile Legends,157500
+2026-04-08,expense,Groceries,KARTU DEBIT ALFAMIDI 344,127500
+2026-04-09,expense,Dining/Coffee,KFC paket ayam,48000
+2026-04-10,expense,Dining/Coffee,Bakso Pak Kumis bakso,43500
+2026-04-10,expense,Shopping,LINKAJA Shopee,286500
+2026-04-11,expense,Shopping,Tokopedia #9735,268000
+2026-04-11,expense,Utilities,Iuran RT iuran kebersihan dan keamanan,68500
+2026-04-12,expense,Groceries,Belanja,619000
+2026-04-12,expense,Subscriptions,YouTube Premium #7153,68000
+2026-04-12,expense,Transportation,E-toll top up e-toll,202000
+2026-04-13,expense,Dining/Coffee,Janji Jiwa kopi susu,23500
+2026-04-13,expense,Dining/Coffee,QRIS 2690,24500
+2026-04-14,expense,Dining/Coffee,QRIS STARBUCKS JKT,84500
+2026-04-15,expense,Dining/Coffee,paket hemat di McDonalds,89500
+2026-04-15,expense,Subscriptions,iCloud storage #5250,15000
+2026-04-15,expense,Transportation,Gojek GoRide,25000
+2026-04-15,expense,Transportation,Parkir parkir kantor,6500
+2026-04-17,expense,Healthcare,OVO Kimia Farma,173000
+2026-04-17,expense,Utilities,DANA Telkomsel,100000
+2026-04-18,expense,Dining/Coffee,QRIS WARTEG BAHARI BANDUNG,27000
+2026-04-20,expense,Dining/Coffee,QRIS WARTEG BAHARI BANDUNG,24000
+2026-04-20,expense,Healthcare,vitamin di Apotek K24,63000
+2026-04-20,expense,Other,QRIS BIAYA ADMIN BSD,3000
+2026-04-20,expense,Transportation,LINKAJA Gojek,29500
+2026-04-21,expense,Groceries,Alfamart deterjen,161000
+2026-04-22,expense,Groceries,Superindo daging ayam,149000
+2026-04-22,expense,Transportation,GoCar ke kantor di Gojek,39500
+2026-04-23,expense,Transportation,QRIS SPBU PERTAMINA BANDUNG,83000
+2026-04-23,expense,Utilities,Pembayaran,68500
+2026-04-24,expense,Dining/Coffee,KARTU DEBIT JANJI JIWA 687,27500
+2026-04-24,expense,Education,KARTU DEBIT FOTOKOPI 7168,20500
+2026-04-24,expense,Entertainment,QRIS MOBILE LEGENDS JKT,79000
+2026-04-24,expense,Utilities,paket data di Telkomsel,94000
+2026-04-25,income,Salary,Payroll deposit,8900000
+2026-04-26,expense,Transportation,Gojek #6239,34500
+2026-04-27,expense,Dining/Coffee,QRIS GRAB TANGERANG,116000
+2026-04-27,expense,Other,Ibu #2874,575000
+2026-04-27,expense,Transportation,GrabBike di Grab,76000
+2026-04-28,expense,Dining/Coffee,makan siang di Mie Gacoan,40000
+2026-04-28,expense,Entertainment,nonton film di CGV,80500
+2026-04-30,expense,Entertainment,KARTU DEBIT ANCOL 7238,227000
+2026-04-30,expense,Shopping,Belanja,226000
+2026-04-30,expense,Utilities,OVO Telkomsel,91000
+2026-05-01,expense,Utilities,Telkomsel paket data,85500
+2026-05-02,expense,Housing,bayar kos bulan Mei di Bu Ratna,2100000
+2026-05-03,expense,Subscriptions,KARTU DEBIT SPOTIFY PREMIUM 191,59000
+2026-05-04,expense,Groceries,belanja online di Sayurbox,165500
+2026-05-05,expense,Other,patungan di Teman,75000
+2026-05-05,expense,Subscriptions,ChatGPT subscription #7779,340000
+2026-05-06,expense,Transportation,DANA Gojek,54500
+2026-05-07,expense,Transportation,Belanja,41000
+2026-05-08,expense,Transportation,Grab ke stasiun,111000
+2026-05-08,expense,Transportation,QRIS GRAB JKT,60000
+2026-05-09,expense,Dining/Coffee,KARTU DEBIT KOPI KENANGAN 1096,29500
+2026-05-09,expense,Groceries,Transfer 4208,247500
+2026-05-09,expense,Groceries,belanja harian di Indomaret,145000
+2026-05-09,expense,Other,Biaya admin #4756,4000
+2026-05-10,expense,Dining/Coffee,SHOPEEPAY Starbucks,98000
+2026-05-11,expense,Dining/Coffee,makan malam di Warteg Bahari,26000
+2026-05-11,expense,Shopping,Tokopedia #7808,261000
+2026-05-11,expense,Utilities,QRIS PLN TANGERANG,213500
+2026-05-12,expense,Subscriptions,YouTube Premium #3364,68000
+2026-05-13,expense,Transportation,Gojek GoRide,51500
+2026-05-14,expense,Entertainment,Timezone #2026,119500
+2026-05-15,expense,Dining/Coffee,Debit 7007,31000
+2026-05-15,expense,Subscriptions,iCloud storage #7613,15000
+2026-05-15,expense,Transportation,Gojek GoCar ke kantor,29000
+2026-05-16,expense,Dining/Coffee,Kopi Kenangan es kopi,32500
+2026-05-16,expense,Transportation,QRIS PARKIR BEKASI,9500
+2026-05-17,expense,Entertainment,nonton film di CGV,89000
+2026-05-17,expense,Groceries,KARTU DEBIT SUPERINDO 4932,167500
+2026-05-17,expense,Groceries,Superindo sayur dan buah,296500
+2026-05-17,expense,Transportation,MRT Jakarta tiket MRT,23000
+2026-05-18,expense,Dining/Coffee,Ayam Geprek #3686,33500
+2026-05-18,expense,Dining/Coffee,DANA Janji Jiwa,17500
+2026-05-18,expense,Transportation,Grab #3771,79000
+2026-05-18,expense,Transportation,SPBU Pertamina Pertalite,60000
+2026-05-20,expense,Dining/Coffee,KARTU DEBIT MIE GACOAN 735,36500
+2026-05-20,expense,Other,QRIS MASJID BOGOR,160000
+2026-05-20,expense,Transportation,SPBU Pertamina Pertalite,132500
+2026-05-21,expense,Dining/Coffee,QRIS AYAM GEPREK BOGOR,35000
+2026-05-21,expense,Groceries,OVO Sayurbox,77000
+2026-05-21,expense,Transportation,isi bensin di SPBU Pertamina,86500
+2026-05-21,income,Freelance,Jasa edit video,1350000
+2026-05-24,expense,Groceries,sayur dan lauk di Pasar Minggu,38500
+2026-05-24,expense,Shopping,KARTU DEBIT IKEA 2790,510000
+2026-05-24,expense,Transportation,Grab GrabBike,91000
+2026-05-24,expense,Transportation,pulang kantor di Gojek,47500
+2026-05-24,expense,Utilities,KARTU DEBIT TELKOMSEL 1821,152000
+2026-05-25,expense,Dining/Coffee,QRIS GRAB BSD,66000
+2026-05-25,expense,Transportation,GoRide di Gojek,46500
+2026-05-25,income,Salary,Gaji bulan Mei,8900000
+2026-05-26,expense,Groceries,GOPAY Sayurbox,176500
+2026-05-26,expense,Transportation,GoRide di Gojek,44000
+2026-05-27,expense,Other,QRIS IBU DEPOK,655000
+2026-05-28,expense,Transportation,KARTU DEBIT SPBU PERTAMINA 7065,81000
+2026-05-29,expense,Dining/Coffee,KARTU DEBIT JANJI JIWA 9947,23500
+2026-05-29,expense,Dining/Coffee,QRIS FORE COFFEE BOGOR,29500
+2026-05-29,expense,Dining/Coffee,Starbucks kopi,68500
+2026-05-29,expense,Entertainment,QRIS MOBILE LEGENDS BOGOR,151000
+2026-05-29,expense,Entertainment,tiket nonton di CGV,75500
+2026-05-31,expense,Utilities,Telkomsel pulsa,109000
+2026-06-01,expense,Dining/Coffee,soto ayam di Bakso Pak Kumis,29500
+2026-06-01,expense,Housing,KARTU DEBIT BU RATNA 4109,2100000
+2026-06-01,expense,Shopping,perlengkapan rumah di Lazada,280500
+2026-06-01,expense,Transportation,KRL Commuterline top up kartu,150500
+2026-06-02,expense,Dining/Coffee,DANA Gojek,73500
+2026-06-02,expense,Dining/Coffee,QRIS WARTEG BAHARI BOGOR,39000
+2026-06-02,expense,Shopping,Lazada perlengkapan rumah,168000
+2026-06-02,expense,Transportation,GoCar ke kantor di Gojek,35500
+2026-06-02,income,Freelance,Pembayaran proyek desain logo,2650000
+2026-06-03,expense,Subscriptions,Spotify Premium #3047,59000
+2026-06-04,expense,Dining/Coffee,QRIS WARTEG BAHARI JKT,36000
+2026-06-05,expense,Dining/Coffee,Grab GrabFood,88000
+2026-06-05,expense,Other,Biaya admin transfer,4500
+2026-06-05,expense,Subscriptions,ChatGPT subscription #7009,340000
+2026-06-05,expense,Transportation,QRIS MAXIM DEPOK,34500
+2026-06-07,expense,Dining/Coffee,QRIS SHOPEEFOOD BANDUNG,71000
+2026-06-07,expense,Groceries,telur dan mie instan di Indomaret,59500
+2026-06-08,expense,Transportation,Gojek #3364,54500
+2026-06-09,expense,Dining/Coffee,KARTU DEBIT KOPI KENANGAN 819,31500
+2026-06-09,expense,Dining/Coffee,QRIS JANJI JIWA DEPOK,19000
+2026-06-10,expense,Transportation,KARTU DEBIT TRANSJAKARTA 1586,82000
+2026-06-10,expense,Utilities,iuran kebersihan dan keamanan di Iuran RT,70500
+2026-06-10,expense,Utilities,token listrik di PLN,223000
+2026-06-11,expense,Groceries,SHOPEEPAY Pasar Minggu,39000
+2026-06-11,expense,Groceries,Superindo sayur dan buah,213500
+2026-06-11,expense,Other,patungan di Teman,285000
+2026-06-11,expense,Transportation,Parkir parkir kantor,10500
+2026-06-12,expense,Dining/Coffee,Kopi Kenangan latte,35500
+2026-06-12,expense,Healthcare,QRIS APOTEK K24 BEKASI,47000
+2026-06-12,expense,Subscriptions,QRIS YOUTUBE PREMIUM BEKASI,68000
+2026-06-13,expense,Transportation,Grab GrabBike,61500
+2026-06-14,expense,Other,QRIS TOKO KADO BANDUNG,260000
+2026-06-14,expense,Utilities,beli token PLN di PLN,205000
+2026-06-15,expense,Groceries,DANA Alfamart,102500
+2026-06-15,expense,Subscriptions,iCloud storage #7975,15000
+2026-06-15,expense,Transportation,Gojek #1510,42000
+2026-06-15,expense,Transportation,Gojek GoCar ke kantor,31500
+2026-06-15,expense,Transportation,QRIS GOJEK TANGERANG,31500
+2026-06-15,expense,Transportation,QRIS GRAB BEKASI,69500
+2026-06-15,expense,Utilities,isi ulang gas di Gas LPG,54500
+2026-06-15,income,Investment,Bunga deposito,95000
+2026-06-16,expense,Dining/Coffee,mie dan es teh di Mie Gacoan,49000
+2026-06-16,expense,Other,KARTU DEBIT BIAYA ADMIN 6681,3500
+2026-06-17,expense,Transportation,SPBU Pertamina #2893,89500
+2026-06-19,expense,Shopping,Uniqlo kemeja,216500
+2026-06-21,expense,Other,ATM BCA tarik tunai,205000
+2026-06-21,expense,Transportation,GoRide di Gojek,59000
+2026-06-22,expense,Transportation,Gojek #3938,36000
+2026-06-23,expense,Groceries,QRIS HYPERMART DEPOK,465000
+2026-06-23,expense,Other,POS 1447,80000
+2026-06-24,expense,Groceries,buah dan sayur di HappyFresh,289500
+2026-06-24,expense,Other,GOPAY Biaya admin,3000
+2026-06-24,expense,Transportation,KARTU DEBIT GOJEK 3230,62500
+2026-06-24,expense,Transportation,QRIS GOJEK DEPOK,54500
+2026-06-25,expense,Education,KARTU DEBIT KURSUS BAHASA 2205,1300000
+2026-06-25,expense,Transportation,QRIS GRAB BOGOR,24500
+2026-06-25,income,Salary,Monthly salary,8900000
+2026-06-26,expense,Utilities,KARTU DEBIT XL 5167,115500
+2026-06-27,expense,Dining/Coffee,LINKAJA Warteg Bahari,30000
+2026-06-27,expense,Groceries,Bayar,50500
+2026-06-28,expense,Other,DANA Ibu,605000
+2026-06-29,expense,Dining/Coffee,Grab #8559,88500
+2026-06-29,expense,Dining/Coffee,makan siang di Ayam Geprek,47000
+2026-06-29,expense,Entertainment,QRIS MOBILE LEGENDS BEKASI,94500
+2026-06-30,expense,Transportation,Gojek pulang kantor,24000
+2026-07-01,expense,Dining/Coffee,Sushi Tei makan malam bareng teman,274500
+2026-07-01,expense,Groceries,deterjen di Alfamart,98000
+2026-07-01,expense,Other,transfer di Biaya admin,3500
+2026-07-02,expense,Utilities,Bayar,194000
+2026-07-03,expense,Housing,GOPAY Bu Ratna,2100000
+2026-07-03,expense,Subscriptions,Spotify Premium #8567,59000
+2026-07-03,expense,Transportation,Grab ke stasiun,70500
+2026-07-04,expense,Transportation,KARTU DEBIT GOJEK 2706,42000
+2026-07-05,expense,Groceries,Indomaret #4600,130500
+2026-07-05,expense,Other,KARTU DEBIT BIAYA ADMIN 4659,5500
+2026-07-05,expense,Shopping,baju di TikTok Shop,169000
+2026-07-05,expense,Subscriptions,ChatGPT subscription #8674,340000
+2026-07-06,expense,Transportation,Parkir parkir mall,8500
+2026-07-07,expense,Dining/Coffee,KARTU DEBIT AYAM GEPREK 4602,38500
+2026-07-07,expense,Transportation,QRIS GRAB BSD,73000
+2026-07-07,expense,Transportation,QRIS PARKIR TANGERANG,9500
+2026-07-08,expense,Groceries,Superindo belanja mingguan,389500
+2026-07-09,expense,Dining/Coffee,LINKAJA ShopeeFood,75000
+2026-07-10,expense,Dining/Coffee,DANA Warteg Bahari,29500
+2026-07-10,expense,Entertainment,KARTU DEBIT CGV 9333,51000
+2026-07-11,expense,Groceries,Superindo belanja mingguan,394500
+2026-07-11,expense,Groceries,belanja harian di Indomaret,136500
+2026-07-11,expense,Transportation,KARTU DEBIT MAXIM 4111,48500
+2026-07-12,expense,Dining/Coffee,KARTU DEBIT AYAM GEPREK 5081,27500
+2026-07-12,expense,Groceries,QRIS INDOMARET BEKASI,46000
+2026-07-12,expense,Subscriptions,QRIS YOUTUBE PREMIUM DEPOK,68000
+2026-07-13,expense,Dining/Coffee,Transfer 6789,21500
+2026-07-13,expense,Dining/Coffee,Warteg Bahari nasi telur,27000
+2026-07-13,expense,Transportation,MRT Jakarta #3667,27500
+2026-07-14,expense,Dining/Coffee,makan malam di Warteg Bahari,23000
+2026-07-15,expense,Dining/Coffee,QRIS WARTEG BAHARI BSD,22000
+2026-07-15,expense,Dining/Coffee,Warung Padang nasi padang,30000
+2026-07-15,expense,Entertainment,KARTU DEBIT XXI 9839,90500
+2026-07-15,expense,Subscriptions,QRIS ICLOUD STORAGE BANDUNG,15000
+2026-07-16,expense,Education,KARTU DEBIT DICODING 5507,348000
+2026-07-16,expense,Other,KARTU DEBIT MASJID 299,105000
+2026-07-17,expense,Dining/Coffee,QRIS STARBUCKS BSD,90000
+2026-07-18,expense,Groceries,QRIS SUPERINDO JKT,317500
+2026-07-18,expense,Transportation,Grab ke stasiun,39000
+2026-07-19,expense,Shopping,KARTU DEBIT ZALORA 4350,316500
+2026-07-19,expense,Transportation,pulang kantor di Gojek,44000
+2026-07-20,expense,Dining/Coffee,QRIS FORE COFFEE BEKASI,31500
+2026-07-21,expense,Dining/Coffee,KARTU DEBIT AYAM GEPREK 3783,31500
+2026-07-21,expense,Shopping,KARTU DEBIT SHOPEE 4931,227000
+2026-07-22,expense,Transportation,KRL Commuterline top up e-money,174000
+2026-07-24,expense,Utilities,POS 1045,69000
+2026-07-25,expense,Entertainment,KARTU DEBIT MOBILE LEGENDS 5710,89500
+2026-07-25,expense,Healthcare,QRIS HALODOC BEKASI,92500
+2026-07-25,expense,Transportation,QRIS GOJEK BOGOR,35000
+2026-07-25,income,Salary,Payroll deposit,8900000
+2026-07-26,expense,Transportation,Maxim ojek online,38500
+2026-07-26,expense,Transportation,parkir kantor di Parkir,6500
+2026-07-27,expense,Other,kirim uang bulanan di Ibu,660000
+2026-07-28,expense,Transportation,Grab #4790,57500
+2026-07-28,expense,Transportation,SHOPEEPAY Gojek,28000
+2026-07-31,expense,Utilities,Bayar,48500
+2026-08-01,expense,Dining/Coffee,Bakso Pak Kumis soto ayam,31000
+2026-08-01,expense,Transportation,Gojek GoRide,26500
+2026-08-01,expense,Transportation,SPBU Pertamina Pertamax,114000
+2026-08-02,expense,Groceries,Pembayaran,191500
+2026-08-02,expense,Housing,SHOPEEPAY Bu Ratna,2100000
+2026-08-02,expense,Transportation,Maxim taksi online,21000
+2026-08-02,expense,Transportation,QRIS SPBU PERTAMINA JKT,132500
+2026-08-03,expense,Subscriptions,Spotify Premium #2117,59000
+2026-08-04,expense,Entertainment,XXI tiket bioskop,51000
+2026-08-04,expense,Groceries,QRIS ALFAMART DEPOK,180000
+2026-08-04,expense,Transportation,KARTU DEBIT PARKIR 5417,8500
+2026-08-05,expense,Subscriptions,ChatGPT subscription #6640,340000
+2026-08-05,expense,Transportation,GOPAY Parkir,6000
+2026-08-06,expense,Transportation,Gojek #9814,33500
+2026-08-07,expense,Dining/Coffee,Unknown merchant,94000
+2026-08-07,expense,Other,KARTU DEBIT BIAYA ADMIN 2071,4000
+2026-08-07,expense,Transportation,QRIS GRAB DEPOK,76500
+2026-08-08,expense,Dining/Coffee,soto ayam di Bakso Pak Kumis,46500
+2026-08-09,expense,Groceries,KARTU DEBIT INDOMARET 4115,157500
+2026-08-09,expense,Other,infaq di Masjid,110000
+2026-08-11,expense,Dining/Coffee,McDonalds makan malam,91000
+2026-08-11,expense,Dining/Coffee,makan malam di McDonalds,52500
+2026-08-11,expense,Other,Bayar,3000
+2026-08-11,expense,Transportation,QRIS GRAB BOGOR,68500
+2026-08-12,expense,Subscriptions,OVO YouTube Premium,68000
+2026-08-15,expense,Subscriptions,iCloud storage #6332,15000
+2026-08-15,expense,Transportation,QRIS SPBU PERTAMINA BSD,114500
+2026-08-16,expense,Dining/Coffee,pesan makan siang di Grab,41500
+2026-08-17,expense,Dining/Coffee,OVO Starbucks,83500
+2026-08-17,expense,Dining/Coffee,nasi telur di Warteg Bahari,27000
+2026-08-17,expense,Utilities,QRIS PLN BEKASI,216500
+2026-08-18,expense,Dining/Coffee,QRIS STARBUCKS DEPOK,87000
+2026-08-19,expense,Education,QRIS FOTOKOPI BEKASI,39500
+2026-08-20,expense,Healthcare,Kimia Farma obat flu,135000
+2026-08-21,expense,Dining/Coffee,POS 8696,20500
+2026-08-22,expense,Dining/Coffee,KARTU DEBIT BAKSO PAK KUMIS 5710,32000
+2026-08-22,expense,Dining/Coffee,Warteg Bahari #7309,28500
+2026-08-22,expense,Shopping,IKEA #2775,222500
+2026-08-24,expense,Groceries,QRIS ALFAMIDI BEKASI,144000
+2026-08-24,expense,Transportation,GOPAY Grab,45000
+2026-08-24,expense,Transportation,Pertalite di SPBU Pertamina,128000
+2026-08-24,expense,Utilities,QRIS IURAN RT BSD,66000
+2026-08-24,expense,Utilities,paket data di Telkomsel,71000
+2026-08-25,expense,Dining/Coffee,GOPAY Fore Coffee,35500
+2026-08-25,expense,Transportation,Parkir #4193,10000
+2026-08-25,expense,Utilities,Iuran RT iuran kebersihan dan keamanan,62000
+2026-08-25,income,Salary,Gaji bulan Agustus,8900000
+2026-08-27,expense,Groceries,snack dan minuman di Indomaret,185500
+2026-08-27,expense,Other,Ibu #2142,635000
+2026-08-27,expense,Transportation,Gojek GoCar ke kantor,35500
+2026-08-27,expense,Transportation,QRIS MRT JAKARTA BEKASI,31500
+2026-08-27,income,Freelance,Pembayaran proyek desain logo,1600000
+2026-08-28,expense,Dining/Coffee,LINKAJA Ayam Geprek,42000
+2026-08-28,expense,Transportation,QRIS SPBU PERTAMINA BSD,69500
+2026-08-30,expense,Entertainment,top up diamond game di Shopee,67000
+2026-08-30,expense,Other,QRIS BIAYA ADMIN TANGERANG,3000
+2026-08-30,expense,Shopping,SHOPEEPAY Shopee,196000
+2026-08-31,expense,Transportation,Parkir parkir kantor,9000
+2026-09-02,expense,Dining/Coffee,QRIS GRAB JKT,90500
+2026-09-02,expense,Housing,bayar kos bulan September di Bu Ratna,2100000
+2026-09-03,expense,Dining/Coffee,latte di Fore Coffee,38000
+2026-09-03,expense,Subscriptions,Spotify Premium #3639,59000
+2026-09-03,expense,Transportation,Debit 2785,18500
+2026-09-03,expense,Transportation,Gojek #5205,31500
+2026-09-04,expense,Utilities,SHOPEEPAY Iuran RT,80500
+2026-09-05,expense,Dining/Coffee,Grab pesan makan siang,68000
+2026-09-05,expense,Groceries,beras 5kg di Alfamidi,142000
+2026-09-05,expense,Subscriptions,DANA ChatGPT subscription,340000
+2026-09-06,expense,Dining/Coffee,Fore Coffee #5484,38000
+2026-09-06,expense,Dining/Coffee,OVO Starbucks,63000
+2026-09-06,expense,Groceries,OVO Indomaret,74500
+2026-09-07,expense,Groceries,Alfamidi belanja mingguan,201500
+2026-09-07,expense,Transportation,GrabCar di Grab,61000
+2026-09-09,expense,Utilities,PLN token listrik,204500
+2026-09-10,expense,Transportation,Parkir parkir mall,8500
+2026-09-11,expense,Other,Biaya admin #7607,3500
+2026-09-12,expense,Entertainment,QRIS TIMEZONE BSD,90000
+2026-09-12,expense,Groceries,DANA Alfamart,167500
+2026-09-12,expense,Healthcare,vitamin di Apotek K24,62000
+2026-09-12,expense,Subscriptions,YouTube Premium #5489,68000
+2026-09-14,expense,Dining/Coffee,Fore Coffee #7893,46000
+2026-09-14,expense,Entertainment,QRIS CGV BOGOR,88500
+2026-09-14,expense,Shopping,SHOPEEPAY Miniso,193500
+2026-09-14,expense,Transportation,KARTU DEBIT GRAB 5374,98500
+2026-09-15,expense,Subscriptions,iCloud storage #6852,15000
+2026-09-15,expense,Transportation,Gojek GoRide,54500
+2026-09-15,expense,Utilities,PDAM tagihan air,86500
+2026-09-16,expense,Transportation,LINKAJA SPBU Pertamina,115500
+2026-09-16,income,Other,Cashback ShopeePay,145000
+2026-09-17,expense,Dining/Coffee,Bayar,65500
+2026-09-17,expense,Shopping,Lazada #7174,89500
+2026-09-17,expense,Transportation,KARTU DEBIT PARKIR 373,6500
+2026-09-18,expense,Dining/Coffee,Gojek GoFood makan malam,73500
+2026-09-18,expense,Transportation,ke stasiun di Grab,47000
+2026-09-19,expense,Dining/Coffee,OVO Gojek,61500
+2026-09-19,expense,Dining/Coffee,paket hemat di McDonalds,75000
+2026-09-19,expense,Shopping,QRIS WATSONS BOGOR,93500
+2026-09-19,expense,Transportation,Grab #1255,44500
+2026-09-19,expense,Transportation,LINKAJA Gojek,39000
+2026-09-20,expense,Entertainment,POS 5773,148000
+2026-09-20,expense,Transportation,ke stasiun di Grab,85500
+2026-09-21,expense,Groceries,belanja harian di Alfamart,164500
+2026-09-21,expense,Transportation,TransJakarta #2591,108500
+2026-09-21,expense,Utilities,LINKAJA PLN,185500
+2026-09-23,expense,Groceries,Indomaret #7822,58000
+2026-09-24,expense,Dining/Coffee,Bakso Pak Kumis bakso,35500
+2026-09-24,expense,Entertainment,Timezone bowling,111000
+2026-09-25,expense,Transportation,GoCar ke kantor di Gojek,40000
+2026-09-25,income,Investment,Bunga deposito,290000
+2026-09-25,income,Salary,Transfer gaji PT Maju Jaya,8900000
+2026-09-26,expense,Transportation,GoRide di Gojek,67500
+2026-09-26,expense,Transportation,pulang kantor di Gojek,35000
+2026-09-28,expense,Other,Ibu kirim uang bulanan,540000
+2026-09-28,expense,Transportation,Maxim ojek online,25000
+2026-09-29,expense,Transportation,pulang kantor di Gojek,36000
+2026-09-30,expense,Groceries,susu dan roti di Alfamart,59000
+2026-10-01,expense,Transportation,LINKAJA Parkir,3500
+2026-10-02,expense,Other,infaq di Masjid,185000
+2026-10-02,expense,Utilities,token listrik di PLN,235000
+2026-10-03,expense,Groceries,Superindo sayur dan buah,190500
+2026-10-03,expense,Housing,Bu Ratna #5627,2100000
+2026-10-03,expense,Subscriptions,LINKAJA Spotify Premium,59000
+2026-10-03,expense,Transportation,Gojek GoCar ke kantor,28500
+2026-10-03,expense,Transportation,TransJakarta #9434,142500
+2026-10-03,expense,Transportation,top up kartu di KRL Commuterline,109000
+2026-10-03,expense,Utilities,QRIS PLN BSD,241000
+2026-10-04,expense,Healthcare,Kimia Farma obat flu,113500
+2026-10-04,expense,Utilities,QRIS IURAN RT DEPOK,92000
+2026-10-05,expense,Dining/Coffee,pesan makanan di ShopeeFood,57500
+2026-10-05,expense,Subscriptions,ChatGPT subscription #5063,340000
+2026-10-06,expense,Transportation,E-toll saldo tol,146500
+2026-10-07,expense,Other,QRIS MASJID TANGERANG,110000
+2026-10-07,expense,Transportation,pulang kantor di Gojek,31000
+2026-10-08,expense,Dining/Coffee,Kopi Kenangan latte,39500
+2026-10-08,expense,Dining/Coffee,OVO Gojek,64500
+2026-10-08,expense,Dining/Coffee,QRIS GOJEK DEPOK,90000
+2026-10-10,expense,Entertainment,Mobile Legends top up diamond,220000
+2026-10-10,expense,Groceries,QRIS ALFAMART DEPOK,58000
+2026-10-12,expense,Groceries,susu dan roti di Alfamart,137500
+2026-10-12,expense,Subscriptions,QRIS YOUTUBE PREMIUM BSD,68000
+2026-10-13,expense,Entertainment,LINKAJA CGV,53500
+2026-10-13,expense,Entertainment,Transfer 4419,94500
+2026-10-15,expense,Subscriptions,iCloud storage #885,15000
+2026-10-16,expense,Transportation,KRL Commuterline #1559,147000
+2026-10-17,expense,Entertainment,QRIS CGV BOGOR,58000
+2026-10-17,expense,Other,KARTU DEBIT BIAYA ADMIN 6175,6000
+2026-10-18,expense,Dining/Coffee,OVO Janji Jiwa,23500
+2026-10-18,expense,Shopping,Shopee #5111,286500
+2026-10-18,expense,Transportation,QRIS GRAB BSD,78500
+2026-10-18,expense,Transportation,taksi online di Maxim,18500
+2026-10-19,expense,Dining/Coffee,Ayam Geprek makan siang,30000
+2026-10-19,expense,Transportation,MRT Jakarta tiket MRT,20500
+2026-10-19,expense,Utilities,QRIS XL BSD,86500
+2026-10-20,expense,Dining/Coffee,Kopi Kenangan #7246,28500
+2026-10-23,expense,Groceries,Alfamart #6600,88000
+2026-10-23,expense,Transportation,naik MRT di MRT Jakarta,28500
+2026-10-23,expense,Utilities,SHOPEEPAY Iuran RT,90500
+2026-10-24,expense,Dining/Coffee,Gojek pesan makanan,97000
+2026-10-25,expense,Groceries,Superindo daging ayam,231500
+2026-10-25,expense,Shopping,QRIS 6481,337000
+2026-10-25,income,Salary,Transfer gaji PT Maju Jaya,8900000
+2026-10-26,expense,Dining/Coffee,ayam bakar di ShopeeFood,100000
+2026-10-27,expense,Dining/Coffee,Fore Coffee americano,26500
+2026-10-28,expense,Other,QRIS IBU TANGERANG,420000
+2026-10-29,expense,Dining/Coffee,SHOPEEPAY Ayam Geprek,45500
+2026-10-29,expense,Dining/Coffee,Warteg Bahari makan siang,37000
+2026-10-30,expense,Groceries,belanja mingguan di Alfamidi,140500
+2026-10-31,expense,Other,ATM BCA tarik tunai,265000
+2026-10-31,expense,Transportation,Maxim taksi online,40000
+2026-10-31,expense,Transportation,parkir kantor di Parkir,8000
+2026-11-01,expense,Dining/Coffee,GOPAY Kopi Kenangan,30500
+2026-11-02,expense,Dining/Coffee,Ayam Geprek makan siang,37000
+2026-11-02,expense,Dining/Coffee,GrabFood di Grab,71500
+2026-11-03,expense,Dining/Coffee,Debit 7418,56500
+2026-11-03,expense,Housing,Bu Ratna #5269,2100000
+2026-11-03,expense,Shopping,SHOPEEPAY Watsons,141500
+2026-11-03,expense,Subscriptions,Spotify Premium #5123,59000
+2026-11-04,expense,Dining/Coffee,nasi padang di Warung Padang,33000
+2026-11-04,expense,Groceries,QRIS INDOMARET BSD,64500
+2026-11-05,expense,Dining/Coffee,Ayam Geprek ayam geprek,32000
+2026-11-05,expense,Subscriptions,ChatGPT subscription #9132,340000
+2026-11-05,expense,Utilities,Telkomsel paket data,109500
