@@ -8,7 +8,7 @@ import json
 import sys
 import urllib.request
 from typing import Any
-from urllib.error import URLError
+from urllib.error import HTTPError, URLError
 
 # 127.0.0.1, not "localhost": on Windows "localhost" resolves to ::1 first while
 # uvicorn listens on IPv4 only, so every request stalls ~2s before falling back.
@@ -41,6 +41,11 @@ def call(method: str, path: str, body: Any = None) -> Any:
     try:
         with urllib.request.urlopen(req) as resp:
             return json.loads(resp.read())
+    except HTTPError as exc:
+        # HTTPError is a URLError subclass; without this branch a 4xx/5xx would
+        # masquerade as "the API is down".
+        detail = exc.read().decode(errors="replace")
+        sys.exit(f"{method} {path} failed with HTTP {exc.code}: {detail}")
     except URLError:
         sys.exit("Cannot reach the API. Start it first: uvicorn app.main:app --reload")
 
