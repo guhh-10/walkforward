@@ -1,6 +1,7 @@
 const BASE_URL = '/api';
 
-type Params = Record<string, string | number | boolean | undefined>;
+type ParamValue = string | number | boolean | undefined | readonly (string | number)[];
+type Params = Record<string, ParamValue>;
 
 /** Normalised error for every failed request: {detail, code} from the backend. */
 export class ApiError extends Error {
@@ -18,7 +19,13 @@ export class ApiError extends Error {
 function buildUrl(path: string, params?: Params): string {
   const search = new URLSearchParams();
   for (const [key, value] of Object.entries(params ?? {})) {
-    if (value !== undefined) search.set(key, String(value));
+    if (value === undefined) continue;
+    // Repeated keys (e.g. account_ids=1&account_ids=2) need append, not set.
+    if (Array.isArray(value)) {
+      for (const item of value) search.append(key, String(item));
+    } else {
+      search.set(key, String(value));
+    }
   }
   const query = search.toString();
   return `${BASE_URL}${path}${query ? `?${query}` : ''}`;
@@ -43,15 +50,15 @@ async function readError(response: Response): Promise<{ code: string; detail: st
   return { code: 'HTTP_ERROR', detail: `Request failed (${response.status}).` };
 }
 
-export async function request<T>(
-  path: string,
-  options: {
-    params?: Params;
-    signal?: AbortSignal;
-    method?: 'GET' | 'POST' | 'PUT';
-    body?: unknown;
-  } = {},
-): Promise<T> {
+interface RequestOptions {
+  params?: Params;
+  signal?: AbortSignal;
+  method?: 'GET' | 'POST' | 'PUT' | 'PATCH' | 'DELETE';
+  body?: unknown;
+}
+
+/** Runs the fetch and turns any failure into an `ApiError`. */
+async function send(path: string, options: RequestOptions): Promise<Response> {
   const { body } = options;
   let response: Response;
   try {
@@ -73,7 +80,20 @@ export async function request<T>(
     const { code, detail } = await readError(response);
     throw new ApiError(response.status, code, detail);
   }
+  return response;
+}
+
+export async function request<T>(path: string, options: RequestOptions = {}): Promise<T> {
+  const response = await send(path, options);
+  // 204 No Content (e.g. DELETE) has an empty body and nothing to parse.
+  if (response.status === 204) return undefined as T;
   return (await response.json()) as T;
+}
+
+/** Fetches a text response such as the transactions CSV export. */
+export async function requestText(path: string, options: RequestOptions = {}): Promise<string> {
+  const response = await send(path, options);
+  return await response.text();
 }
 
 export function getHealth(signal?: AbortSignal): Promise<{ status: string }> {

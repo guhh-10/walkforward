@@ -1,4 +1,4 @@
-import { CURRENCY } from '../config';
+import { DEFAULT_CURRENCY } from '../config';
 
 /** Locale-aware formatters. Built once per language and shared through the i18n provider. */
 export interface Formatters {
@@ -13,13 +13,14 @@ export interface Formatters {
 }
 
 /**
- * Builds the date and number formatters for a locale. The currency stays IDR
- * regardless of language; only the numeral and date formatting change.
+ * Builds the date and number formatters for a locale and workspace currency.
+ * Both change together: the numerals/dates follow `locale`, the money symbol
+ * follows `currency` (workspace setting, USD by default).
  */
-export function createFormatters(locale: string): Formatters {
+export function createFormatters(locale: string, currency: string = DEFAULT_CURRENCY): Formatters {
   const currencyFormat = new Intl.NumberFormat(locale, {
     style: 'currency',
-    currency: CURRENCY,
+    currency,
     minimumFractionDigits: 0,
     maximumFractionDigits: 2,
   });
@@ -29,7 +30,7 @@ export function createFormatters(locale: string): Formatters {
   });
   const compactCurrencyFormat = new Intl.NumberFormat(locale, {
     style: 'currency',
-    currency: CURRENCY,
+    currency,
     notation: 'compact',
     maximumFractionDigits: 1,
   });
@@ -51,7 +52,7 @@ export function createFormatters(locale: string): Formatters {
 
   return {
     currency: (value) => currencyFormat.format(value),
-    /** "+Rp1.000" / "-Rp1.000"; zero has no sign. */
+    /** "+$1,000" / "-$1,000"; zero has no sign. */
     signed: (value) => {
       const sign = value > 0 ? '+' : value < 0 ? '-' : '';
       return `${sign}${currencyFormat.format(Math.abs(value))}`;

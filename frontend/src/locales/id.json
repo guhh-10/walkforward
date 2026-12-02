@@ -4,10 +4,14 @@
   },
   "nav": {
     "ariaLabel": "Utama",
+    "dashboard": "Beranda",
     "overview": "Ringkasan",
     "transactions": "Transaksi",
+    "investments": "Investasi",
+    "goals": "Tujuan",
     "review": "Antrean tinjauan",
     "forecast": "Ramalan",
+    "forecasting": "Peramalan",
     "categories": "Kategori",
     "model": "Evaluasi model",
     "settings": "Pengaturan",
@@ -125,7 +129,9 @@
   "status": {
     "PREDICTED": "Untuk ditinjau",
     "CONFIRMED": "Dikonfirmasi",
-    "MANUALLY_CORRECTED": "Dikoreksi"
+    "MANUALLY_CORRECTED": "Dikoreksi",
+    "CLEARED": "Selesai",
+    "PENDING": "Tertunda"
   },
   "transactions": {
     "title": "Transaksi",
@@ -151,15 +157,78 @@
     },
     "column": {
       "merchant": "Pedagang & detail",
+      "account": "Akun",
       "category": "Kategori",
       "status": "Status pintar",
       "amount": "Jumlah"
     },
     "rowAria": "Ubah {{description}}",
     "unclassified": "Tidak diklasifikasi",
+    "noAccount": "Belum ditetapkan",
+    "selectRow": "Pilih {{description}}",
+    "selectAll": "Pilih semua transaksi",
+    "sortAria": "Urutkan berdasarkan {{column}}",
+    "rowsPerPage": "Baris per halaman",
+    "page": "Halaman {{page}} dari {{pageCount}}",
     "showing": {
       "one": "Menampilkan {{first}}–{{last}} dari {{count}} transaksi",
       "other": "Menampilkan {{first}}–{{last}} dari {{count}} transaksi"
+    },
+    "export": "Ekspor CSV",
+    "exportError": "Tidak dapat mengekspor transaksi.",
+    "new": "Transaksi baru",
+    "range": {
+      "title": "Rentang tanggal",
+      "from": "Dari",
+      "to": "Sampai",
+      "apply": "Terapkan",
+      "clear": "Hapus",
+      "thisMonth": "Bulan ini",
+      "last30": "30 hari terakhir",
+      "last90": "90 hari terakhir",
+      "ytd": "Tahun berjalan",
+      "all": "Sepanjang waktu",
+      "custom": "{{from}} – {{to}}",
+      "customLabel": "Rentang khusus"
+    },
+    "filters": {
+      "button": "Filter",
+      "accounts": "Akun",
+      "noAccounts": "Belum ada akun.",
+      "category": "Kategori",
+      "status": "Status",
+      "anyStatus": "Semua status",
+      "clearAll": "Hapus semua",
+      "done": "Selesai"
+    },
+    "chip": {
+      "range": "Rentang: {{range}}",
+      "search": "Pencarian: {{term}}",
+      "account": "Akun: {{name}}",
+      "category": "Kategori: {{name}}",
+      "status": "Status: {{label}}",
+      "remove": "Hapus filter {{label}}"
+    },
+    "bulk": {
+      "selected": "{{count}} dipilih",
+      "pickCategory": "Pilih kategori",
+      "categorize": "Kategorikan",
+      "confirm": "Konfirmasi",
+      "delete": "Hapus",
+      "clear": "Kosongkan pilihan",
+      "error": "Tindakan massal gagal."
+    },
+    "netChange": {
+      "aria": "Perubahan bersih pada rentang yang dipilih",
+      "title": "Perubahan bersih",
+      "moneyIn": "Masuk",
+      "moneyOut": "Keluar",
+      "cumulative": "Bersih kumulatif"
+    },
+    "weekly": {
+      "aria": "Uang masuk versus uang keluar mingguan",
+      "title": "Uang Masuk vs. Uang Keluar",
+      "subtitle": "Total mingguan untuk rentang yang dipilih"
     }
   },
   "drawer": {
@@ -316,14 +385,61 @@
   "settings": {
     "title": "Pengaturan",
     "subtitle": "Pilih tampilan dan bahasa aplikasi.",
+    "currency": {
+      "section": "Mata uang",
+      "description": "Simbol dan format yang dipakai untuk setiap jumlah di aplikasi.",
+      "label": "Mata uang tampilan",
+      "options": {
+        "usd": "Dolar AS ($)",
+        "idr": "Rupiah Indonesia (Rp)"
+      }
+    },
     "language": {
       "section": "Bahasa",
-      "description": "Ini mengubah setiap label, tanggal, dan angka di seluruh aplikasi. Mata uang tetap IDR.",
+      "description": "Ini mengubah setiap label, tanggal, dan angka di seluruh aplikasi.",
       "label": "Bahasa",
       "options": {
         "en": "Inggris",
         "id": "Bahasa Indonesia"
       }
+    },
+    "profile": {
+      "section": "Profil",
+      "description": "Nama dan email yang ditampilkan di bilah samping."
+    },
+    "accounts": {
+      "section": "Akun",
+      "description": "Akun tempat transaksi Anda berada.",
+      "empty": "Belum ada akun.",
+      "name": "Nama",
+      "institution": "Institusi",
+      "mask": "4 digit akhir",
+      "type": "Tipe",
+      "add": "Tambah akun",
+      "remove": "Hapus akun",
+      "error": {
+        "name": "Masukkan nama akun.",
+        "save": "Tidak dapat menyimpan akun.",
+        "remove": "Tidak dapat menghapus akun."
+      },
+      "types": {
+        "checking": "Giro",
+        "credit": "Kartu kredit",
+        "savings": "Tabungan",
+        "brokerage": "Perantara"
+      }
     }
+  },
+  "goals": {
+    "title": "Tujuan",
+    "subtitle": "Rencanakan tujuan tabungan dan pantau seberapa dekat Anda.",
+    "bodyTitle": "Segera hadir",
+    "body": "Perencanaan tujuan dengan kemajuan dan laju bulanan akan hadir pada fase berikutnya."
+  },
+  "investments": {
+    "title": "Investasi",
+    "subtitle": "Pantau kepemilikan, alokasi, dan kinerja.",
+    "bodyTitle": "Segera hadir",
+    "body": "Pelacakan portofolio dengan alokasi dan grafik kinerja akan hadir pada fase berikutnya."
   }
 }

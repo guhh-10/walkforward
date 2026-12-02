@@ -10,6 +10,7 @@ import {
 import en from '../locales/en.json';
 import id from '../locales/id.json';
 import { createFormatters, type Formatters } from './format';
+import { useWorkspace } from './workspace';
 
 export type Language = 'en' | 'id';
 
@@ -109,6 +110,8 @@ function storedLanguage(): Language {
 /** Provides the active language, its translator, and its date/number formatters. */
 export function I18nProvider({ children }: { children: ReactNode }) {
   const [language, setLanguageState] = useState<Language>(storedLanguage);
+  // The money symbol follows the workspace setting (USD by default).
+  const { currency } = useWorkspace();
 
   useEffect(() => {
     document.documentElement.lang = language;
@@ -128,9 +131,9 @@ export function I18nProvider({ children }: { children: ReactNode }) {
       language,
       setLanguage,
       t: (key, params) => translate(language, key, params),
-      format: createFormatters(INTL_LOCALES[language]),
+      format: createFormatters(INTL_LOCALES[language], currency),
     }),
-    [language, setLanguage],
+    [language, setLanguage, currency],
   );
 
   return <I18nContext.Provider value={value}>{children}</I18nContext.Provider>;

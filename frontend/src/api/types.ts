@@ -2,6 +2,14 @@
 
 export type TransactionType = 'income' | 'expense';
 export type ClassificationStatus = 'PREDICTED' | 'CONFIRMED' | 'MANUALLY_CORRECTED';
+export type SettlementStatus = 'CLEARED' | 'PENDING';
+/** A single `status` query param accepts both settlement and ML-review states. */
+export type StatusFilter = SettlementStatus | ClassificationStatus;
+export type SortBy = 'date' | 'amount';
+export type SortDir = 'asc' | 'desc';
+
+export type Currency = 'USD' | 'IDR';
+export type Locale = 'en' | 'id';
 
 export interface CategoryBreakdownItem {
   category_id: number;
@@ -50,9 +58,16 @@ export interface TransactionOut {
   amount: number;
   type: TransactionType;
   date: string; // YYYY-MM-DD
+  txn_time: string | null; // HH:MM:SS
   description: string;
+  note: string | null;
+  fee: number;
+  settlement_status: SettlementStatus;
   category_id: number;
   category_name: string;
+  account_id: number | null;
+  account_name: string | null;
+  account_mask: string | null;
   is_future: boolean;
   classification: Classification | null;
   created_at: string;
@@ -65,7 +80,36 @@ export interface TransactionInput {
   type: TransactionType;
   date: string; // YYYY-MM-DD
   description: string;
-  category_id: number;
+  category_id?: number | null;
+  account_id?: number | null;
+  settlement_status?: SettlementStatus | null;
+  txn_time?: string | null;
+  note?: string | null;
+  fee?: number | null;
+}
+
+export interface Account {
+  id: number;
+  name: string;
+  institution: string | null;
+  account_type: AccountType;
+  mask_last4: string | null;
+  balance: number;
+  apy_bps: number;
+  is_active: boolean;
+  created_at: string;
+}
+
+export type AccountType = 'checking' | 'credit' | 'savings' | 'brokerage';
+
+export interface AccountInput {
+  name: string;
+  institution?: string | null;
+  account_type: AccountType;
+  mask_last4?: string | null;
+  balance?: number;
+  apy_bps?: number;
+  is_active?: boolean;
 }
 
 export interface TransactionPage {
@@ -81,9 +125,57 @@ export interface TransactionQuery {
   type?: TransactionType;
   category_id?: number;
   q?: string;
-  status?: ClassificationStatus;
+  status?: StatusFilter;
+  needs_category?: boolean;
+  account_ids?: number[];
+  sort_by?: SortBy;
+  sort_dir?: SortDir;
   page?: number;
   page_size?: number;
+}
+
+export type BulkActionKind = 'categorize' | 'confirm' | 'delete';
+
+export interface BulkAction {
+  action: BulkActionKind;
+  ids: number[];
+  category_id?: number | null;
+}
+
+export interface BulkResult {
+  updated: number;
+}
+
+export interface Workspace {
+  user_name: string;
+  user_email: string | null;
+  currency: Currency;
+  locale: Locale;
+  monthly_threshold: number;
+  monthly_surplus: number;
+  dashboard_layout: Record<string, unknown> | null;
+}
+
+export type WorkspaceUpdate = Partial<Omit<Workspace, 'dashboard_layout'>> & {
+  dashboard_layout?: Record<string, unknown> | null;
+};
+
+export interface CashflowPoint {
+  date: string; // YYYY-MM-DD bucket start
+  money_in: number;
+  money_out: number;
+  net: number;
+  cumulative_net: number;
+}
+
+export interface CashflowSeries {
+  bucket: 'day' | 'week';
+  date_from: string;
+  date_to: string;
+  total_in: number;
+  total_out: number;
+  total_net: number;
+  points: CashflowPoint[];
 }
 
 export interface ClassMetrics {

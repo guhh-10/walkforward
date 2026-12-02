@@ -4,10 +4,14 @@
   },
   "nav": {
     "ariaLabel": "Main",
+    "dashboard": "Dashboard",
     "overview": "Overview",
     "transactions": "Transactions",
+    "investments": "Investments",
+    "goals": "Goals",
     "review": "Review queue",
     "forecast": "Forecast",
+    "forecasting": "Forecasting",
     "categories": "Categories",
     "model": "Model evaluation",
     "settings": "Settings",
@@ -125,7 +129,9 @@
   "status": {
     "PREDICTED": "For review",
     "CONFIRMED": "Confirmed",
-    "MANUALLY_CORRECTED": "Corrected"
+    "MANUALLY_CORRECTED": "Corrected",
+    "CLEARED": "Cleared",
+    "PENDING": "Pending"
   },
   "transactions": {
     "title": "Transactions",
@@ -151,15 +157,78 @@
     },
     "column": {
       "merchant": "Merchant & details",
+      "account": "Account",
       "category": "Category",
       "status": "Smart status",
       "amount": "Amount"
     },
     "rowAria": "Edit {{description}}",
     "unclassified": "Unclassified",
+    "noAccount": "Unassigned",
+    "selectRow": "Select {{description}}",
+    "selectAll": "Select all transactions",
+    "sortAria": "Sort by {{column}}",
+    "rowsPerPage": "Rows per page",
+    "page": "Page {{page}} of {{pageCount}}",
     "showing": {
       "one": "Showing {{first}}–{{last}} of {{count}} transaction",
       "other": "Showing {{first}}–{{last}} of {{count}} transactions"
+    },
+    "export": "Export CSV",
+    "exportError": "Could not export transactions.",
+    "new": "New transaction",
+    "range": {
+      "title": "Date range",
+      "from": "From",
+      "to": "To",
+      "apply": "Apply",
+      "clear": "Clear",
+      "thisMonth": "This month",
+      "last30": "Last 30 days",
+      "last90": "Last 90 days",
+      "ytd": "Year to date",
+      "all": "All time",
+      "custom": "{{from}} – {{to}}",
+      "customLabel": "Custom range"
+    },
+    "filters": {
+      "button": "Filters",
+      "accounts": "Accounts",
+      "noAccounts": "No accounts yet.",
+      "category": "Category",
+      "status": "Status",
+      "anyStatus": "Any status",
+      "clearAll": "Clear all",
+      "done": "Done"
+    },
+    "chip": {
+      "range": "Range: {{range}}",
+      "search": "Search: {{term}}",
+      "account": "Account: {{name}}",
+      "category": "Category: {{name}}",
+      "status": "Status: {{label}}",
+      "remove": "Remove {{label}} filter"
+    },
+    "bulk": {
+      "selected": "{{count}} selected",
+      "pickCategory": "Choose a category",
+      "categorize": "Categorize",
+      "confirm": "Confirm",
+      "delete": "Delete",
+      "clear": "Clear selection",
+      "error": "Bulk action failed."
+    },
+    "netChange": {
+      "aria": "Net change over the selected range",
+      "title": "Net change",
+      "moneyIn": "In",
+      "moneyOut": "Out",
+      "cumulative": "Cumulative net"
+    },
+    "weekly": {
+      "aria": "Weekly money in versus money out",
+      "title": "Money In vs. Money Out",
+      "subtitle": "Weekly totals for the selected range"
     }
   },
   "drawer": {
@@ -316,14 +385,61 @@
   "settings": {
     "title": "Settings",
     "subtitle": "Choose how the app looks and reads.",
+    "currency": {
+      "section": "Currency",
+      "description": "The symbol and formatting used for every amount in the app.",
+      "label": "Display currency",
+      "options": {
+        "usd": "US Dollar ($)",
+        "idr": "Indonesian Rupiah (Rp)"
+      }
+    },
     "language": {
       "section": "Language",
-      "description": "This changes every label, date and number across the app. The currency stays IDR.",
+      "description": "This changes every label, date and number across the app.",
       "label": "Language",
       "options": {
         "en": "English",
         "id": "Indonesian"
       }
+    },
+    "profile": {
+      "section": "Profile",
+      "description": "The name and email shown in the sidebar."
+    },
+    "accounts": {
+      "section": "Accounts",
+      "description": "The accounts your transactions belong to.",
+      "empty": "No accounts yet.",
+      "name": "Name",
+      "institution": "Institution",
+      "mask": "Last 4",
+      "type": "Type",
+      "add": "Add account",
+      "remove": "Remove account",
+      "error": {
+        "name": "Enter an account name.",
+        "save": "Could not save the account.",
+        "remove": "Could not remove the account."
+      },
+      "types": {
+        "checking": "Checking",
+        "credit": "Credit card",
+        "savings": "Savings",
+        "brokerage": "Brokerage"
+      }
     }
+  },
+  "goals": {
+    "title": "Goals",
+    "subtitle": "Plan savings goals and track how close you are.",
+    "bodyTitle": "Coming soon",
+    "body": "Goal planning with progress and monthly pacing lands in a later phase."
+  },
+  "investments": {
+    "title": "Investments",
+    "subtitle": "Track holdings, allocation and performance.",
+    "bodyTitle": "Coming soon",
+    "body": "Portfolio tracking with allocation and performance charts lands in a later phase."
   }
 }

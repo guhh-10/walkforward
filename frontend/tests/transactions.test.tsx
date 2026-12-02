@@ -1,6 +1,12 @@
 import { fireEvent, screen, waitFor, within } from '@testing-library/react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import type { Category, TransactionOut, TransactionPage } from '../src/api/types';
+import type {
+  Account,
+  CashflowSeries,
+  Category,
+  TransactionOut,
+  TransactionPage,
+} from '../src/api/types';
 import { Sidebar } from '../src/components/Sidebar';
 import { TransactionDrawer } from '../src/components/TransactionDrawer';
 import Transactions from '../src/pages/Transactions';
@@ -17,9 +23,16 @@ const TXN: TransactionOut = {
   amount: 85000,
   type: 'expense',
   date: '2026-10-12',
+  txn_time: null,
   description: 'Fried rice',
+  note: null,
+  fee: 0,
+  settlement_status: 'CLEARED',
   category_id: 2,
   category_name: 'Dining/Coffee',
+  account_id: 1,
+  account_name: 'Everyday Checking',
+  account_mask: '1234',
   is_future: false,
   classification: {
     predicted_category_id: 2,
@@ -30,6 +43,30 @@ const TXN: TransactionOut = {
   },
   created_at: '2026-10-12T04:00:00',
   updated_at: '2026-10-12T04:00:00',
+};
+
+const ACCOUNT: Account = {
+  id: 1,
+  name: 'Everyday Checking',
+  institution: 'Bank',
+  account_type: 'checking',
+  mask_last4: '1234',
+  balance: 120000,
+  apy_bps: 0,
+  is_active: true,
+  created_at: '2026-01-01',
+};
+
+const CASHFLOW: CashflowSeries = {
+  bucket: 'day',
+  date_from: '2026-10-01',
+  date_to: '2026-10-12',
+  total_in: 0,
+  total_out: 85000,
+  total_net: -85000,
+  points: [
+    { date: '2026-10-12', money_in: 0, money_out: 85000, net: -85000, cumulative_net: -85000 },
+  ],
 };
 
 const page = (items: TransactionPage['items']): TransactionPage => ({
@@ -49,13 +86,15 @@ function json(body: unknown) {
 }
 
 function stubApi(body: TransactionPage) {
-  const fetchMock = vi.fn((input: RequestInfo | URL, init?: RequestInit) =>
-    init?.method === 'PUT'
-      ? json(body.items[0] ?? null)
-      : String(input).includes('/api/categories')
-        ? json(CATEGORIES)
-        : json(body),
-  );
+  const fetchMock = vi.fn((input: RequestInfo | URL, init?: RequestInit) => {
+    const url = String(input);
+    if (init?.method === 'PUT') return json(body.items[0] ?? null);
+    if (url.includes('/api/categories')) return json(CATEGORIES);
+    if (url.includes('/api/accounts')) return json([ACCOUNT]);
+    if (url.includes('/api/summary/cashflow')) return json(CASHFLOW);
+    if (url.includes('/api/transactions/bulk')) return json({ updated: body.items.length });
+    return json(body);
+  });
   vi.stubGlobal('fetch', fetchMock);
   return fetchMock;
 }

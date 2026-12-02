@@ -6,6 +6,8 @@ import { useHashRoute } from './hooks/useHashPage';
 import { currentMonth } from './lib/format';
 import Dashboard from './pages/Dashboard';
 import Forecast from './pages/Forecast';
+import Goals from './pages/Goals';
+import Investments from './pages/Investments';
 import ModelEval from './pages/ModelEval';
 import Review from './pages/Review';
 import Settings from './pages/Settings';
@@ -24,7 +26,7 @@ function App() {
     <>
       <AppShell
         page={page}
-        toolbar={page === 'overview' ? <MonthPicker month={month} onChange={setMonth} /> : null}
+        toolbar={page === 'dashboard' ? <MonthPicker month={month} onChange={setMonth} /> : null}
         onAddTransaction={() => setAdding(true)}
         onSearch={(term) => {
           window.location.hash = term
@@ -35,16 +37,19 @@ function App() {
           window.location.hash = '#transactions?focus=filters';
         }}
       >
-        {page === 'overview' && <Dashboard month={month} />}
+        {page === 'dashboard' && <Dashboard month={month} />}
         {page === 'transactions' && (
           <Transactions
             key={`${ledgerKey}:${search}:${focusFilters}`}
             initialSearch={search}
             autoFocusFilters={focusFilters}
+            onAddTransaction={() => setAdding(true)}
           />
         )}
+        {page === 'investments' && <Investments />}
+        {page === 'goals' && <Goals />}
+        {page === 'forecasting' && <Forecast />}
         {page === 'review' && <Review />}
-        {page === 'forecast' && <Forecast />}
         {page === 'model' && <ModelEval />}
         {page === 'settings' && <Settings />}
       </AppShell>

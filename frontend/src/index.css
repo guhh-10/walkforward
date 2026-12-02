@@ -3,23 +3,28 @@
 /* Tailwind theme: the palette, type scale and radii the UI is built on. */
 @theme {
   /* surfaces */
-  --color-bg: #f8f9ff;
+  --color-bg: #f8fafc;
   --color-surface: #ffffff;
-  --color-surface-low: #eff4ff;
+  --color-surface-low: #f1f5f9;
 
   /* text */
-  --color-ink: #0b1c30;
-  --color-ink-muted: #45474c;
+  --color-ink: #0f172a;
+  --color-ink-muted: #475569;
   --color-ink-soft: #64748b;
 
   /* brand */
-  --color-primary: #091426;
+  --color-primary: #0f172a;
   --color-primary-hover: #1e293b;
-  --color-accent: #0051d5;
+  --color-accent: #3b82f6;
+  --color-accent-strong: #1d4ed8;
+  --color-secondary: #10b981;
+  --color-secondary-strong: #047857;
+  --color-error: #ef4444;
+  --color-error-strong: #dc2626;
 
   /* lines */
   --color-line: #e2e8f0;
-  --color-line-soft: rgb(197 198 205 / 0.35);
+  --color-line-soft: rgb(226 232 240 / 0.6);
 
   /* semantic tones */
   --color-positive: #047857;
@@ -62,7 +67,7 @@
   --text-5xl: 32px;
   --text-5xl--line-height: 40px;
 
-  --font-sans: 'Plus Jakarta Sans', system-ui, 'Segoe UI', Roboto, sans-serif;
+  --font-sans: 'Inter', system-ui, 'Segoe UI', Roboto, sans-serif;
 
   --animate-shimmer: shimmer 1.4s linear infinite;
   --animate-dropdown: select-fade-in 0.2s ease-out;
@@ -149,6 +154,40 @@
 
   .metric__label {
     @apply text-sm font-medium text-ink-soft;
+  }
+
+  /* Workspace v2.0 primitives. Kept as classes so the gradient/frost recipes
+     live in one place instead of being repeated across every page. */
+  .num {
+    font-variant-numeric: tabular-nums;
+  }
+
+  .hero-banner {
+    @apply rounded-xl border border-line bg-gradient-to-br from-accent/10 via-white to-secondary/10 p-5 shadow-sm;
+  }
+
+  .dark-focal {
+    @apply rounded-xl bg-gradient-to-br from-primary to-accent p-4 text-white shadow-md;
+  }
+
+  .frosted {
+    @apply border-r border-line bg-white/80 backdrop-blur-2xl;
+  }
+
+  .segmented {
+    @apply inline-flex items-center gap-1 rounded-full border border-line bg-surface-low p-1;
+  }
+
+  .segmented__item {
+    @apply cursor-pointer rounded-full px-3 py-1 text-sm font-semibold text-ink-soft transition-colors hover:text-ink;
+  }
+
+  .segmented__item--active {
+    @apply bg-surface text-ink shadow-sm;
+  }
+
+  .chip {
+    @apply inline-flex items-center gap-1.5 rounded-full border border-line bg-surface px-2.5 py-1 text-2xs font-semibold text-ink;
   }
 
   .empty-note {

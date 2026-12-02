@@ -1,6 +1,6 @@
 import { useCallback } from 'react';
 import { getTransactions } from '../api/transactions';
-import type { ClassificationStatus, TransactionPage, TransactionType } from '../api/types';
+import type { SortBy, SortDir, StatusFilter, TransactionPage, TransactionType } from '../api/types';
 import { useApi, type Query } from './useApi';
 
 export function useRecentTransactions(limit: number): Query<TransactionPage> {
@@ -11,29 +11,64 @@ export function useRecentTransactions(limit: number): Query<TransactionPage> {
   return useApi(fetcher);
 }
 
-/** The browsable transaction list, narrowed by search text, category, type and status. */
-export function useTransactionList({
-  q,
-  type,
-  status,
-  categoryId,
-  page,
-  pageSize,
-}: {
+export interface TransactionListFilters {
   q?: string;
   type?: TransactionType;
-  status?: ClassificationStatus;
+  status?: StatusFilter;
+  /** Shortcut for `status=PREDICTED` used by the Needs Category tab. */
+  needsCategory?: boolean;
   categoryId?: number;
+  accountIds?: number[];
+  from?: string;
+  to?: string;
+  sortBy?: SortBy;
+  sortDir?: SortDir;
   page: number;
   pageSize: number;
-}): Query<TransactionPage> {
+}
+
+/** The browsable transaction list, narrowed by search, category, type, status, account and date. */
+export function useTransactionList(filters: TransactionListFilters): Query<TransactionPage> {
+  const { q, type, status, needsCategory, categoryId, from, to, sortBy, sortDir, page, pageSize } =
+    filters;
+  // Arrays can't be dependency values directly; the joined key stands in for them.
+  const accountKey = filters.accountIds?.join(',') ?? '';
+
   const fetcher = useCallback(
-    (signal: AbortSignal) =>
-      getTransactions(
-        { q, type, status, category_id: categoryId, page, page_size: pageSize },
+    (signal: AbortSignal) => {
+      const accountIds = accountKey === '' ? undefined : accountKey.split(',').map(Number);
+      return getTransactions(
+        {
+          q,
+          type,
+          status,
+          needs_category: needsCategory,
+          category_id: categoryId,
+          account_ids: accountIds,
+          from,
+          to,
+          sort_by: sortBy,
+          sort_dir: sortDir,
+          page,
+          page_size: pageSize,
+        },
         signal,
-      ),
-    [q, type, status, categoryId, page, pageSize],
+      );
+    },
+    [
+      q,
+      type,
+      status,
+      needsCategory,
+      categoryId,
+      accountKey,
+      from,
+      to,
+      sortBy,
+      sortDir,
+      page,
+      pageSize,
+    ],
   );
   return useApi(fetcher);
 }
