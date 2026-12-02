@@ -2,7 +2,9 @@ import datetime as dt
 from typing import Any
 
 import httpx2
+from app.models import WorkspaceSettings
 from fastapi.testclient import TestClient
+from sqlalchemy.orm import Session, sessionmaker
 
 from tests.conftest import CategoryIds
 
@@ -10,6 +12,8 @@ TXN_URL = "/api/transactions"
 MONTHLY = "/api/summary/monthly"
 TRENDS = "/api/summary/trends"
 CASHFLOW = "/api/summary/cashflow"
+PERIOD = "/api/summary/period"
+HEATMAP = "/api/summary/activity-heatmap"
 
 
 def add(
@@ -186,4 +190,139 @@ def test_cashflow_default_range_is_30_days(client: TestClient) -> None:
     body = client.get(CASHFLOW).json()
     assert body["bucket"] == "day"
     assert len(body["points"]) == 30
+    assert body["date_to"] == dt.date.today().isoformat()
+
+
+# ---------- period ----------
+def test_period_summary_totals_and_savings_rate(
+    client: TestClient, cat: CategoryIds
+) -> None:
+    add(client, cat, date="2026-10-05", amount=5000, type="income", category="Salary")
+    add(client, cat, date="2026-10-06", amount=30, category="Groceries")
+    add(client, cat, date="2026-10-20", amount=10, category="Groceries")
+    add(client, cat, date="2026-10-21", amount=60, category="Housing")
+
+    body: dict[str, Any] = client.get(
+        PERIOD, params={"from": "2026-10-01", "to": "2026-10-31"}
+    ).json()
+    assert body["date_from"] == "2026-10-01"
+    assert body["date_to"] == "2026-10-31"
+    assert body["money_in"] == 5000
+    assert body["money_out"] == 100
+    assert body["left_over"] == 4900
+    assert body["savings_rate_pct"] == 98.0
+    assert body["threshold"] == 0.0
+
+    slices = {s["name"]: s for s in body["by_category"]}
+    assert [s["name"] for s in body["by_category"]] == ["Housing", "Groceries"]
+    assert slices["Housing"]["total"] == 60
+    assert slices["Housing"]["pct"] == 60.0
+    assert slices["Groceries"]["pct"] == 40.0
+    assert slices["Groceries"]["category_id"] == cat["expense", "Groceries"]
+
+
+def test_period_summary_previous_period_deltas(
+    client: TestClient, cat: CategoryIds
+) -> None:
+    # For Oct 1-31 (31 days) the prior window is Aug 31 - Sep 30.
+    add(client, cat, date="2026-09-10", amount=4000, type="income", category="Salary")
+    add(client, cat, date="2026-09-15", amount=80, category="Groceries")
+    add(client, cat, date="2026-10-05", amount=5000, type="income", category="Salary")
+    add(client, cat, date="2026-10-06", amount=100, category="Groceries")
+
+    body = client.get(PERIOD, params={"from": "2026-10-01", "to": "2026-10-31"}).json()
+    deltas = body["prev_period_deltas"]
+    assert deltas["money_in"] == {"diff": 1000.0, "pct": 25.0}
+    assert deltas["money_out"] == {"diff": 20.0, "pct": 25.0}
+    assert deltas["left_over"] == {"diff": 980.0, "pct": 25.0}
+
+
+def test_period_summary_no_income_has_null_savings_rate(
+    client: TestClient, cat: CategoryIds
+) -> None:
+    add(client, cat, date="2026-10-06", amount=30, category="Groceries")
+    body = client.get(PERIOD, params={"from": "2026-10-01", "to": "2026-10-31"}).json()
+    assert body["money_in"] == 0
+    assert body["savings_rate_pct"] is None
+    assert body["prev_period_deltas"]["money_in"]["pct"] is None
+
+
+def test_period_summary_rolls_up_the_tail_into_other(
+    client: TestClient, cat: CategoryIds
+) -> None:
+    for index, name in enumerate(
+        ["Housing", "Utilities", "Groceries", "Dining/Coffee", "Transportation"]
+    ):
+        add(client, cat, date="2026-10-06", amount=100 - index, category=name)
+    add(client, cat, date="2026-10-07", amount=95, category="Healthcare")
+
+    slices = client.get(
+        PERIOD, params={"from": "2026-10-01", "to": "2026-10-31"}
+    ).json()["by_category"]
+    assert len(slices) == 6
+    assert slices[-1]["category_id"] is None
+    assert slices[-1]["name"] == ""
+    assert slices[-1]["total"] == 95  # 6th ranked category rolled into Other
+
+
+def test_period_summary_threshold_from_workspace(
+    session_factory: sessionmaker[Session], client: TestClient
+) -> None:
+    with session_factory() as db:
+        db.add(WorkspaceSettings(monthly_threshold_cents=150000))
+        db.commit()
+
+    body = client.get(PERIOD, params={"from": "2026-10-01", "to": "2026-10-31"}).json()
+    assert body["threshold"] == 1500.0
+
+
+# ---------- activity heatmap ----------
+def test_activity_heatmap_zero_filled_days_and_counts(
+    client: TestClient, cat: CategoryIds
+) -> None:
+    add(client, cat, date="2026-10-02", amount=100, type="income", category="Salary")
+    add(client, cat, date="2026-10-02", amount=30, category="Groceries")
+    add(client, cat, date="2026-10-03", amount=10, category="Groceries")
+
+    body = client.get(HEATMAP, params={"from": "2026-10-01", "to": "2026-10-04"}).json()
+    assert body["date_from"] == "2026-10-01"
+    assert body["date_to"] == "2026-10-04"
+    assert [d["date"] for d in body["days"]] == [
+        "2026-10-01",
+        "2026-10-02",
+        "2026-10-03",
+        "2026-10-04",
+    ]
+    by_date = {d["date"]: d for d in body["days"]}
+    assert by_date["2026-10-01"] == {
+        "date": "2026-10-01",
+        "inflow": 0,
+        "outflow": 0,
+        "event_count": 0,
+        "intensity": 0,
+    }
+    assert by_date["2026-10-02"]["inflow"] == 100
+    assert by_date["2026-10-02"]["outflow"] == 30
+    assert by_date["2026-10-02"]["event_count"] == 2
+    assert by_date["2026-10-03"]["outflow"] == 10
+    assert by_date["2026-10-03"]["event_count"] == 1
+    assert body["max_outflow"] == 30
+
+
+def test_activity_heatmap_computes_intensity_quartiles(
+    client: TestClient, cat: CategoryIds
+) -> None:
+    # Four active days with outflows 10/20/30/40 -> quartiles 17.5/25/32.5.
+    for index, amount in enumerate([10, 20, 30, 40]):
+        add(client, cat, date=f"2026-10-0{index + 1}", amount=amount)
+
+    days = client.get(
+        HEATMAP, params={"from": "2026-10-01", "to": "2026-10-04"}
+    ).json()["days"]
+    assert [d["intensity"] for d in days] == [1, 2, 3, 4]
+
+
+def test_activity_heatmap_defaults_to_90_days(client: TestClient) -> None:
+    body = client.get(HEATMAP).json()
+    assert len(body["days"]) == 90
     assert body["date_to"] == dt.date.today().isoformat()

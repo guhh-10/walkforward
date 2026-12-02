@@ -5,7 +5,13 @@ from fastapi import APIRouter, Depends, Query
 from sqlalchemy.orm import Session
 
 from app.database.dependencies import get_db
-from app.schemas.summary import CashflowSeries, MonthlySummary, TrendPoint
+from app.schemas.summary import (
+    ActivityHeatmap,
+    CashflowSeries,
+    MonthlySummary,
+    PeriodSummary,
+    TrendPoint,
+)
 from app.services import summary_service
 
 router = APIRouter(prefix="/api/summary", tags=["summary"])
@@ -47,3 +53,26 @@ def cashflow(
     return summary_service.cashflow(
         db, range_key, bucket, dt.date.today(), date_from, date_to
     )
+
+
+@router.get("/period", response_model=PeriodSummary)
+def period_summary(
+    db: DbSession,
+    range_key: Annotated[str, Query(alias="range")] = "30D",
+    date_from: Annotated[dt.date | None, Query(alias="from")] = None,
+    date_to: Annotated[dt.date | None, Query(alias="to")] = None,
+) -> PeriodSummary:
+    """Range KPIs (money in/out, left over, savings rate) with prior-period deltas."""
+    return summary_service.period_summary(
+        db, range_key, dt.date.today(), date_from, date_to
+    )
+
+
+@router.get("/activity-heatmap", response_model=ActivityHeatmap)
+def activity_heatmap(
+    db: DbSession,
+    date_from: Annotated[dt.date | None, Query(alias="from")] = None,
+    date_to: Annotated[dt.date | None, Query(alias="to")] = None,
+) -> ActivityHeatmap:
+    """Per-day inflow/outflow/event counts and 0..4 intensity; powers the heatmap."""
+    return summary_service.activity_heatmap(db, date_from, date_to, dt.date.today())
