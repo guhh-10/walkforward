@@ -178,6 +178,98 @@ export interface CashflowSeries {
   points: CashflowPoint[];
 }
 
+/** Ranges offered by the Dashboard's Money Flow / KPI controls. */
+export type DashboardRange = '7D' | '30D' | '90D' | 'YTD' | '1Y';
+
+export interface PeriodDelta {
+  diff: number;
+  /** Relative change in percent; null when the previous value was zero. */
+  pct: number | null;
+}
+
+export interface PeriodDeltas {
+  money_in: PeriodDelta;
+  money_out: PeriodDelta;
+  left_over: PeriodDelta;
+}
+
+export interface PeriodCategorySlice {
+  /** null for the rolled-up "Other" slice. */
+  category_id: number | null;
+  name: string;
+  total: number;
+  pct: number;
+}
+
+export interface PeriodSummary {
+  range: string;
+  date_from: string; // YYYY-MM-DD
+  date_to: string; // YYYY-MM-DD
+  money_in: number;
+  money_out: number;
+  left_over: number;
+  savings_rate_pct: number | null;
+  /** Workspace monthly spending threshold, in major units. */
+  threshold: number;
+  prev_period_deltas: PeriodDeltas;
+  by_category: PeriodCategorySlice[];
+}
+
+export interface HeatmapDay {
+  date: string; // YYYY-MM-DD
+  inflow: number;
+  outflow: number;
+  event_count: number;
+  /** 0 (no activity) .. 4 (busiest quartile). */
+  intensity: number;
+}
+
+export interface ActivityHeatmap {
+  date_from: string; // YYYY-MM-DD
+  date_to: string; // YYYY-MM-DD
+  max_outflow: number;
+  days: HeatmapDay[];
+}
+
+export type HorizonType = 'short' | 'long';
+
+export interface GoalPreviewItem {
+  id: number;
+  name: string;
+  icon: string;
+  horizon_type: HorizonType;
+  current: number;
+  target: number;
+  /** current / target, 0-100. */
+  pct: number;
+  monthly_allocation: number;
+  target_date: string | null; // YYYY-MM-DD
+}
+
+export interface GoalsPreview {
+  items: GoalPreviewItem[];
+  total_count: number;
+  funded_pct: number;
+}
+
+export type AssetType = 'stock' | 'etf' | 'bond' | 'cash';
+
+export interface HoldingPreview {
+  ticker: string;
+  name: string;
+  asset_type: AssetType;
+  price: number;
+  /** vs. previous close; null when there is no prior close. */
+  change_pct: number | null;
+  sparkline: number[]; // recent closes, oldest first
+}
+
+export interface InvestmentsPreview {
+  total_portfolio_value: number;
+  movers: HoldingPreview[];
+  watchlist: HoldingPreview[];
+}
+
 export interface ClassMetrics {
   category_id: number;
   name: string;

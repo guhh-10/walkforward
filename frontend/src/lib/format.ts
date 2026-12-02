@@ -10,6 +10,8 @@ export interface Formatters {
   month: (month: string, style?: 'long' | 'short') => string;
   date: (iso: string) => string;
   dateTime: (iso: string) => string;
+  /** Short weekday name for an ISO date, e.g. "Mon". */
+  weekday: (iso: string) => string;
 }
 
 /**
@@ -49,6 +51,7 @@ export function createFormatters(locale: string, currency: string = DEFAULT_CURR
     month: 'short',
     year: 'numeric',
   });
+  const weekdayFormat = new Intl.DateTimeFormat(locale, { weekday: 'short' });
 
   return {
     currency: (value) => currencyFormat.format(value),
@@ -88,6 +91,10 @@ export function createFormatters(locale: string, currency: string = DEFAULT_CURR
     /** Formats a UTC timestamp from the API (sent without a time zone) in local time. */
     dateTime: (iso) =>
       dateTimeFormat.format(new Date(/[zZ]|[+-]\d\d:?\d\d$/.test(iso) ? iso : `${iso}Z`)),
+    weekday: (iso) => {
+      const [year, mon, day] = iso.split('-').map(Number);
+      return weekdayFormat.format(new Date(year, mon - 1, day));
+    },
   };
 }
 

@@ -41,7 +41,119 @@
       "afternoon": "Selamat siang",
       "evening": "Selamat malam"
     },
-    "subtitle": "Berikut ringkasan keuangan Anda untuk {{month}}.",
+    "subtitle": "Berikut ringkasan keuangan Anda untuk {{range}}.",
+    "range": {
+      "7D": "7 hari terakhir",
+      "30D": "30 hari terakhir",
+      "90D": "90 hari terakhir",
+      "YTD": "tahun ini",
+      "1Y": "12 bulan terakhir"
+    },
+    "customize": {
+      "open": "Sesuaikan",
+      "title": "Sesuaikan beranda",
+      "subtitle": "Susun ulang bagian dan sembunyikan yang tidak Anda perlukan.",
+      "save": "Simpan tata letak",
+      "error": "Tidak dapat menyimpan tata letak.",
+      "moveUp": "Pindahkan {{name}} ke atas",
+      "moveDown": "Pindahkan {{name}} ke bawah",
+      "show": "Tampilkan {{name}}",
+      "hide": "Sembunyikan {{name}}",
+      "sections": {
+        "kpis": "Metrik utama",
+        "flow": "Arus uang",
+        "goals": "Tujuan",
+        "activity": "Aktivitas harian",
+        "investments": "Investasi",
+        "transactions": "Transaksi"
+      }
+    },
+    "kpi": {
+      "aria": "Metrik utama periode",
+      "delta": "{{amount}} vs periode sebelumnya",
+      "deltaWithPct": "{{amount}} ({{pct}}) vs periode sebelumnya",
+      "moneyIn": "Uang Masuk",
+      "moneyOut": "Uang Keluar",
+      "leftOver": "Sisa"
+    },
+    "moneyFlow": {
+      "title": "Arus Uang",
+      "subtitle": "{{from}} – {{to}}",
+      "modeAria": "Mode arus uang",
+      "leftOver": "Sisa",
+      "inOut": "Masuk vs. Keluar",
+      "rangeAria": "Rentang arus uang",
+      "empty": "Belum ada aktivitas pada rentang ini.",
+      "threshold": "Ambang",
+      "moneyIn": "Uang Masuk",
+      "moneyOut": "Uang Keluar"
+    },
+    "whereWent": {
+      "title": "Ke Mana Uang Pergi",
+      "subtitle": "Kategori teratas pada rentang ini",
+      "empty": "Belum ada pengeluaran pada rentang ini."
+    },
+    "goals": {
+      "title": "Tujuan",
+      "count": {
+        "one": "{{count}} tujuan",
+        "other": "{{count}} tujuan"
+      },
+      "progressAria": "Progres {{name}}",
+      "horizon": {
+        "short": "Jangka pendek",
+        "long": "Jangka panjang"
+      },
+      "monthly": "{{amount}}/bln",
+      "targetBy": "Target {{date}}",
+      "noTargetDate": "Tanpa tanggal target",
+      "viewAll": "Lihat semua",
+      "new": "Tujuan Baru",
+      "empty": "Belum ada tujuan",
+      "emptyHint": "Buat tujuan untuk mulai melacak progres."
+    },
+    "activity": {
+      "title": "Aktivitas Harian",
+      "subtitle": "Transaksi per hari",
+      "less": "Sedikit",
+      "more": "Banyak",
+      "gridAria": "Peta aktivitas harian",
+      "dayAria": "{{date}}: {{count}} transaksi, keluar {{out}}, masuk {{in}}",
+      "count": {
+        "one": "{{count}} transaksi",
+        "other": "{{count}} transaksi"
+      },
+      "panelEmpty": "Tidak ada transaksi pada hari ini.",
+      "window": "{{from}} – {{to}}"
+    },
+    "investments": {
+      "title": "Investasi",
+      "subtitle": "Pergerakan teratas dan daftar pantau",
+      "portfolioValue": "Nilai portofolio",
+      "listsAria": "Daftar investasi",
+      "movers": "Pergerakan",
+      "watchlist": "Daftar Pantau",
+      "empty": "Belum ada kepemilikan.",
+      "emptyList": "Belum ada isi pada daftar ini.",
+      "ticker": "{{ticker}}",
+      "noChange": "Tanpa perubahan",
+      "noChangeAria": "{{ticker}} tidak berubah",
+      "changeAria": "{{ticker}} {{pct}}"
+    },
+    "preview": {
+      "title": "Transaksi",
+      "subtitle": "Aktivitas terbaru Anda",
+      "tabs": {
+        "aria": "Filter transaksi",
+        "all": "Semua",
+        "in": "Uang Masuk",
+        "out": "Uang Keluar",
+        "needsCategory": "Perlu Kategori"
+      },
+      "empty": "Tidak ada transaksi untuk ditampilkan.",
+      "error": "Tidak dapat memperbarui kategori.",
+      "viewAll": "Lihat semua"
+    },
     "forecastAria": "Perkiraan bulan depan",
     "forecastLabel": "Perkiraan bulan depan",
     "forecastDetails": "Detail perkiraan"

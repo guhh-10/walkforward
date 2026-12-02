@@ -1,5 +1,11 @@
 import { request } from './client';
-import type { CashflowSeries, MonthlySummary, TrendPoint } from './types';
+import type {
+  ActivityHeatmap,
+  CashflowSeries,
+  MonthlySummary,
+  PeriodSummary,
+  TrendPoint,
+} from './types';
 
 /** Income, expense, net, and per-category split for a month (defaults to the current one). */
 export function getMonthlySummary(month?: string, signal?: AbortSignal): Promise<MonthlySummary> {
@@ -21,4 +27,20 @@ export function getCashflow(
   signal?: AbortSignal,
 ): Promise<CashflowSeries> {
   return request('/summary/cashflow', { params: { range, bucket, from, to }, signal });
+}
+
+/** Range KPIs (money in/out, left over, savings rate) with prior-period deltas. */
+export function getPeriodSummary(
+  { range = '30D', from, to }: { range?: string; from?: string; to?: string } = {},
+  signal?: AbortSignal,
+): Promise<PeriodSummary> {
+  return request('/summary/period', { params: { range, from, to }, signal });
+}
+
+/** Per-day inflow/outflow/event counts and 0..4 intensity for the heatmap grid. */
+export function getActivityHeatmap(
+  { from, to }: { from?: string; to?: string } = {},
+  signal?: AbortSignal,
+): Promise<ActivityHeatmap> {
+  return request('/summary/activity-heatmap', { params: { from, to }, signal });
 }

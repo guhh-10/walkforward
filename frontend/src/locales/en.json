@@ -41,7 +41,119 @@
       "afternoon": "Good afternoon",
       "evening": "Good evening"
     },
-    "subtitle": "Here is your financial snapshot for {{month}}.",
+    "subtitle": "Here is your financial snapshot for {{range}}.",
+    "range": {
+      "7D": "the last 7 days",
+      "30D": "the last 30 days",
+      "90D": "the last 90 days",
+      "YTD": "this year",
+      "1Y": "the last 12 months"
+    },
+    "customize": {
+      "open": "Customize",
+      "title": "Customize dashboard",
+      "subtitle": "Reorder the sections and hide the ones you do not need.",
+      "save": "Save layout",
+      "error": "Could not save the layout.",
+      "moveUp": "Move {{name}} up",
+      "moveDown": "Move {{name}} down",
+      "show": "Show {{name}}",
+      "hide": "Hide {{name}}",
+      "sections": {
+        "kpis": "Key metrics",
+        "flow": "Money flow",
+        "goals": "Goals",
+        "activity": "Daily activity",
+        "investments": "Investments",
+        "transactions": "Transactions"
+      }
+    },
+    "kpi": {
+      "aria": "Period key metrics",
+      "delta": "{{amount}} vs previous period",
+      "deltaWithPct": "{{amount}} ({{pct}}) vs previous period",
+      "moneyIn": "Money In",
+      "moneyOut": "Money Out",
+      "leftOver": "Left Over"
+    },
+    "moneyFlow": {
+      "title": "Money Flow",
+      "subtitle": "{{from}} – {{to}}",
+      "modeAria": "Money flow mode",
+      "leftOver": "Left Over",
+      "inOut": "In vs. Out",
+      "rangeAria": "Money flow range",
+      "empty": "No activity in this range yet.",
+      "threshold": "Threshold",
+      "moneyIn": "Money In",
+      "moneyOut": "Money Out"
+    },
+    "whereWent": {
+      "title": "Where Money Went",
+      "subtitle": "Top categories for this range",
+      "empty": "No spending in this range yet."
+    },
+    "goals": {
+      "title": "Goals",
+      "count": {
+        "one": "{{count}} goal",
+        "other": "{{count}} goals"
+      },
+      "progressAria": "{{name}} progress",
+      "horizon": {
+        "short": "Short term",
+        "long": "Long term"
+      },
+      "monthly": "{{amount}}/mo",
+      "targetBy": "Target {{date}}",
+      "noTargetDate": "No target date",
+      "viewAll": "View all",
+      "new": "New Goal",
+      "empty": "No goals yet",
+      "emptyHint": "Create a goal to start tracking progress."
+    },
+    "activity": {
+      "title": "Daily Activity",
+      "subtitle": "Transactions per day",
+      "less": "Less",
+      "more": "More",
+      "gridAria": "Daily activity heatmap",
+      "dayAria": "{{date}}: {{count}} transactions, {{out}} out, {{in}} in",
+      "count": {
+        "one": "{{count}} transaction",
+        "other": "{{count}} transactions"
+      },
+      "panelEmpty": "No transactions on this day.",
+      "window": "{{from}} – {{to}}"
+    },
+    "investments": {
+      "title": "Investments",
+      "subtitle": "Top movers and watchlist",
+      "portfolioValue": "Portfolio value",
+      "listsAria": "Investment lists",
+      "movers": "Movers",
+      "watchlist": "Watchlist",
+      "empty": "No holdings yet.",
+      "emptyList": "Nothing in this list yet.",
+      "ticker": "{{ticker}}",
+      "noChange": "No change",
+      "noChangeAria": "{{ticker}} unchanged",
+      "changeAria": "{{ticker}} {{pct}}"
+    },
+    "preview": {
+      "title": "Transactions",
+      "subtitle": "Your latest activity",
+      "tabs": {
+        "aria": "Transaction filters",
+        "all": "All",
+        "in": "Money In",
+        "out": "Money Out",
+        "needsCategory": "Needs Category"
+      },
+      "empty": "No transactions to show.",
+      "error": "Could not update the category.",
+      "viewAll": "View all"
+    },
     "forecastAria": "Next month forecast",
     "forecastLabel": "Next month forecast",
     "forecastDetails": "Forecast details"

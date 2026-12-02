@@ -1,18 +1,22 @@
-import { useState } from 'react';
+import { Fragment, useState, type ReactNode } from 'react';
+import type { DashboardRange } from '../api/types';
+import { ActivityHeatmap } from '../components/ActivityHeatmap';
 import { Async } from '../components/Async';
-import { CategoryBreakdown } from '../components/CategoryBreakdown';
-import { ForecastBar } from '../components/ForecastBar';
+import { CustomizeDrawer } from '../components/CustomizeDrawer';
+import { DashboardTransactions } from '../components/DashboardTransactions';
+import { GoalPreviewCards } from '../components/GoalPreviewCards';
 import { Icon } from '../components/Icon';
-import { RecentActivity } from '../components/RecentActivity';
-import { ReviewCard } from '../components/ReviewCard';
-import { SummaryCards } from '../components/SummaryCards';
-import { TrendChart } from '../components/TrendChart';
-import { useForecast } from '../hooks/useForecast';
-import { useMonthlySummary, useTrends } from '../hooks/useSummary';
-import { useRecentTransactions } from '../hooks/useTransactions';
-import { shiftMonth } from '../lib/format';
-import { useI18n, useT } from '../lib/i18n';
-import type { Horizon } from '../lib/metrics';
+import { InvestmentsMiniCard } from '../components/InvestmentsMiniCard';
+import { MoneyFlowChart, type MoneyFlowMode } from '../components/MoneyFlowChart';
+import { PeriodDonut } from '../components/PeriodDonut';
+import { PeriodKpis } from '../components/PeriodKpis';
+import { useCashflow } from '../hooks/useCashflow';
+import { useGoalsPreview } from '../hooks/useGoals';
+import { useInvestmentsPreview } from '../hooks/useInvestments';
+import { useActivityHeatmap, usePeriodSummary } from '../hooks/useSummary';
+import { resolveLayout, toStoredLayout, type DashboardSection } from '../lib/dashboardLayout';
+import { useI18n } from '../lib/i18n';
+import { useWorkspace } from '../lib/workspace';
 
 /** Picks the `dashboard.greeting` key for the current time of day. */
 function dayPart(): 'morning' | 'afternoon' | 'evening' {
@@ -22,86 +26,119 @@ function dayPart(): 'morning' | 'afternoon' | 'evening' {
   return 'evening';
 }
 
-/** Shown when the forecast cannot be produced (e.g. not enough history yet). */
-function ForecastUnavailable({ error }: { error: Error }) {
-  const t = useT();
-  return (
-    <section
-      className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2 rounded-2xl border border-line bg-surface-low px-4 py-3"
-      aria-label={t('dashboard.forecastAria')}
-    >
-      <div className="flex flex-wrap items-center gap-x-3.5 gap-y-2">
-        <Icon name="trending_up" size={18} className="text-ink-soft" />
-        <span className="text-2xs font-semibold tracking-wide text-ink-soft uppercase">
-          {t('dashboard.forecastLabel')}
-        </span>
-        <span className="text-xs font-medium text-ink-muted">{error.message}</span>
-      </div>
-      <a
-        className="inline-flex items-center gap-1 text-xs font-semibold whitespace-nowrap text-accent no-underline hover:underline"
-        href="#forecast"
-      >
-        {t('dashboard.forecastDetails')}
-        <Icon name="arrow_forward" size={16} />
-      </a>
-    </section>
-  );
+/** Short windows read best daily; a year or more reads best weekly. */
+function bucketFor(range: DashboardRange): 'day' | 'week' {
+  return range === 'YTD' || range === '1Y' ? 'week' : 'day';
 }
 
-export default function Dashboard({ month }: { month: string }) {
-  const { t, format } = useI18n();
-  const [horizon, setHorizon] = useState<Horizon>(6);
+export default function Dashboard() {
+  const { t } = useI18n();
+  const { workspace, save } = useWorkspace();
+  const [range, setRange] = useState<DashboardRange>('30D');
+  const [mode, setMode] = useState<MoneyFlowMode>('leftover');
+  const [customizing, setCustomizing] = useState(false);
 
-  const summary = useMonthlySummary(month);
-  const previous = useMonthlySummary(shiftMonth(month, -1));
-  const trends = useTrends(horizon);
-  const recent = useRecentTransactions(5);
-  const forecast = useForecast();
+  const layout = resolveLayout(workspace?.dashboard_layout ?? null);
 
-  return (
-    <div className="flex flex-col gap-4">
-      <section>
-        <h1 className="text-4xl leading-9 font-semibold tracking-tight text-primary">
-          {t(`dashboard.greeting.${dayPart()}`)}
-        </h1>
-        <p className="text-ink-muted">
-          {t('dashboard.subtitle', { month: format.month(month, 'long') })}
-        </p>
-      </section>
+  const summary = usePeriodSummary(range);
+  const flow = useCashflow(range, bucketFor(range));
+  const heatmap = useActivityHeatmap();
+  const goals = useGoalsPreview();
+  const investments = useInvestmentsPreview();
 
-      <ReviewCard />
-
-      <Async query={summary} minHeight={140}>
-        {(data) => (
-          <SummaryCards summary={data} previous={previous.loading ? null : previous.data} />
-        )}
+  // One renderer per customizable section; the saved layout decides order and
+  // visibility (§5.5.2).
+  const sections: Record<DashboardSection, ReactNode> = {
+    kpis: (
+      <Async query={summary} minHeight={132}>
+        {(data) => <PeriodKpis summary={data} />}
       </Async>
-
-      {forecast.data !== null ? (
-        <ForecastBar forecast={forecast.data} />
-      ) : (
-        forecast.error && <ForecastUnavailable error={forecast.error} />
-      )}
-
-      <div className="grid grid-cols-[2fr_1fr] gap-4 max-[1100px]:grid-cols-1">
-        <Async query={trends} minHeight={380} className="flex flex-col">
-          {(points) => (
-            <TrendChart
-              points={points}
-              selectedMonth={month}
-              horizon={horizon}
-              onHorizonChange={setHorizon}
+    ),
+    flow: (
+      <div className="grid gap-4 lg:grid-cols-[2fr_1fr]">
+        <Async query={flow} minHeight={300}>
+          {(series) => (
+            <MoneyFlowChart
+              series={series}
+              threshold={summary.data?.threshold ?? 0}
+              range={range}
+              onRangeChange={setRange}
+              mode={mode}
+              onModeChange={setMode}
             />
           )}
         </Async>
-        <Async query={summary} minHeight={380} className="flex flex-col">
-          {(data) => <CategoryBreakdown summary={data} />}
+        <Async query={summary} minHeight={300}>
+          {(data) => <PeriodDonut summary={data} />}
         </Async>
       </div>
-
-      <Async query={recent} minHeight={200}>
-        {(page) => <RecentActivity page={page} />}
+    ),
+    goals: (
+      <Async query={goals} minHeight={200}>
+        {(data) => <GoalPreviewCards preview={data} />}
       </Async>
+    ),
+    activity: (
+      <Async query={heatmap} minHeight={280}>
+        {(data) => <ActivityHeatmap heatmap={data} />}
+      </Async>
+    ),
+    investments: (
+      <Async query={investments} minHeight={280}>
+        {(data) => <InvestmentsMiniCard preview={data} />}
+      </Async>
+    ),
+    transactions: <DashboardTransactions />,
+  };
+
+  const visible = layout.order.filter((id) => !layout.hidden.includes(id));
+  // The heatmap and the investments card share a row when both are visible.
+  const paired = visible.includes('activity') && visible.includes('investments');
+  const placed = new Set<DashboardSection>();
+  const rows: ReactNode[] = [];
+  for (const id of visible) {
+    if (placed.has(id)) continue;
+    if (paired && (id === 'activity' || id === 'investments')) {
+      placed.add('activity');
+      placed.add('investments');
+      rows.push(
+        <div key="activity-row" className="grid gap-4 lg:grid-cols-[2fr_1fr]">
+          {sections.activity}
+          {sections.investments}
+        </div>,
+      );
+    } else {
+      placed.add(id);
+      rows.push(<Fragment key={id}>{sections[id]}</Fragment>);
+    }
+  }
+
+  return (
+    <div className="flex flex-col gap-4">
+      <section className="hero-banner flex flex-wrap items-center justify-between gap-3">
+        <div className="flex flex-col gap-1">
+          <h1 className="text-4xl leading-9 font-semibold tracking-tight text-primary">
+            {t(`dashboard.greeting.${dayPart()}`)}
+          </h1>
+          <p className="text-ink-muted">
+            {t('dashboard.subtitle', { range: t(`dashboard.range.${range}`) })}
+          </p>
+        </div>
+        <button type="button" className="btn h-9" onClick={() => setCustomizing(true)}>
+          <Icon name="tune" size={18} />
+          {t('dashboard.customize.open')}
+        </button>
+      </section>
+
+      {rows}
+
+      {customizing && (
+        <CustomizeDrawer
+          layout={layout}
+          onSave={(next) => save({ dashboard_layout: toStoredLayout(next) })}
+          onClose={() => setCustomizing(false)}
+        />
+      )}
     </div>
   );
 }

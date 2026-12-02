@@ -1,9 +1,7 @@
 import { useState } from 'react';
 import { AppShell } from './components/AppShell';
-import { MonthPicker } from './components/MonthPicker';
 import { TransactionDrawer } from './components/TransactionDrawer';
 import { useHashRoute } from './hooks/useHashPage';
-import { currentMonth } from './lib/format';
 import Dashboard from './pages/Dashboard';
 import Forecast from './pages/Forecast';
 import Goals from './pages/Goals';
@@ -17,7 +15,6 @@ function App() {
   const { page, params } = useHashRoute();
   const search = params.get('q') ?? '';
   const focusFilters = params.get('focus') === 'filters';
-  const [month, setMonth] = useState(() => currentMonth());
   const [adding, setAdding] = useState(false);
   // Bumped after a create so the ledger remounts and shows the new row.
   const [ledgerKey, setLedgerKey] = useState(0);
@@ -26,7 +23,6 @@ function App() {
     <>
       <AppShell
         page={page}
-        toolbar={page === 'dashboard' ? <MonthPicker month={month} onChange={setMonth} /> : null}
         onAddTransaction={() => setAdding(true)}
         onSearch={(term) => {
           window.location.hash = term
@@ -37,7 +33,7 @@ function App() {
           window.location.hash = '#transactions?focus=filters';
         }}
       >
-        {page === 'dashboard' && <Dashboard month={month} />}
+        {page === 'dashboard' && <Dashboard />}
         {page === 'transactions' && (
           <Transactions
             key={`${ledgerKey}:${search}:${focusFilters}`}
