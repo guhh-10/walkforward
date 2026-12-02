@@ -9,6 +9,7 @@ from tests.conftest import CategoryIds
 TXN_URL = "/api/transactions"
 MONTHLY = "/api/summary/monthly"
 TRENDS = "/api/summary/trends"
+CASHFLOW = "/api/summary/cashflow"
 
 
 def add(
@@ -146,3 +147,43 @@ def test_trends_exclude_transactions_outside_window(
 def test_trends_rejects_bad_months(client: TestClient) -> None:
     assert client.get(TRENDS, params={"months": 0}).status_code == 422
     assert client.get(TRENDS, params={"months": 61}).status_code == 422
+
+
+# ---------- cashflow ----------
+def test_cashflow_daily_buckets(client: TestClient, cat: CategoryIds) -> None:
+    add(client, cat, date="2026-10-05", amount=100, type="income", category="Salary")
+    add(client, cat, date="2026-10-06", amount=30, category="Groceries")
+
+    body = client.get(
+        CASHFLOW, params={"from": "2026-10-01", "to": "2026-10-07", "bucket": "day"}
+    ).json()
+    assert body["bucket"] == "day"
+    assert len(body["points"]) == 7  # zero-filled per day
+    assert body["total_in"] == 100
+    assert body["total_out"] == 30
+    assert body["total_net"] == 70
+    by_date = {p["date"]: p for p in body["points"]}
+    assert by_date["2026-10-05"]["money_in"] == 100
+    assert by_date["2026-10-06"]["money_out"] == 30
+    assert body["points"][-1]["cumulative_net"] == 70
+
+
+def test_cashflow_weekly_buckets(client: TestClient, cat: CategoryIds) -> None:
+    # 2026-01-05 is a Monday; the 7th shares its week, the 12th starts the next.
+    add(client, cat, date="2026-01-05", amount=10)
+    add(client, cat, date="2026-01-07", amount=20)
+    add(client, cat, date="2026-01-12", amount=40)
+
+    body = client.get(
+        CASHFLOW, params={"from": "2026-01-05", "to": "2026-01-18", "bucket": "week"}
+    ).json()
+    by_date = {p["date"]: p for p in body["points"]}
+    assert by_date["2026-01-05"]["money_out"] == 30
+    assert by_date["2026-01-12"]["money_out"] == 40
+
+
+def test_cashflow_default_range_is_30_days(client: TestClient) -> None:
+    body = client.get(CASHFLOW).json()
+    assert body["bucket"] == "day"
+    assert len(body["points"]) == 30
+    assert body["date_to"] == dt.date.today().isoformat()

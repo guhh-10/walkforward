@@ -3,7 +3,16 @@ from fastapi.exceptions import RequestValidationError
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 
-from app.api import categories, classification, forecasts, ml, summary, transactions
+from app.api import (
+    accounts,
+    categories,
+    classification,
+    forecasts,
+    ml,
+    summary,
+    transactions,
+    workspace,
+)
 from app.services.errors import DomainError
 
 app = FastAPI(
@@ -19,12 +28,14 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
+app.include_router(accounts.router)
 app.include_router(categories.router)
 app.include_router(classification.router)
 app.include_router(forecasts.router)
 app.include_router(ml.router)
 app.include_router(summary.router)
 app.include_router(transactions.router)
+app.include_router(workspace.router)
 
 
 @app.exception_handler(DomainError)

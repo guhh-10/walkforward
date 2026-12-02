@@ -1,11 +1,11 @@
 import datetime as dt
-from typing import Annotated
+from typing import Annotated, Literal
 
 from fastapi import APIRouter, Depends, Query
 from sqlalchemy.orm import Session
 
 from app.database.dependencies import get_db
-from app.schemas.summary import MonthlySummary, TrendPoint
+from app.schemas.summary import CashflowSeries, MonthlySummary, TrendPoint
 from app.services import summary_service
 
 router = APIRouter(prefix="/api/summary", tags=["summary"])
@@ -33,3 +33,17 @@ def trends(
 ) -> list[TrendPoint]:
     """The last N calendar months (oldest first), zero-filled."""
     return summary_service.trends(db, months, dt.date.today())
+
+
+@router.get("/cashflow", response_model=CashflowSeries)
+def cashflow(
+    db: DbSession,
+    range_key: Annotated[str, Query(alias="range")] = "30D",
+    bucket: Annotated[Literal["day", "week"], Query()] = "day",
+    date_from: Annotated[dt.date | None, Query(alias="from")] = None,
+    date_to: Annotated[dt.date | None, Query(alias="to")] = None,
+) -> CashflowSeries:
+    """Money In/Out/Net per day or week over a range; powers flow charts."""
+    return summary_service.cashflow(
+        db, range_key, bucket, dt.date.today(), date_from, date_to
+    )

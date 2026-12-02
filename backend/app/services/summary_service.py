@@ -7,7 +7,13 @@ from sqlalchemy.orm import Session
 from app.repositories import summary_repository
 from app.repositories.summary_repository import CategoryTotal, MonthTypeTotal
 from app.schemas.category import CategoryType
-from app.schemas.summary import CategoryBreakdown, MonthlySummary, TrendPoint
+from app.schemas.summary import (
+    CashflowPoint,
+    CashflowSeries,
+    CategoryBreakdown,
+    MonthlySummary,
+    TrendPoint,
+)
 
 
 # ---------- pure helpers (no DB) ----------
@@ -95,3 +101,78 @@ def trends(db: Session, months: int, today: dt.date) -> list[TrendPoint]:
     start, _ = month_bounds(labels[0])
     _, end = month_bounds(labels[-1])
     return build_trends(labels, summary_repository.month_type_totals(db, start, end))
+
+
+_RANGE_DAYS = {"7D": 7, "30D": 30, "90D": 90, "1Y": 365}
+
+
+def range_bounds(
+    range_key: str,
+    today: dt.date,
+    date_from: dt.date | None = None,
+    date_to: dt.date | None = None,
+) -> tuple[dt.date, dt.date]:
+    """Resolve a named range (or explicit bounds) to an inclusive [start, end]."""
+    end = date_to or today
+    if date_from is not None:
+        return date_from, end
+    if range_key == "YTD":
+        return dt.date(end.year, 1, 1), end
+    days = _RANGE_DAYS.get(range_key, 30)
+    return end - dt.timedelta(days=days - 1), end
+
+
+def _bucket_start(day: dt.date, bucket: str) -> dt.date:
+    """Week buckets start on Monday; day buckets are their own start."""
+    if bucket == "week":
+        return day - dt.timedelta(days=day.weekday())
+    return day
+
+
+def cashflow(
+    db: Session,
+    range_key: str,
+    bucket: str,
+    today: dt.date,
+    date_from: dt.date | None = None,
+    date_to: dt.date | None = None,
+) -> CashflowSeries:
+    start, end = range_bounds(range_key, today, date_from, date_to)
+    rows = summary_repository.date_type_totals(db, start, end + dt.timedelta(days=1))
+
+    sums: dict[dt.date, list[int]] = {}
+    for row in rows:
+        key = _bucket_start(row.day, bucket)
+        pair = sums.setdefault(key, [0, 0])
+        pair[0 if row.type == "income" else 1] += row.total_cents
+
+    step = dt.timedelta(days=7 if bucket == "week" else 1)
+    points: list[CashflowPoint] = []
+    cursor = _bucket_start(start, bucket)
+    cumulative = 0
+    while cursor <= end:
+        money_in, money_out = sums.get(cursor, [0, 0])
+        net = money_in - money_out
+        cumulative += net
+        points.append(
+            CashflowPoint(
+                date=cursor.isoformat(),
+                money_in=_major(money_in),
+                money_out=_major(money_out),
+                net=_major(net),
+                cumulative_net=_major(cumulative),
+            )
+        )
+        cursor += step
+
+    total_in = sum(p.money_in for p in points)
+    total_out = sum(p.money_out for p in points)
+    return CashflowSeries(
+        bucket=bucket,
+        date_from=start.isoformat(),
+        date_to=end.isoformat(),
+        total_in=round(total_in, 2),
+        total_out=round(total_out, 2),
+        total_net=round(total_in - total_out, 2),
+        points=points,
+    )

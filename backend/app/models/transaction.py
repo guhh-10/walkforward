@@ -1,4 +1,4 @@
-from datetime import date, datetime
+from datetime import date, datetime, time
 from typing import TYPE_CHECKING
 
 from sqlalchemy import (
@@ -9,11 +9,14 @@ from sqlalchemy import (
     Index,
     Integer,
     String,
+    Time,
     func,
+    text,
 )
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
 if TYPE_CHECKING:
+    from app.models.account import Account
     from app.models.category import Category
     from app.models.classification import Classification
 
@@ -32,8 +35,14 @@ class Transaction(Base):
             "type IN ('income', 'expense')",
             name="ck_transaction_type",
         ),
+        CheckConstraint(
+            "status IN ('CLEARED', 'PENDING')",
+            name="ck_transaction_status",
+        ),
         Index("idx_txn_type_date", "type", "txn_date"),
         Index("idx_txn_category", "category_id"),
+        Index("idx_txn_date_desc", "txn_date"),
+        Index("idx_txn_account", "account_id"),
     )
 
     id: Mapped[int] = mapped_column(Integer, primary_key=True)
@@ -45,7 +54,27 @@ class Transaction(Base):
 
     type: Mapped[str] = mapped_column(String, nullable=False)
     txn_date: Mapped[date] = mapped_column(Date, nullable=False)
+    txn_time: Mapped[time | None] = mapped_column(Time, nullable=True)
     description: Mapped[str] = mapped_column(String, nullable=False)
+    note: Mapped[str | None] = mapped_column(String, nullable=True)
+
+    fee_cents: Mapped[int] = mapped_column(
+        Integer,
+        nullable=False,
+        server_default=text("0"),
+    )
+
+    # Settlement status, distinct from classifications.status (the ML review state).
+    status: Mapped[str] = mapped_column(
+        String,
+        nullable=False,
+        server_default=text("'CLEARED'"),
+    )
+
+    account_id: Mapped[int | None] = mapped_column(
+        ForeignKey("accounts.id"),
+        nullable=True,
+    )
 
     category_id: Mapped[int] = mapped_column(
         ForeignKey("categories.id"),
@@ -66,6 +95,8 @@ class Transaction(Base):
     )
 
     category: Mapped["Category"] = relationship(back_populates="transactions")
+
+    account: Mapped["Account | None"] = relationship()
 
     classification: Mapped["Classification | None"] = relationship(
         back_populates="transaction",

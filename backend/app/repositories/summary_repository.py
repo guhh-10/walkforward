@@ -22,6 +22,13 @@ class MonthTypeTotal:
     total_cents: int
 
 
+@dataclass(frozen=True)
+class DateTypeTotal:
+    day: dt.date
+    type: str
+    total_cents: int
+
+
 def category_totals(db: Session, start: dt.date, end: dt.date) -> list[CategoryTotal]:
     """Per-category sums for start <= txn_date < end (final categories only)."""
     stmt = (
@@ -54,4 +61,21 @@ def month_type_totals(
     return [
         MonthTypeTotal(month=m, type=ttype, total_cents=int(total))
         for m, ttype, total in db.execute(stmt)
+    ]
+
+
+def date_type_totals(db: Session, start: dt.date, end: dt.date) -> list[DateTypeTotal]:
+    """Per (calendar day, type) sums for start <= txn_date < end."""
+    stmt = (
+        select(
+            Transaction.txn_date,
+            Transaction.type,
+            func.sum(Transaction.amount_cents),
+        )
+        .where(Transaction.txn_date >= start, Transaction.txn_date < end)
+        .group_by(Transaction.txn_date, Transaction.type)
+    )
+    return [
+        DateTypeTotal(day=day, type=ttype, total_cents=int(total))
+        for day, ttype, total in db.execute(stmt)
     ]
