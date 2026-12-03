@@ -380,6 +380,144 @@ export interface InvestmentsPreview {
   watchlist: HoldingPreview[];
 }
 
+// ---------- Investments page (§4.3) ----------
+
+export type AssetClass = 'us_equities' | 'intl_equities' | 'fixed_income' | 'cash';
+export type Timeframe = '1D' | '1W' | '1M' | '3M' | 'YTD' | '1Y' | 'ALL';
+export type MoverMode = 'movers' | 'watchlist';
+export type SyncSource = 'live' | 'cache';
+export type InvestmentAction = 'BUY' | 'SELL' | 'DRIP' | 'DEPOSIT' | 'WITHDRAWAL';
+
+/** A holding or watchlist entry with its cost-basis and return numbers. */
+export interface Holding {
+  id: number;
+  account_id: number | null;
+  ticker: string;
+  name: string;
+  asset_type: AssetType;
+  asset_class: AssetClass;
+  shares: number;
+  avg_cost: number;
+  current_price: number;
+  total_value: number;
+  cost_basis: number;
+  return_amount: number;
+  /** null when the cost basis is zero. */
+  return_pct: number | null;
+  change_pct: number | null;
+  is_watchlist: boolean;
+  updated_at: string;
+}
+
+export interface HoldingsResponse {
+  items: Holding[];
+  total_count: number;
+  total_value: number;
+}
+
+export interface HoldingInput {
+  ticker: string;
+  name: string;
+  asset_type: AssetType;
+  asset_class: AssetClass;
+  shares?: number;
+  avg_cost?: number;
+  current_price?: number;
+  account_id?: number | null;
+  is_watchlist?: boolean;
+}
+
+export type HoldingUpdateInput = Partial<Omit<HoldingInput, 'ticker'>>;
+
+export interface AllocationSlice {
+  asset_class: AssetClass;
+  value: number;
+  pct: number;
+  target_pct: number;
+}
+
+export interface AllocationResponse {
+  slices: AllocationSlice[];
+  total_value: number;
+}
+
+export interface AllocationTargetInput {
+  asset_class: AssetClass;
+  target_pct: number;
+}
+
+export interface AllocationTargetsInput {
+  targets: AllocationTargetInput[];
+}
+
+export interface SeriesPoint {
+  date: string; // YYYY-MM-DD
+  portfolio: number;
+  benchmark: number;
+}
+
+/** The Investments hero: totals, returns and the portfolio vs. benchmark curve. */
+export interface InvestmentsSummary {
+  timeframe: Timeframe;
+  total_portfolio_value: number;
+  total_invested: number;
+  cash_balance: number;
+  unrealized_gains: number;
+  unrealized_gains_pct: number | null;
+  period_return: number;
+  period_return_pct: number | null;
+  benchmark_return_pct: number | null;
+  updated_at: string | null;
+  source: SyncSource;
+  series: SeriesPoint[];
+}
+
+export interface Mover {
+  id: number;
+  ticker: string;
+  name: string;
+  price: number;
+  change_pct: number | null;
+  sparkline: number[];
+}
+
+export interface MoversResponse {
+  mode: MoverMode;
+  items: Mover[];
+}
+
+export interface InvestmentActivity {
+  id: number;
+  account_id: number | null;
+  ticker: string | null;
+  action: InvestmentAction;
+  shares: number;
+  price: number;
+  total: number;
+  label: string | null;
+  status: string | null;
+  executed_at: string;
+}
+
+export interface InvestmentActivityInput {
+  action: InvestmentAction;
+  ticker?: string | null;
+  shares?: number;
+  price?: number;
+  total?: number;
+  label?: string | null;
+  status?: string | null;
+  account_id?: number | null;
+  executed_at?: string | null;
+}
+
+export interface SyncResult {
+  updated: number;
+  symbols: string[];
+  source: SyncSource;
+  updated_at: string | null;
+}
+
 export interface ClassMetrics {
   category_id: number;
   name: string;
@@ -425,6 +563,10 @@ export interface ModelMetrics {
   /** Percent; null when every backtest actual was zero. */
   mape: number | null;
   mape_excluded: number;
+  /** MAE / naive(lag-1) MAE; < 1 beats a random walk. Null on a constant series. */
+  mase: number | null;
+  /** Percent; sum(|error|) / sum(|actual|). */
+  wape: number;
 }
 
 export interface Forecast {
@@ -442,4 +584,191 @@ export interface Forecast {
     per_model: Record<string, ModelMetrics>;
     residuals_used: number;
   };
+}
+
+// ---------- Forecasting v2 (§4.5) ----------
+export type ForecastHorizon = '1Y' | '3Y' | '5Y' | '10Y' | 'Retirement';
+
+export interface ForecastSeriesPoint {
+  date: string; // YYYY-MM-DD
+  value: number;
+}
+
+/** One step of the 90-day ARIMA cone with both confidence intervals. */
+export interface ForecastPoint {
+  date: string; // YYYY-MM-DD
+  mean: number;
+  ci80_low: number;
+  ci80_high: number;
+  ci95_low: number;
+  ci95_high: number;
+}
+
+/** Walk-forward backtest telemetry for the daily cone (spec A). */
+export interface ShortTermMetrics {
+  origins: number;
+  /** MAE / naive(lag-1) MAE; below 1 beats a random walk. Null on a flat series. */
+  mase: number | null;
+  /** Percent; sum(|error|) / sum(|actual|). */
+  wape: number;
+  /** Percent; null whenever the net series changes sign (MAPE is invalid then). */
+  mape: number | null;
+  mape_excluded: number;
+  changes_sign: boolean;
+  /** Major units; the robust central error (median of |error|) and its IQR. */
+  median_abs_error: number;
+  abs_error_p25: number;
+  abs_error_p75: number;
+}
+
+/** Short-term operating cashflow cone (§4.5.1). */
+export interface ShortTermForecast {
+  model: string;
+  order: number[];
+  seasonal_order: number[] | null;
+  horizon_days: number;
+  seasonality: boolean;
+  observed_series: ForecastSeriesPoint[];
+  forecast_series: ForecastPoint[];
+  projected_90d_net: number;
+  expected_inflow: number;
+  expected_outflow: number;
+  metrics: ShortTermMetrics | null;
+  aic: number | null;
+  pvalue: number | null;
+  generated_at: string;
+  warning: string | null;
+}
+
+/** A life event fed to the stateless simulation endpoints. */
+export interface LifeEventInput {
+  name: string;
+  icon?: string;
+  amount: number;
+  event_date: string; // YYYY-MM-DD
+  is_enabled?: boolean;
+}
+
+export interface WealthSimulateInput {
+  monthly_savings: number;
+  annual_return_pct: number;
+  inflation_pct?: number;
+  income_growth_pct?: number;
+  horizon?: ForecastHorizon;
+  include_major_outflows?: boolean;
+  life_events?: LifeEventInput[];
+  milestone_targets?: number[];
+  starting_net_worth?: number | null;
+  annual_expenses?: number | null;
+}
+
+/** A yearly curve point; the three models share one x-axis. */
+export interface TrajectoryPoint {
+  date: string; // YYYY-MM-DD
+  label: string; // YYYY-MM
+  baseline: number;
+  conservative: number;
+  optimistic: number;
+}
+
+export interface MilestoneCrossing {
+  name: string;
+  date: string; // YYYY-MM-DD
+  amount: number;
+}
+
+/** Baseline / Conservative / Optimistic wealth projection (§4.5.2). */
+export interface WealthSimulation {
+  projected_net_worth: number;
+  projected_net_worth_conservative: number;
+  projected_net_worth_optimistic: number;
+  total_net_inflows: number;
+  compounded_growth: number;
+  monthly_contribution: number;
+  freedom_runway_years: number;
+  real_projected_net_worth: number;
+  horizon_months: number;
+  points: TrajectoryPoint[];
+  milestones: MilestoneCrossing[];
+}
+
+export interface MonteCarloInput {
+  starting_net_worth?: number | null;
+  monthly_savings?: number;
+  annual_return_pct?: number;
+  annual_vol_pct?: number;
+  inflation_pct?: number;
+  current_age?: number;
+  target_retirement_age?: number;
+  target_net_worth?: number | null;
+  monthly_expenses?: number | null;
+  liquid_reserves?: number | null;
+  runs?: number;
+  seed?: number;
+  recession_shock?: boolean;
+}
+
+export interface DistributionPoint {
+  year: number;
+  p10: number;
+  p50: number;
+  p90: number;
+}
+
+/** 1,000-run stress test & resilience readout (§4.5.3). */
+export interface MonteCarloResult {
+  runs: number;
+  confidence_index_pct: number;
+  target_retirement_age: number;
+  recession_resilience_score: number;
+  recession_resilience_percentile: number;
+  emergency_coverage_months: number;
+  safe_floor_multiplier: number;
+  coverage_score: number;
+  safe_withdrawal_rate_pct: number;
+  swr_confidence_pct: number;
+  median_final: number;
+  p10_final: number;
+  p90_final: number;
+  distribution: DistributionPoint[];
+}
+
+export interface LifeEvent {
+  id: number;
+  scenario_id: number;
+  name: string;
+  icon: string;
+  amount: number;
+  event_date: string; // YYYY-MM-DD
+  is_enabled: boolean;
+}
+
+/** A persisted scenario plus its scheduled life events (§4.5.4). */
+export interface ForecastScenario {
+  id: number;
+  name: string;
+  monthly_savings: number;
+  annual_return_pct: number;
+  inflation_pct: number;
+  income_growth_pct: number;
+  horizon_years: number;
+  include_major_outflows: boolean;
+  is_baseline: boolean;
+  created_at: string;
+  life_events: LifeEvent[];
+}
+
+export interface ScenarioInput {
+  name: string;
+  monthly_savings?: number;
+  annual_return_pct?: number;
+  inflation_pct?: number;
+  income_growth_pct?: number;
+  horizon_years?: number;
+  include_major_outflows?: boolean;
+  is_baseline?: boolean;
+}
+
+export interface LifeEventInputCreate extends LifeEventInput {
+  scenario_id: number;
 }
