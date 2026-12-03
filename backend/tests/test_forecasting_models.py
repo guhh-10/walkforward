@@ -1,3 +1,4 @@
+import datetime as dt
 import math
 import random
 import warnings
@@ -5,8 +6,12 @@ import warnings
 import pytest
 from app.ml.backtesting import select_best, walk_forward
 from app.ml.forecasting import (
+    ANCHOR_DAYS,
+    MONTH_HARMONICS,
     arima,
+    calendar_regressors,
     candidate_models,
+    forecast_cone,
     moving_average,
     naive,
     simple_exp_smoothing,
@@ -114,3 +119,73 @@ def test_backtest_works_from_a_single_training_month() -> None:
     )
     assert report.n_origins == 2
     assert set(report.models) == {"naive", "ma3"}
+
+
+# ---------- daily cone (Forecasting v2, §4.5.1) ----------
+def _daily_signed_series(n: int = 120) -> tuple[list[float], list[dt.date]]:
+    """A rent/payroll-shaped signed net series over consecutive days."""
+    start = dt.date(2025, 1, 1)
+    dates = [start + dt.timedelta(days=offset) for offset in range(n)]
+    values: list[float] = []
+    for day in dates:
+        if day.day == 1:
+            values.append(-200_000.0)  # rent lands on the first
+        elif day.day == 25:
+            values.append(700_000.0)  # payroll lands on the 25th
+        else:
+            values.append(-5_000.0 + (day.day * 13) % 97)
+    return values, dates
+
+
+def test_calendar_regressors_shape_and_anchor_dummies() -> None:
+    dates = [dt.date(2025, 3, day) for day in (1, 15, 25)]
+    exog = calendar_regressors(dates)
+    assert exog.shape == (3, 2 * MONTH_HARMONICS + len(ANCHOR_DAYS))
+    # The two trailing columns are the day-1 (rent) and day-25 (payroll) anchors.
+    assert exog[0, -2] == 1.0 and exog[0, -1] == 0.0
+    assert exog[2, -2] == 0.0 and exog[2, -1] == 1.0
+    assert exog[1, -2] == 0.0 and exog[1, -1] == 0.0
+
+
+def test_forecast_cone_reports_robust_metrics_on_a_signed_series() -> None:
+    values, dates = _daily_signed_series()
+    cone = forecast_cone(values, 10, dates=dates)
+    assert cone.model_name in {"sarimax", "arima"}
+    assert len(cone.mean) == 10
+    metrics = cone.metrics
+    assert metrics is not None
+    assert metrics.changes_sign is True  # the net series crosses zero
+    assert metrics.mape is None  # MAPE is withheld for a sign-changing series
+    assert metrics.mase is not None
+    assert metrics.wape >= 0.0
+    assert metrics.abs_error_p25 <= metrics.abs_error_median
+    assert metrics.abs_error_median <= metrics.abs_error_p75
+
+
+def test_forecast_cone_bands_are_ordered() -> None:
+    values, dates = _daily_signed_series()
+    cone = forecast_cone(values, 15, dates=dates)
+    for index in range(15):
+        assert cone.ci95_low[index] <= cone.ci80_low[index]
+        assert cone.ci80_low[index] <= cone.ci80_high[index]
+        assert cone.ci80_high[index] <= cone.ci95_high[index]
+
+
+def test_forecast_cone_is_deterministic() -> None:
+    values, dates = _daily_signed_series()
+    first = forecast_cone(values, 8, dates=dates)
+    second = forecast_cone(values, 8, dates=dates)
+    assert first.mean == second.mean
+    assert first.metrics == second.metrics
+
+
+def test_forecast_cone_falls_back_on_a_short_history() -> None:
+    cone = forecast_cone([10.0, -5.0] * 5, 5)  # 10 days, below CONE_MIN_OBS
+    assert cone.model_name == "ses"
+    assert cone.metrics is None
+    assert len(cone.mean) == 5
+
+
+def test_forecast_cone_rejects_mismatched_dates() -> None:
+    with pytest.raises(ValueError):
+        forecast_cone([1.0] * 30, 5, dates=[dt.date(2025, 1, 1)])

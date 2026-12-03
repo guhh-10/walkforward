@@ -5,16 +5,15 @@ origin and predicts the next month; it never sees the month it is predicting.
 """
 
 import math
-import statistics
 import warnings
 from collections.abc import Mapping, Sequence
 from dataclasses import dataclass
 
 from app.ml.forecasting import Forecaster
+from app.ml.metrics import mae, mape, mase, naive_scale, rmse, wape
 
 MIN_ORIGINS = 6
 DEFAULT_MIN_TRAIN = 3
-ZERO_EPS = 1e-9
 
 
 class InsufficientHistoryError(ValueError):
@@ -22,40 +21,16 @@ class InsufficientHistoryError(ValueError):
 
 
 # ---------- metrics ----------
+# The metric definitions live in app.ml.metrics so the monthly and daily models
+# are scored identically; they are re-exported here for the existing callers.
 @dataclass(frozen=True)
 class Metrics:
     mae: float
     rmse: float
     mape: float | None  # percent; None when every actual was (near) zero
     mape_excluded: int  # months left out of MAPE because the actual was ~0
-
-
-def mae(actuals: Sequence[float], forecasts: Sequence[float]) -> float:
-    _check_pairs(actuals, forecasts)
-    return statistics.fmean(abs(a - f) for a, f in zip(actuals, forecasts, strict=True))
-
-
-def rmse(actuals: Sequence[float], forecasts: Sequence[float]) -> float:
-    _check_pairs(actuals, forecasts)
-    squared = ((a - f) ** 2 for a, f in zip(actuals, forecasts, strict=True))
-    return math.sqrt(statistics.fmean(squared))
-
-
-def mape(
-    actuals: Sequence[float], forecasts: Sequence[float], eps: float = ZERO_EPS
-) -> tuple[float | None, int]:
-    """Mean absolute percentage error, skipping months whose actual is ~0.
-
-    Returns (mape in percent or None, number of excluded months).
-    """
-    _check_pairs(actuals, forecasts)
-    errors = [
-        abs(a - f) / abs(a)
-        for a, f in zip(actuals, forecasts, strict=True)
-        if abs(a) > eps
-    ]
-    excluded = len(actuals) - len(errors)
-    return (statistics.fmean(errors) * 100 if errors else None), excluded
+    mase: float | None  # MAE / naive(lag-1) MAE; None on a constant series
+    wape: float  # percent; Σ|err| / Σ|actual|
 
 
 def compute_metrics(actuals: Sequence[float], forecasts: Sequence[float]) -> Metrics:
@@ -65,14 +40,9 @@ def compute_metrics(actuals: Sequence[float], forecasts: Sequence[float]) -> Met
         rmse=rmse(actuals, forecasts),
         mape=mape_value,
         mape_excluded=excluded,
+        mase=mase(actuals, forecasts, scale=naive_scale(actuals, lag=1)),
+        wape=wape(actuals, forecasts),
     )
-
-
-def _check_pairs(actuals: Sequence[float], forecasts: Sequence[float]) -> None:
-    if len(actuals) != len(forecasts):
-        raise ValueError("actuals and forecasts must have the same length")
-    if not actuals:
-        raise ValueError("at least one actual/forecast pair is required")
 
 
 # ---------- walk-forward harness ----------

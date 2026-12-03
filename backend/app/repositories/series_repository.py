@@ -20,3 +20,20 @@ def expense_totals_by_month(db: Session) -> dict[str, int]:
         .group_by(month)
     )
     return {m: int(total) for m, total in db.execute(stmt)}
+
+
+def income_expense_totals_by_day(
+    db: Session,
+) -> tuple[dict[dt.date, int], dict[dt.date, int]]:
+    """(income, expense) cents keyed by calendar day. Amounts and dates only."""
+    day = Transaction.txn_date
+
+    def _totals(kind: str) -> dict[dt.date, int]:
+        stmt = (
+            select(day, func.sum(Transaction.amount_cents))
+            .where(Transaction.type == kind)
+            .group_by(day)
+        )
+        return {d: int(total) for d, total in db.execute(stmt)}
+
+    return _totals("income"), _totals("expense")
