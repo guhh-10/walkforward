@@ -16,7 +16,9 @@
     "model": "Model evaluation",
     "settings": "Settings",
     "soon": "Coming soon",
-    "addTransaction": "Add transaction"
+    "addTransaction": "Add transaction",
+    "openMenu": "Open navigation menu",
+    "closeMenu": "Close navigation menu"
   },
   "common": {
     "loading": "Loading…",
@@ -86,12 +88,14 @@
       "empty": "No activity in this range yet.",
       "threshold": "Threshold",
       "moneyIn": "Money In",
-      "moneyOut": "Money Out"
+      "moneyOut": "Money Out",
+      "chartAria": "Money flow chart"
     },
     "whereWent": {
       "title": "Where Money Went",
       "subtitle": "Top categories for this range",
-      "empty": "No spending in this range yet."
+      "empty": "No spending in this range yet.",
+      "chartAria": "Spending by category chart"
     },
     "goals": {
       "title": "Goals",
@@ -197,7 +201,8 @@
     "total": "Total",
     "empty": "No spending recorded for this month.",
     "otherCategories": "Other categories",
-    "sliceAria": "{{label}}, {{pct}}, {{amount}}"
+    "sliceAria": "{{label}}, {{pct}}, {{amount}}",
+    "chartAria": "Spending breakdown chart"
   },
   "recent": {
     "title": "Recent activity",
@@ -414,6 +419,146 @@
       "t_approximation": "t-distribution estimate"
     }
   },
+  "forecastv2": {
+    "title": "Forecasting",
+    "subtitle": "Simulate cash flow, project net worth growth, and test financial scenarios.",
+    "horizonAria": "Projection horizon",
+    "newScenario": "New Scenario",
+    "reset": "Reset",
+    "activeScenario": "Active scenario",
+    "kpi": {
+      "netWorth": "Projected Net Worth",
+      "byYear": "By {{year}} • {{rate}} expected annual return",
+      "surplus": "Monthly Cash Surplus",
+      "surplusHint": "Projected average money in vs fixed expenses",
+      "horizonBadge": "{{horizon}} outlook",
+      "retirement": "Target Retirement",
+      "retirementHint": "{{pct}} Monte Carlo confidence index",
+      "age": "Age {{age}}",
+      "swrBadge": "SWR {{rate}}",
+      "runway": "Freedom Runway",
+      "runwayHint": "Living standard sustained without labor income",
+      "years": "{{years}} Years",
+      "safeRule": "Safe 4% Rule"
+    },
+    "trajectory": {
+      "title": "Wealth & Cash Flow Trajectory",
+      "subtitle": "Compound equity curve overlaid with key liquidity milestones",
+      "majorOutflows": "Major Outflows",
+      "modelAria": "Projection model",
+      "baseline": "Baseline ({{rate}})",
+      "conservative": "Conservative ({{rate}})",
+      "optimistic": "Optimistic ({{rate}})",
+      "monthlyContribution": "Monthly Contribution",
+      "monthlyContributionHint": "Automated split across goal accounts",
+      "totalNetInflows": "Total Net Inflows",
+      "totalNetInflowsHint": "Principal added over the horizon",
+      "compoundedGrowth": "Compounded Growth",
+      "compoundedGrowthHint": "Pure dividend & capital returns"
+    },
+    "levers": {
+      "title": "Scenario Levers",
+      "subtitle": "Adjust assumptions to calculate real-time runway and compounding",
+      "savings": "Monthly Savings",
+      "return": "Annual Portfolio Return",
+      "inflation": "Expected Inflation",
+      "income": "Income Merit Growth",
+      "savingsValue": "{{amount}}/mo",
+      "returnValue": "{{pct}}",
+      "inflationValue": "{{pct}}",
+      "incomeValue": "+{{pct}} / yr",
+      "lifeEvents": "Scheduled Life Events",
+      "applied": "{{count}} Applied",
+      "addLifeEvent": "Add Major Life Event",
+      "noLifeEvents": "No scheduled life events yet.",
+      "eventMeta": "{{amount}} in {{date}}",
+      "removeEvent": "Remove {{name}}"
+    },
+    "shortTerm": {
+      "title": "Short-Term Cash Flow",
+      "modelBadge": "{{model}} • {{days}}-Day Horizon",
+      "autoBadge": "Auto-ARIMA Active",
+      "subtitle": "Predictive 30–90 day operating cash flow with 80% & 95% confidence intervals",
+      "seasonalityOn": "Weekly Seasonality: On",
+      "seasonalityOff": "Weekly Seasonality: Off",
+      "viewAria": "Forecast series",
+      "mean": "Baseline Mean",
+      "ci95": "95% CI",
+      "ci80": "80% CI",
+      "projected90d": "Projected 90D Net",
+      "projected90dHint": "Surplus after recurring bill shocks",
+      "inflow": "Expected Inflow",
+      "inflowHint": "Salary + scheduled dividend streams",
+      "outflow": "Expected Outflow",
+      "outflowHint": "Fixed baseline & estimated variable",
+      "mape": "Model Accuracy (MASE)",
+      "mapeUnit": "{{pct}} MASE",
+      "mapeHint": "WAPE {{wape}} • {{origins}} walk-forward origins",
+      "observed": "Actual Operating Cash Flow",
+      "meanLine": "ARIMA Mean Prediction",
+      "fan": "80% & 95% Confidence Fan",
+      "footer": "P-value: {{pvalue}} • Residual AIC: {{aic}} • Updated {{updated}}",
+      "today": "TODAY",
+      "day90": "{{amount}} D90",
+      "notEnough": "Not enough daily history yet",
+      "notEnoughBody": "The ARIMA engine needs a few weeks of daily transactions before it can draw a confidence cone.",
+      "warning": "Forecast warning"
+    },
+    "milestones": {
+      "title": "Target Milestones & Funding Schedule",
+      "subtitle": "Prioritized timelines mapped against monthly available surplus",
+      "manage": "Manage Milestones",
+      "empty": "No active goals yet. Create one on the Goals page to see its funding schedule.",
+      "of": "{{amount}} target"
+    },
+    "stress": {
+      "title": "Stress Test & Resilience",
+      "runs": "{{count}} Runs",
+      "subtitle": "Monte Carlo simulation results under market turbulence and job hiatus",
+      "recession": "Recession Resilience",
+      "recessionValue": "{{score}} (Top {{percentile}}%)",
+      "recessionHint": "Sustains a 2-year market downturn (-28%) without liquidating core equity.",
+      "coverage": "Emergency Cash Flow Coverage",
+      "coverageValue": "{{multiplier}}x Safe Floor",
+      "coverageHint": "Liquid reserves cover {{months}} months of non-discretionary commitments.",
+      "swrTitle": "Safe Withdrawal Rate (SWR)",
+      "swrBody": "Recommended initial rate at age {{age}} is {{rate}} with {{confidence}} non-depletion confidence over 35 years.",
+      "deep": "Run Deep Monte Carlo Analysis",
+      "deepTitle": "Monte Carlo Deep Analysis",
+      "deepSubtitle": "{{runs}} simulated paths • p10 / p50 / p90 distribution",
+      "distribution": "Portfolio Distribution by Year",
+      "p10": "Pessimistic (p10)",
+      "p50": "Median (p50)",
+      "p90": "Optimistic (p90)",
+      "confidence": "Retirement Confidence",
+      "close": "Close"
+    },
+    "scenario": {
+      "modalTitle": "New Scenario",
+      "name": "Scenario name",
+      "namePlaceholder": "e.g. Aggressive savings",
+      "savings": "Monthly savings",
+      "return": "Annual return",
+      "inflation": "Inflation",
+      "income": "Income growth",
+      "years": "Horizon (years)",
+      "submit": "Save scenario",
+      "errorName": "Give the scenario a name.",
+      "errorSave": "Could not save the scenario."
+    },
+    "lifeEvent": {
+      "modalTitle": "Add Major Life Event",
+      "name": "Event name",
+      "namePlaceholder": "e.g. Home downpayment",
+      "amount": "Amount",
+      "date": "Date",
+      "submit": "Add event",
+      "errorName": "Give the event a name.",
+      "errorAmount": "Enter an amount above zero.",
+      "errorScenario": "Create a scenario first.",
+      "errorSave": "Could not save the event."
+    }
+  },
   "forecastBar": {
     "aria": "Next month forecast",
     "label": "{{month}} forecast",
@@ -428,6 +573,8 @@
     },
     "model": "Model",
     "selected": "Selected",
+    "mase": "MASE",
+    "wape": "WAPE",
     "zeroMonthsSkipped": {
       "one": "({{count}} zero month skipped)",
       "other": "({{count}} zero months skipped)"
@@ -665,8 +812,134 @@
   },
   "investments": {
     "title": "Investments",
-    "subtitle": "Track holdings, allocation and performance.",
-    "bodyTitle": "Coming soon",
-    "body": "Portfolio tracking with allocation and performance charts lands in a later phase."
+    "subtitle": "Track portfolio performance, asset allocation, and market returns.",
+    "timeframeAria": "Select timeframe",
+    "sync": "Sync",
+    "syncError": "Could not refresh prices. Try again.",
+    "addHolding": "Add Holding",
+    "saved": "Holding added.",
+    "updated": "Updated {{time}}",
+    "portfolio": {
+      "totalValue": "Total Portfolio Value",
+      "periodReturn": "{{amount}} ({{pct}}) {{timeframe}}",
+      "invested": "Total Invested",
+      "cash": "Cash Balance",
+      "gains": "Unrealized Gains",
+      "legendPortfolio": "Portfolio",
+      "legendBenchmarkShort": "S&P 500",
+      "legendBenchmark": "S&P 500 ({{pct}})",
+      "empty": "No portfolio history for this timeframe yet."
+    },
+    "allocation": {
+      "title": "Asset Allocation",
+      "subtitle": "How your portfolio is spread across asset classes",
+      "classes": "asset classes",
+      "aria": "Asset allocation: {{value}}",
+      "empty": "Add holdings to see your allocation.",
+      "manage": "View target weights"
+    },
+    "targets": {
+      "title": "Target Weights",
+      "subtitle": "Set the mix you want your portfolio to hold",
+      "sliderAria": "{{name}} target weight",
+      "total": "Total",
+      "save": "Save targets",
+      "saved": "Target weights updated.",
+      "error": "Could not save the target weights. Try again."
+    },
+    "class": {
+      "us_equities": "US Equities",
+      "intl_equities": "International Equities",
+      "fixed_income": "Fixed Income",
+      "cash": "Cash"
+    },
+    "type": {
+      "stock": "Stock",
+      "etf": "ETF",
+      "bond": "Bond",
+      "cash": "Cash"
+    },
+    "holdings": {
+      "title": "Holdings",
+      "subtitle": "Your positions with cost basis and returns",
+      "filterAria": "Filter holdings by type",
+      "allLabel": "All ({{count}})",
+      "stocks": "Stocks",
+      "etfs": "ETFs",
+      "bonds": "Bonds",
+      "export": "Export to CSV",
+      "exportError": "Could not export the holdings. Try again.",
+      "empty": "No holdings yet. Add your first position to get started.",
+      "emptyFilter": "No holdings match this filter.",
+      "watchlistBadge": "Watchlist",
+      "noReturn": "No return",
+      "showing": "Showing {{shown}} of {{total}} holdings",
+      "column": {
+        "asset": "Asset",
+        "shares": "Shares",
+        "avgCost": "Avg Cost",
+        "price": "Price",
+        "value": "Value",
+        "return": "Return"
+      }
+    },
+    "movers": {
+      "title": "Top Movers",
+      "watchlist": "Watchlist",
+      "today": "Today",
+      "empty": "Nothing to show here yet.",
+      "manage": "Manage watchlists",
+      "syncLive": "Live",
+      "syncCached": "Cached {{time}}",
+      "noChange": "No change",
+      "changeAria": "{{ticker}} changed {{pct}} today"
+    },
+    "activity": {
+      "title": "Recent Investment Activity",
+      "subtitle": "Buys, sells, dividends, and transfers across your accounts",
+      "empty": "No investment activity recorded yet.",
+      "detail": "{{shares}} shares at {{price}}",
+      "action": {
+        "BUY": "Buy",
+        "SELL": "Sell",
+        "DRIP": "Dividend",
+        "DEPOSIT": "Deposit",
+        "WITHDRAWAL": "Withdrawal"
+      }
+    },
+    "modal": {
+      "title": "Add Holding",
+      "ticker": "Ticker",
+      "tickerPlaceholder": "e.g. VOO",
+      "name": "Name",
+      "namePlaceholder": "e.g. Vanguard S&P 500 ETF",
+      "assetType": "Asset type",
+      "assetClass": "Asset class",
+      "shares": "Shares",
+      "avgCost": "Avg cost",
+      "price": "Current price",
+      "account": "Account",
+      "accountNone": "Unassigned",
+      "watchlist": "Add to watchlist",
+      "submit": "Add holding",
+      "error": {
+        "ticker": "Enter a ticker.",
+        "name": "Enter a name.",
+        "save": "Could not add the holding. Try again."
+      }
+    },
+    "watchlist": {
+      "title": "Manage Watchlists",
+      "subtitle": "Track assets you are considering",
+      "empty": "No assets on your watchlist yet.",
+      "track": "Track",
+      "untrack": "Untrack",
+      "add": "Add",
+      "addHint": "Add an asset to track it",
+      "ticker": "Ticker",
+      "name": "Name",
+      "error": "Could not update the watchlist. Try again.",
+      "errorRequired": "Enter a ticker and a name."
+    }
   }
 }

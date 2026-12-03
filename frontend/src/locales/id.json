@@ -16,7 +16,9 @@
     "model": "Evaluasi model",
     "settings": "Pengaturan",
     "soon": "Segera",
-    "addTransaction": "Tambah transaksi"
+    "addTransaction": "Tambah transaksi",
+    "openMenu": "Buka menu navigasi",
+    "closeMenu": "Tutup menu navigasi"
   },
   "common": {
     "loading": "Memuat…",
@@ -86,12 +88,14 @@
       "empty": "Belum ada aktivitas pada rentang ini.",
       "threshold": "Ambang",
       "moneyIn": "Uang Masuk",
-      "moneyOut": "Uang Keluar"
+      "moneyOut": "Uang Keluar",
+      "chartAria": "Grafik arus uang"
     },
     "whereWent": {
       "title": "Ke Mana Uang Pergi",
       "subtitle": "Kategori teratas pada rentang ini",
-      "empty": "Belum ada pengeluaran pada rentang ini."
+      "empty": "Belum ada pengeluaran pada rentang ini.",
+      "chartAria": "Grafik pengeluaran per kategori"
     },
     "goals": {
       "title": "Tujuan",
@@ -197,7 +201,8 @@
     "total": "Total",
     "empty": "Belum ada pengeluaran bulan ini.",
     "otherCategories": "Kategori lain",
-    "sliceAria": "{{label}}, {{pct}}, {{amount}}"
+    "sliceAria": "{{label}}, {{pct}}, {{amount}}",
+    "chartAria": "Grafik rincian pengeluaran"
   },
   "recent": {
     "title": "Aktivitas terbaru",
@@ -414,6 +419,146 @@
       "t_approximation": "Perkiraan distribusi t"
     }
   },
+  "forecastv2": {
+    "title": "Peramalan",
+    "subtitle": "Simulasikan arus kas, proyeksikan pertumbuhan kekayaan bersih, dan uji skenario keuangan.",
+    "horizonAria": "Horizon proyeksi",
+    "newScenario": "Skenario Baru",
+    "reset": "Reset",
+    "activeScenario": "Skenario aktif",
+    "kpi": {
+      "netWorth": "Proyeksi Kekayaan Bersih",
+      "byYear": "Pada {{year}} • {{rate}} imbal hasil tahunan yang diharapkan",
+      "surplus": "Surplus Kas Bulanan",
+      "surplusHint": "Rata-rata proyeksi uang masuk vs pengeluaran tetap",
+      "horizonBadge": "Pandangan {{horizon}}",
+      "retirement": "Target Pensiun",
+      "retirementHint": "{{pct}} indeks keyakinan Monte Carlo",
+      "age": "Usia {{age}}",
+      "swrBadge": "SWR {{rate}}",
+      "runway": "Rentang Kebebasan",
+      "runwayHint": "Standar hidup yang dapat dipertahankan tanpa penghasilan kerja",
+      "years": "{{years}} Tahun",
+      "safeRule": "Aturan Aman 4%"
+    },
+    "trajectory": {
+      "title": "Lintasan Kekayaan & Arus Kas",
+      "subtitle": "Kurva ekuitas majemuk dengan penanda likuiditas utama",
+      "majorOutflows": "Pengeluaran Besar",
+      "modelAria": "Model proyeksi",
+      "baseline": "Dasar ({{rate}})",
+      "conservative": "Konservatif ({{rate}})",
+      "optimistic": "Optimistis ({{rate}})",
+      "monthlyContribution": "Kontribusi Bulanan",
+      "monthlyContributionHint": "Alokasi otomatis ke akun tujuan",
+      "totalNetInflows": "Total Arus Masuk Bersih",
+      "totalNetInflowsHint": "Pokok yang ditambahkan sepanjang horizon",
+      "compoundedGrowth": "Pertumbuhan Majemuk",
+      "compoundedGrowthHint": "Murni dividen & imbal hasil modal"
+    },
+    "levers": {
+      "title": "Tuas Skenario",
+      "subtitle": "Sesuaikan asumsi untuk menghitung rentang dan pemajemukan secara real-time",
+      "savings": "Tabungan Bulanan",
+      "return": "Imbal Hasil Portofolio Tahunan",
+      "inflation": "Perkiraan Inflasi",
+      "income": "Pertumbuhan Kenaikan Gaji",
+      "savingsValue": "{{amount}}/bln",
+      "returnValue": "{{pct}}",
+      "inflationValue": "{{pct}}",
+      "incomeValue": "+{{pct}} / thn",
+      "lifeEvents": "Peristiwa Hidup Terjadwal",
+      "applied": "{{count}} Diterapkan",
+      "addLifeEvent": "Tambah Peristiwa Besar",
+      "noLifeEvents": "Belum ada peristiwa hidup terjadwal.",
+      "eventMeta": "{{amount}} pada {{date}}",
+      "removeEvent": "Hapus {{name}}"
+    },
+    "shortTerm": {
+      "title": "Arus Kas Jangka Pendek",
+      "modelBadge": "{{model}} • Horizon {{days}} Hari",
+      "autoBadge": "Auto-ARIMA Aktif",
+      "subtitle": "Arus kas operasional prediktif 30–90 hari dengan interval keyakinan 80% & 95%",
+      "seasonalityOn": "Musiman Mingguan: Aktif",
+      "seasonalityOff": "Musiman Mingguan: Nonaktif",
+      "viewAria": "Deret perkiraan",
+      "mean": "Rata-rata Dasar",
+      "ci95": "CI 95%",
+      "ci80": "CI 80%",
+      "projected90d": "Proyeksi Bersih 90H",
+      "projected90dHint": "Surplus setelah guncangan tagihan berulang",
+      "inflow": "Perkiraan Arus Masuk",
+      "inflowHint": "Gaji + aliran dividen terjadwal",
+      "outflow": "Perkiraan Arus Keluar",
+      "outflowHint": "Dasar tetap & variabel yang diestimasi",
+      "mape": "Akurasi Model (MASE)",
+      "mapeUnit": "{{pct}} MASE",
+      "mapeHint": "WAPE {{wape}} • {{origins}} titik uji walk-forward",
+      "observed": "Arus Kas Operasional Aktual",
+      "meanLine": "Prediksi Rata-rata ARIMA",
+      "fan": "Kipas Keyakinan 80% & 95%",
+      "footer": "P-value: {{pvalue}} • AIC Residual: {{aic}} • Diperbarui {{updated}}",
+      "today": "HARI INI",
+      "day90": "{{amount}} H90",
+      "notEnough": "Riwayat harian belum cukup",
+      "notEnoughBody": "Mesin ARIMA butuh beberapa minggu transaksi harian sebelum dapat menggambar kipas keyakinan.",
+      "warning": "Peringatan perkiraan"
+    },
+    "milestones": {
+      "title": "Target & Jadwal Pendanaan",
+      "subtitle": "Linimasa berprioritas yang dipetakan terhadap surplus bulanan tersedia",
+      "manage": "Kelola Target",
+      "empty": "Belum ada tujuan aktif. Buat satu di halaman Tujuan untuk melihat jadwal pendanaannya.",
+      "of": "target {{amount}}"
+    },
+    "stress": {
+      "title": "Uji Stres & Ketahanan",
+      "runs": "{{count}} Simulasi",
+      "subtitle": "Hasil simulasi Monte Carlo di bawah gejolak pasar dan jeda kerja",
+      "recession": "Ketahanan Resesi",
+      "recessionValue": "{{score}} (Top {{percentile}}%)",
+      "recessionHint": "Bertahan menghadapi penurunan pasar 2 tahun (-28%) tanpa melikuidasi ekuitas inti.",
+      "coverage": "Cakupan Arus Kas Darurat",
+      "coverageValue": "{{multiplier}}x Batas Aman",
+      "coverageHint": "Cadangan likuid menutup {{months}} bulan komitmen non-diskresioner.",
+      "swrTitle": "Tingkat Penarikan Aman (SWR)",
+      "swrBody": "Tingkat awal yang disarankan pada usia {{age}} adalah {{rate}} dengan keyakinan tidak habis {{confidence}} selama 35 tahun.",
+      "deep": "Jalankan Analisis Monte Carlo Mendalam",
+      "deepTitle": "Analisis Mendalam Monte Carlo",
+      "deepSubtitle": "{{runs}} jalur simulasi • distribusi p10 / p50 / p90",
+      "distribution": "Distribusi Portofolio per Tahun",
+      "p10": "Pesimistis (p10)",
+      "p50": "Median (p50)",
+      "p90": "Optimistis (p90)",
+      "confidence": "Keyakinan Pensiun",
+      "close": "Tutup"
+    },
+    "scenario": {
+      "modalTitle": "Skenario Baru",
+      "name": "Nama skenario",
+      "namePlaceholder": "mis. Tabungan agresif",
+      "savings": "Tabungan bulanan",
+      "return": "Imbal hasil tahunan",
+      "inflation": "Inflasi",
+      "income": "Pertumbuhan penghasilan",
+      "years": "Horizon (tahun)",
+      "submit": "Simpan skenario",
+      "errorName": "Beri nama skenario.",
+      "errorSave": "Tidak dapat menyimpan skenario."
+    },
+    "lifeEvent": {
+      "modalTitle": "Tambah Peristiwa Besar",
+      "name": "Nama peristiwa",
+      "namePlaceholder": "mis. Uang muka rumah",
+      "amount": "Jumlah",
+      "date": "Tanggal",
+      "submit": "Tambah peristiwa",
+      "errorName": "Beri nama peristiwa.",
+      "errorAmount": "Masukkan jumlah di atas nol.",
+      "errorScenario": "Buat skenario terlebih dahulu.",
+      "errorSave": "Tidak dapat menyimpan peristiwa."
+    }
+  },
   "forecastBar": {
     "aria": "Perkiraan bulan depan",
     "label": "Perkiraan {{month}}",
@@ -428,6 +573,8 @@
     },
     "model": "Model",
     "selected": "Terpilih",
+    "mase": "MASE",
+    "wape": "WAPE",
     "zeroMonthsSkipped": {
       "one": "({{count}} bulan nol dilewati)",
       "other": "({{count}} bulan nol dilewati)"
@@ -665,8 +812,134 @@
   },
   "investments": {
     "title": "Investasi",
-    "subtitle": "Pantau kepemilikan, alokasi, dan kinerja.",
-    "bodyTitle": "Segera hadir",
-    "body": "Pelacakan portofolio dengan alokasi dan grafik kinerja akan hadir pada fase berikutnya."
+    "subtitle": "Pantau kinerja portofolio, alokasi aset, dan imbal hasil pasar.",
+    "timeframeAria": "Pilih rentang waktu",
+    "sync": "Sinkronkan",
+    "syncError": "Tidak dapat menyegarkan harga. Coba lagi.",
+    "addHolding": "Tambah Kepemilikan",
+    "saved": "Kepemilikan ditambahkan.",
+    "updated": "Diperbarui {{time}}",
+    "portfolio": {
+      "totalValue": "Total Nilai Portofolio",
+      "periodReturn": "{{amount}} ({{pct}}) {{timeframe}}",
+      "invested": "Total Modal",
+      "cash": "Saldo Kas",
+      "gains": "Keuntungan Belum Terealisasi",
+      "legendPortfolio": "Portofolio",
+      "legendBenchmarkShort": "S&P 500",
+      "legendBenchmark": "S&P 500 ({{pct}})",
+      "empty": "Belum ada riwayat portofolio untuk rentang waktu ini."
+    },
+    "allocation": {
+      "title": "Alokasi Aset",
+      "subtitle": "Sebaran portofolio Anda di setiap kelas aset",
+      "classes": "kelas aset",
+      "aria": "Alokasi aset: {{value}}",
+      "empty": "Tambahkan kepemilikan untuk melihat alokasi Anda.",
+      "manage": "Lihat bobot target"
+    },
+    "targets": {
+      "title": "Bobot Target",
+      "subtitle": "Atur komposisi yang Anda inginkan untuk portofolio",
+      "sliderAria": "Bobot target {{name}}",
+      "total": "Total",
+      "save": "Simpan target",
+      "saved": "Bobot target diperbarui.",
+      "error": "Tidak dapat menyimpan bobot target. Coba lagi."
+    },
+    "class": {
+      "us_equities": "Saham AS",
+      "intl_equities": "Saham Internasional",
+      "fixed_income": "Pendapatan Tetap",
+      "cash": "Kas"
+    },
+    "type": {
+      "stock": "Saham",
+      "etf": "ETF",
+      "bond": "Obligasi",
+      "cash": "Kas"
+    },
+    "holdings": {
+      "title": "Kepemilikan",
+      "subtitle": "Posisi Anda beserta harga pokok dan imbal hasil",
+      "filterAria": "Saring kepemilikan berdasarkan jenis",
+      "allLabel": "Semua ({{count}})",
+      "stocks": "Saham",
+      "etfs": "ETF",
+      "bonds": "Obligasi",
+      "export": "Ekspor ke CSV",
+      "exportError": "Tidak dapat mengekspor kepemilikan. Coba lagi.",
+      "empty": "Belum ada kepemilikan. Tambahkan posisi pertama Anda.",
+      "emptyFilter": "Tidak ada kepemilikan yang cocok dengan saringan ini.",
+      "watchlistBadge": "Daftar Pantau",
+      "noReturn": "Tanpa imbal hasil",
+      "showing": "Menampilkan {{shown}} dari {{total}} kepemilikan",
+      "column": {
+        "asset": "Aset",
+        "shares": "Unit",
+        "avgCost": "Harga Pokok",
+        "price": "Harga",
+        "value": "Nilai",
+        "return": "Imbal Hasil"
+      }
+    },
+    "movers": {
+      "title": "Pergerakan Teratas",
+      "watchlist": "Daftar Pantau",
+      "today": "Hari ini",
+      "empty": "Belum ada yang ditampilkan di sini.",
+      "manage": "Kelola daftar pantau",
+      "syncLive": "Langsung",
+      "syncCached": "Tersimpan {{time}}",
+      "noChange": "Tanpa perubahan",
+      "changeAria": "{{ticker}} berubah {{pct}} hari ini"
+    },
+    "activity": {
+      "title": "Aktivitas Investasi Terbaru",
+      "subtitle": "Pembelian, penjualan, dividen, dan transfer di seluruh akun Anda",
+      "empty": "Belum ada aktivitas investasi yang dicatat.",
+      "detail": "{{shares}} unit pada {{price}}",
+      "action": {
+        "BUY": "Beli",
+        "SELL": "Jual",
+        "DRIP": "Dividen",
+        "DEPOSIT": "Setoran",
+        "WITHDRAWAL": "Penarikan"
+      }
+    },
+    "modal": {
+      "title": "Tambah Kepemilikan",
+      "ticker": "Kode",
+      "tickerPlaceholder": "mis. VOO",
+      "name": "Nama",
+      "namePlaceholder": "mis. Vanguard S&P 500 ETF",
+      "assetType": "Jenis aset",
+      "assetClass": "Kelas aset",
+      "shares": "Unit",
+      "avgCost": "Harga pokok",
+      "price": "Harga saat ini",
+      "account": "Akun",
+      "accountNone": "Tanpa akun",
+      "watchlist": "Tambahkan ke daftar pantau",
+      "submit": "Tambah kepemilikan",
+      "error": {
+        "ticker": "Masukkan kode.",
+        "name": "Masukkan nama.",
+        "save": "Tidak dapat menambahkan kepemilikan. Coba lagi."
+      }
+    },
+    "watchlist": {
+      "title": "Kelola Daftar Pantau",
+      "subtitle": "Pantau aset yang sedang Anda pertimbangkan",
+      "empty": "Belum ada aset di daftar pantau Anda.",
+      "track": "Pantau",
+      "untrack": "Hentikan",
+      "add": "Tambah",
+      "addHint": "Tambahkan aset untuk memantaunya",
+      "ticker": "Kode",
+      "name": "Nama",
+      "error": "Tidak dapat memperbarui daftar pantau. Coba lagi.",
+      "errorRequired": "Masukkan kode dan nama."
+    }
   }
 }
