@@ -544,9 +544,124 @@
   },
   "goals": {
     "title": "Goals",
-    "subtitle": "Plan savings goals and track how close you are.",
-    "bodyTitle": "Coming soon",
-    "body": "Goal planning with progress and monthly pacing lands in a later phase."
+    "subtitle": "Track savings milestones, allocate monthly surplus, and adjust timelines.",
+    "new": "New Goal",
+    "filter": {
+      "aria": "Filter goals by horizon",
+      "all": "All ({{count}})",
+      "short": "Short Term",
+      "long": "Long Term"
+    },
+    "showing": "Showing {{shown}} of {{total}} goals",
+    "kpi": {
+      "targetCapital": "Total Target Capital",
+      "across": {
+        "one": "Across {{count}} active savings goal",
+        "other": "Across {{count}} active savings goals"
+      },
+      "funded": "Currently Funded",
+      "monthlyTotal": "+{{amount}}/mo total allocation",
+      "onTrack": "Projected On-Track",
+      "onTrackValue": "{{onTrack}} of {{total}} On Track",
+      "needsAdjustment": {
+        "one": "{{count}} goal requires pacing adjustment",
+        "other": "{{count}} goals require pacing adjustment"
+      },
+      "allOnTrack": "All goals on track",
+      "nextMilestone": "Next Milestone",
+      "none": "None scheduled",
+      "nextSub": "{{date}} • {{amount}} to completion"
+    },
+    "milestones": {
+      "title": "Target Milestones",
+      "subtitle": "Detailed ledger of active sinking funds and long-term commitments",
+      "target": "Target: {{date}}",
+      "noTargetDate": "No target date",
+      "of": "of {{amount}}",
+      "progressAria": "{{name}} progress",
+      "funded": "{{pct}} funded",
+      "account": "Dedicated Account",
+      "noAccount": "Unassigned",
+      "allocation": "Allocation",
+      "allocationValue": "{{amount}}/mo",
+      "adjust": "Adjust deposit",
+      "history": "View history",
+      "createTitle": "Create New Goal",
+      "createHint": "Define customized milestones, automated rules, and time horizons."
+    },
+    "pacing": {
+      "behind": "Behind by {{amount}}/mo",
+      "onTrackAmount": "On track (+{{amount}}/mo)",
+      "onTrack": "On track"
+    },
+    "perMonth": "{{amount}}/mo",
+    "allocation": {
+      "title": "Monthly Surplus & Goal Allocation",
+      "subtitle": "Distribute your {{amount}}/mo available cash surplus among targets",
+      "cushion": "{{amount}} Unallocated Cushion",
+      "empty": "Add a goal to start allocating your surplus.",
+      "sliderAria": "{{name}} monthly allocation",
+      "allocated": "Allocated Total: {{allocated}} of {{surplus}}",
+      "rebalance": "Auto-Rebalance Pace",
+      "save": "Save Allocation",
+      "saved": "Allocation saved.",
+      "saveError": "Could not save the allocation. Try again.",
+      "rebalanceNoChange": "Every goal is already on track.",
+      "rebalanceInfeasible": "The current surplus is not enough to put every goal on track.",
+      "rebalanced": "Pacing rebalanced across all goals."
+    },
+    "timeline": {
+      "title": "Milestone Timeline",
+      "subtitle": "Projected fulfillment dates based on pacing",
+      "empty": "Projected dates appear once a goal has a monthly allocation.",
+      "target": "{{amount}} threshold",
+      "projected": "Projected {{date}} at current pace"
+    },
+    "health": {
+      "status": "Pace Health: {{status}}",
+      "attention": "Attention",
+      "strong": "Strong",
+      "action": "Adding {{amount}}/mo to {{name}} clears the target delay.",
+      "allOnTrack": "Every goal is projected to hit its target on time."
+    },
+    "modal": {
+      "title": "New Savings Goal",
+      "name": "Goal Name",
+      "namePlaceholder": "e.g. Wedding, Kitchen Remodel",
+      "target": "Target Amount",
+      "targetDate": "Target Date",
+      "horizon": "Horizon Type",
+      "horizonShort": "Short Term (<3 yrs)",
+      "horizonLong": "Long Term (3+ yrs)",
+      "account": "Funding Account",
+      "accountNone": "No account",
+      "submit": "Create Goal",
+      "error": {
+        "name": "Enter a goal name.",
+        "target": "Enter a target amount above 0.",
+        "save": "Could not create the goal. Try again."
+      }
+    },
+    "deposit": {
+      "title": "Adjust deposit",
+      "subtitle": "Record a contribution to {{name}}",
+      "amount": "Amount",
+      "date": "Date",
+      "source": "Source",
+      "sourceManual": "Manual",
+      "sourceAutomated": "Automated",
+      "note": "Note",
+      "submit": "Add contribution",
+      "error": {
+        "amount": "Enter an amount above 0.",
+        "save": "Could not save the contribution. Try again."
+      }
+    },
+    "history": {
+      "title": "Contribution history",
+      "subtitle": "Every deposit recorded for {{name}}",
+      "empty": "No contributions recorded yet."
+    }
   },
   "investments": {
     "title": "Investments",

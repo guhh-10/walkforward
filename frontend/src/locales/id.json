@@ -544,9 +544,124 @@
   },
   "goals": {
     "title": "Tujuan",
-    "subtitle": "Rencanakan tujuan tabungan dan pantau seberapa dekat Anda.",
-    "bodyTitle": "Segera hadir",
-    "body": "Perencanaan tujuan dengan kemajuan dan laju bulanan akan hadir pada fase berikutnya."
+    "subtitle": "Lacak tonggak tabungan, alokasikan surplus bulanan, dan sesuaikan jadwal.",
+    "new": "Tujuan Baru",
+    "filter": {
+      "aria": "Saring tujuan berdasarkan horizon",
+      "all": "Semua ({{count}})",
+      "short": "Jangka Pendek",
+      "long": "Jangka Panjang"
+    },
+    "showing": "Menampilkan {{shown}} dari {{total}} tujuan",
+    "kpi": {
+      "targetCapital": "Total Modal Target",
+      "across": {
+        "one": "Di {{count}} tujuan tabungan aktif",
+        "other": "Di {{count}} tujuan tabungan aktif"
+      },
+      "funded": "Dana Terkumpul",
+      "monthlyTotal": "+{{amount}}/bln total alokasi",
+      "onTrack": "Perkiraan Sesuai Jalur",
+      "onTrackValue": "{{onTrack}} dari {{total}} Sesuai Jalur",
+      "needsAdjustment": {
+        "one": "{{count}} tujuan perlu penyesuaian laju",
+        "other": "{{count}} tujuan perlu penyesuaian laju"
+      },
+      "allOnTrack": "Semua tujuan sesuai jalur",
+      "nextMilestone": "Tonggak Berikutnya",
+      "none": "Belum terjadwal",
+      "nextSub": "{{date}} • {{amount}} lagi"
+    },
+    "milestones": {
+      "title": "Tonggak Target",
+      "subtitle": "Catatan rinci dana khusus aktif dan komitmen jangka panjang",
+      "target": "Target: {{date}}",
+      "noTargetDate": "Tanpa tanggal target",
+      "of": "dari {{amount}}",
+      "progressAria": "Kemajuan {{name}}",
+      "funded": "{{pct}} terdanai",
+      "account": "Rekening Khusus",
+      "noAccount": "Belum ditetapkan",
+      "allocation": "Alokasi",
+      "allocationValue": "{{amount}}/bln",
+      "adjust": "Sesuaikan setoran",
+      "history": "Lihat riwayat",
+      "createTitle": "Buat Tujuan Baru",
+      "createHint": "Tentukan tonggak khusus, aturan otomatis, dan horizon waktu."
+    },
+    "pacing": {
+      "behind": "Tertinggal {{amount}}/bln",
+      "onTrackAmount": "Sesuai jalur (+{{amount}}/bln)",
+      "onTrack": "Sesuai jalur"
+    },
+    "perMonth": "{{amount}}/bln",
+    "allocation": {
+      "title": "Surplus Bulanan & Alokasi Tujuan",
+      "subtitle": "Bagikan surplus kas {{amount}}/bln Anda ke setiap target",
+      "cushion": "{{amount}} Bantalan Belum Dialokasikan",
+      "empty": "Tambahkan tujuan untuk mulai mengalokasikan surplus Anda.",
+      "sliderAria": "Alokasi bulanan {{name}}",
+      "allocated": "Total Dialokasikan: {{allocated}} dari {{surplus}}",
+      "rebalance": "Seimbangkan Otomatis",
+      "save": "Simpan Alokasi",
+      "saved": "Alokasi tersimpan.",
+      "saveError": "Tidak dapat menyimpan alokasi. Coba lagi.",
+      "rebalanceNoChange": "Semua tujuan sudah sesuai jalur.",
+      "rebalanceInfeasible": "Surplus saat ini tidak cukup untuk membuat semua tujuan sesuai jalur.",
+      "rebalanced": "Laju diseimbangkan untuk semua tujuan."
+    },
+    "timeline": {
+      "title": "Lini Masa Tonggak",
+      "subtitle": "Perkiraan tanggal pemenuhan berdasarkan laju",
+      "empty": "Tanggal perkiraan muncul setelah tujuan memiliki alokasi bulanan.",
+      "target": "ambang {{amount}}",
+      "projected": "Perkiraan {{date}} pada laju saat ini"
+    },
+    "health": {
+      "status": "Kesehatan Laju: {{status}}",
+      "attention": "Perlu Perhatian",
+      "strong": "Kuat",
+      "action": "Menambah {{amount}}/bln ke {{name}} menghapus keterlambatan target.",
+      "allOnTrack": "Setiap tujuan diperkirakan mencapai target tepat waktu."
+    },
+    "modal": {
+      "title": "Tujuan Tabungan Baru",
+      "name": "Nama Tujuan",
+      "namePlaceholder": "mis. Pernikahan, Renovasi Dapur",
+      "target": "Jumlah Target",
+      "targetDate": "Tanggal Target",
+      "horizon": "Jenis Horizon",
+      "horizonShort": "Jangka Pendek (<3 thn)",
+      "horizonLong": "Jangka Panjang (3+ thn)",
+      "account": "Rekening Pendanaan",
+      "accountNone": "Tanpa rekening",
+      "submit": "Buat Tujuan",
+      "error": {
+        "name": "Masukkan nama tujuan.",
+        "target": "Masukkan jumlah target di atas 0.",
+        "save": "Tidak dapat membuat tujuan. Coba lagi."
+      }
+    },
+    "deposit": {
+      "title": "Sesuaikan setoran",
+      "subtitle": "Catat kontribusi ke {{name}}",
+      "amount": "Jumlah",
+      "date": "Tanggal",
+      "source": "Sumber",
+      "sourceManual": "Manual",
+      "sourceAutomated": "Otomatis",
+      "note": "Catatan",
+      "submit": "Tambah kontribusi",
+      "error": {
+        "amount": "Masukkan jumlah di atas 0.",
+        "save": "Tidak dapat menyimpan kontribusi. Coba lagi."
+      }
+    },
+    "history": {
+      "title": "Riwayat kontribusi",
+      "subtitle": "Setiap setoran yang dicatat untuk {{name}}",
+      "empty": "Belum ada kontribusi yang dicatat."
+    }
   },
   "investments": {
     "title": "Investasi",
