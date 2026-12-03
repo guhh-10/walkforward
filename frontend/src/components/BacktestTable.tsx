@@ -55,6 +55,18 @@ export function BacktestTable({ perModel, selected, errorsUsed }: BacktestTableP
               >
                 MAPE
               </th>
+              <th
+                scope="col"
+                className="border-t-0 px-3 py-2 text-right text-xs font-semibold text-ink-soft tabular-nums"
+              >
+                {t('backtest.mase')}
+              </th>
+              <th
+                scope="col"
+                className="border-t-0 px-3 py-2 text-right text-xs font-semibold text-ink-soft tabular-nums"
+              >
+                {t('backtest.wape')}
+              </th>
             </tr>
           </thead>
           <tbody>
@@ -83,6 +95,12 @@ export function BacktestTable({ perModel, selected, errorsUsed }: BacktestTableP
                       {t('backtest.zeroMonthsSkipped', { count: m.mape_excluded })}
                     </span>
                   )}
+                </td>
+                <td className="border-t border-slate-100 px-3 py-2 text-right tabular-nums">
+                  {m.mase === null ? '–' : m.mase.toFixed(2)}
+                </td>
+                <td className="border-t border-slate-100 px-3 py-2 text-right tabular-nums">
+                  {format.percent(m.wape)}
                 </td>
               </tr>
             ))}
