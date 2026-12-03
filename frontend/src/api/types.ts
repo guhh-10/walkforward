@@ -252,6 +252,116 @@ export interface GoalsPreview {
   funded_pct: number;
 }
 
+export interface NextMilestone {
+  goal_id: number;
+  name: string;
+  icon: string;
+  projected_date: string | null; // YYYY-MM-DD
+  remaining: number;
+}
+
+/** A savings goal plus its computed pacing fields (§4.4). */
+export interface Goal {
+  id: number;
+  name: string;
+  icon: string;
+  horizon_type: HorizonType;
+  current: number;
+  target: number;
+  pct: number;
+  monthly_allocation: number;
+  target_date: string | null;
+  account_id: number | null;
+  is_archived: boolean;
+  created_at: string;
+  months_remaining: number | null;
+  required_monthly: number;
+  pacing_delta: number;
+  projected_completion_date: string | null; // YYYY-MM-DD
+  on_track: boolean;
+}
+
+/** The Goals page payload: KPI summary plus every active goal. */
+export interface GoalsResponse {
+  total_target_capital: number;
+  currently_funded: number;
+  funded_pct: number;
+  monthly_allocation_total: number;
+  on_track_count: number;
+  total_count: number;
+  next_milestone: NextMilestone | null;
+  goals: Goal[];
+}
+
+export interface GoalInput {
+  name: string;
+  icon?: string;
+  horizon_type: HorizonType;
+  target?: number;
+  current?: number;
+  monthly_allocation?: number;
+  target_date?: string | null;
+  account_id?: number | null;
+}
+
+export type GoalUpdate = Partial<GoalInput> & { is_archived?: boolean };
+
+export type ContributionSource = 'automated' | 'manual';
+
+export interface GoalContributionInput {
+  amount: number;
+  contribution_date: string; // YYYY-MM-DD
+  source?: ContributionSource;
+  note?: string | null;
+}
+
+export interface GoalContribution {
+  id: number;
+  goal_id: number;
+  amount: number;
+  contribution_date: string; // YYYY-MM-DD
+  source: ContributionSource;
+  note: string | null;
+}
+
+/** One slider value; the backend stores integer cents. */
+export interface AllocationItem {
+  goal_id: number;
+  monthly_allocation_cents: number;
+}
+
+export interface AllocationsInput {
+  allocations: AllocationItem[];
+}
+
+export interface MilestoneItem {
+  goal_id: number;
+  name: string;
+  icon: string;
+  projected_date: string | null; // YYYY-MM-DD
+  on_track: boolean;
+  target: number;
+}
+
+export interface AllocationsResult {
+  monthly_surplus: number;
+  allocated_total: number;
+  unallocated_cushion: number;
+  timeline: MilestoneItem[];
+}
+
+export interface RebalanceChange {
+  goal_id: number;
+  name: string;
+  before: number;
+  after: number;
+}
+
+export interface RebalanceResult extends AllocationsResult {
+  feasible: boolean;
+  changes: RebalanceChange[];
+}
+
 export type AssetType = 'stock' | 'etf' | 'bond' | 'cash';
 
 export interface HoldingPreview {
