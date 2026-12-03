@@ -32,7 +32,7 @@ export function CategoryBreakdown({ summary }: { summary: MonthlySummary }) {
         <Icon name="pie_chart" className="text-ink-soft" />
       </div>
 
-      <div className="relative my-2 mb-3">
+      <div className="relative my-2 mb-3" role="img" aria-label={t('breakdown.chartAria')}>
         {slices.length === 0 ? (
           <div className="mx-auto size-45 rounded-full border-[18px] border-slate-100" />
         ) : (

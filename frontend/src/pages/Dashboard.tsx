@@ -31,6 +31,19 @@ function bucketFor(range: DashboardRange): 'day' | 'week' {
   return range === 'YTD' || range === '1Y' ? 'week' : 'day';
 }
 
+/** A fixed 30-day window ending today for the activity heatmap. */
+function heatmapWindow(): { from: string; to: string } {
+  const to = new Date();
+  const from = new Date(to);
+  from.setDate(to.getDate() - 29);
+  const iso = (date: Date) => {
+    const month = String(date.getMonth() + 1).padStart(2, '0');
+    const day = String(date.getDate()).padStart(2, '0');
+    return `${date.getFullYear()}-${month}-${day}`;
+  };
+  return { from: iso(from), to: iso(to) };
+}
+
 export default function Dashboard() {
   const { t } = useI18n();
   const { workspace, save } = useWorkspace();
@@ -40,9 +53,10 @@ export default function Dashboard() {
 
   const layout = resolveLayout(workspace?.dashboard_layout ?? null);
 
+  const heatmapRange = heatmapWindow();
   const summary = usePeriodSummary(range);
   const flow = useCashflow(range, bucketFor(range));
-  const heatmap = useActivityHeatmap();
+  const heatmap = useActivityHeatmap(heatmapRange.from, heatmapRange.to);
   const goals = useGoalsPreview();
   const investments = useInvestmentsPreview();
 
@@ -60,7 +74,6 @@ export default function Dashboard() {
           {(series) => (
             <MoneyFlowChart
               series={series}
-              threshold={summary.data?.threshold ?? 0}
               range={range}
               onRangeChange={setRange}
               mode={mode}

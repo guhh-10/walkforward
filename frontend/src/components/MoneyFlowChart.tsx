@@ -1,8 +1,9 @@
 import {
   Area,
   AreaChart,
+  Bar,
+  BarChart,
   CartesianGrid,
-  ReferenceLine,
   ResponsiveContainer,
   Tooltip,
   XAxis,
@@ -21,8 +22,6 @@ export const DASHBOARD_RANGES: DashboardRange[] = ['7D', '30D', '90D', 'YTD', '1
 
 interface MoneyFlowChartProps {
   series: CashflowSeries;
-  /** Workspace monthly spending threshold, drawn as a dashed reference line. */
-  threshold: number;
   range: DashboardRange;
   onRangeChange: (range: DashboardRange) => void;
   mode: MoneyFlowMode;
@@ -31,7 +30,6 @@ interface MoneyFlowChartProps {
 
 export function MoneyFlowChart({
   series,
-  threshold,
   range,
   onRangeChange,
   mode,
@@ -101,51 +99,38 @@ export function MoneyFlowChart({
           <p className="empty-note">{t('dashboard.moneyFlow.empty')}</p>
         </div>
       ) : (
-        <div className="h-56 w-full">
+        <div className="h-56 w-full" role="img" aria-label={t('dashboard.moneyFlow.chartAria')}>
           <ResponsiveContainer width="100%" height="100%">
-            <AreaChart data={series.points} margin={{ top: 8, right: 12, bottom: 0, left: 0 }}>
-              <defs>
-                <linearGradient id="flowFill" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0%" stopColor={COLORS.income} stopOpacity={0.35} />
-                  <stop offset="100%" stopColor={COLORS.income} stopOpacity={0} />
-                </linearGradient>
-              </defs>
-              <CartesianGrid stroke={COLORS.grid} strokeDasharray="4 4" vertical={false} />
-              <XAxis
-                dataKey="date"
-                tickFormatter={(value: string) => format.date(value)}
-                tick={{ fontSize: 11, fill: COLORS.axis }}
-                tickLine={false}
-                axisLine={false}
-                interval="preserveStartEnd"
-              />
-              <YAxis
-                tickFormatter={(value: number) => format.compact(value)}
-                tick={{ fontSize: 11, fill: COLORS.axis }}
-                tickLine={false}
-                axisLine={false}
-                width={52}
-              />
-              <Tooltip
-                cursor={{ stroke: COLORS.axis, strokeDasharray: '3 3' }}
-                contentStyle={{ borderRadius: 12, border: '1px solid #e2e8f0', fontSize: 13 }}
-                labelFormatter={(value) => format.date(String(value))}
-                formatter={(value, key) => [format.currency(Number(value)), nameOf(String(key))]}
-              />
-              {threshold > 0 && (
-                <ReferenceLine
-                  y={threshold}
-                  stroke={COLORS.marker}
-                  strokeDasharray="6 4"
-                  label={{
-                    value: t('dashboard.moneyFlow.threshold'),
-                    position: 'insideTopRight',
-                    fill: COLORS.axis,
-                    fontSize: 11,
-                  }}
+            {mode === 'leftover' ? (
+              <AreaChart data={series.points} margin={{ top: 8, right: 12, bottom: 0, left: 0 }}>
+                <defs>
+                  <linearGradient id="flowFill" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stopColor={COLORS.income} stopOpacity={0.35} />
+                    <stop offset="100%" stopColor={COLORS.income} stopOpacity={0} />
+                  </linearGradient>
+                </defs>
+                <CartesianGrid stroke={COLORS.grid} strokeDasharray="4 4" vertical={false} />
+                <XAxis
+                  dataKey="date"
+                  tickFormatter={(value: string) => format.date(value)}
+                  tick={{ fontSize: 11, fill: COLORS.axis }}
+                  tickLine={false}
+                  axisLine={false}
+                  interval="preserveStartEnd"
                 />
-              )}
-              {mode === 'leftover' ? (
+                <YAxis
+                  tickFormatter={(value: number) => format.compact(value)}
+                  tick={{ fontSize: 11, fill: COLORS.axis }}
+                  tickLine={false}
+                  axisLine={false}
+                  width={52}
+                />
+                <Tooltip
+                  cursor={{ stroke: COLORS.axis, strokeDasharray: '3 3' }}
+                  contentStyle={{ borderRadius: 12, border: '1px solid #e2e8f0', fontSize: 13 }}
+                  labelFormatter={(value) => format.date(String(value))}
+                  formatter={(value, key) => [format.currency(Number(value)), nameOf(String(key))]}
+                />
                 <Area
                   type="monotone"
                   dataKey="cumulative_net"
@@ -154,27 +139,51 @@ export function MoneyFlowChart({
                   fill="url(#flowFill)"
                   isAnimationActive={false}
                 />
-              ) : (
-                <>
-                  <Area
-                    type="monotone"
-                    dataKey="money_in"
-                    stroke={COLORS.income}
-                    strokeWidth={2}
-                    fill="url(#flowFill)"
-                    isAnimationActive={false}
-                  />
-                  <Area
-                    type="monotone"
-                    dataKey="money_out"
-                    stroke={COLORS.spending}
-                    strokeWidth={2}
-                    fill="none"
-                    isAnimationActive={false}
-                  />
-                </>
-              )}
-            </AreaChart>
+              </AreaChart>
+            ) : (
+              <BarChart
+                data={series.points}
+                margin={{ top: 8, right: 12, bottom: 0, left: 0 }}
+                barGap={4}
+              >
+                <CartesianGrid stroke={COLORS.grid} strokeDasharray="4 4" vertical={false} />
+                <XAxis
+                  dataKey="date"
+                  tickFormatter={(value: string) => format.date(value)}
+                  tick={{ fontSize: 11, fill: COLORS.axis }}
+                  tickLine={false}
+                  axisLine={false}
+                  interval="preserveStartEnd"
+                />
+                <YAxis
+                  tickFormatter={(value: number) => format.compact(value)}
+                  tick={{ fontSize: 11, fill: COLORS.axis }}
+                  tickLine={false}
+                  axisLine={false}
+                  width={52}
+                />
+                <Tooltip
+                  cursor={{ fill: 'rgba(148, 163, 184, 0.12)' }}
+                  contentStyle={{ borderRadius: 12, border: '1px solid #e2e8f0', fontSize: 13 }}
+                  labelFormatter={(value) => format.date(String(value))}
+                  formatter={(value, key) => [format.currency(Number(value)), nameOf(String(key))]}
+                />
+                <Bar
+                  dataKey="money_in"
+                  name={t('dashboard.moneyFlow.moneyIn')}
+                  fill={COLORS.income}
+                  radius={[3, 3, 0, 0]}
+                  isAnimationActive={false}
+                />
+                <Bar
+                  dataKey="money_out"
+                  name={t('dashboard.moneyFlow.moneyOut')}
+                  fill={COLORS.spending}
+                  radius={[3, 3, 0, 0]}
+                  isAnimationActive={false}
+                />
+              </BarChart>
+            )}
           </ResponsiveContainer>
         </div>
       )}

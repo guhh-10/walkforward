@@ -249,7 +249,7 @@ function NewGoalModal({ onClose, onSaved }: { onClose: () => void; onSaved: () =
             />
           </label>
 
-          <div className="grid grid-cols-2 gap-3">
+          <div className="grid grid-cols-2 gap-3 max-[900px]:grid-cols-1">
             <label className="flex flex-col gap-1">
               <span className="metric__label">{t('goals.modal.target')}</span>
               <input

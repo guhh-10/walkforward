@@ -13,6 +13,16 @@ import type { CashflowSeries } from '../api/types';
 import { useI18n } from '../lib/i18n';
 import { COLORS } from '../lib/palette';
 
+/** Safe wrapper for tooltip formatters: never throw, fall back to a readable value. */
+function safeFormat(value: unknown, fallback: string): string {
+  try {
+    const result = Number(value);
+    return Number.isFinite(result) ? String(result) : fallback;
+  } catch {
+    return fallback;
+  }
+}
+
 interface NetChangeCardProps {
   series: CashflowSeries;
 }
@@ -63,16 +73,32 @@ export function NetChangeCard({ series }: NetChangeCardProps) {
             <XAxis dataKey="date" hide />
             <YAxis hide domain={['auto', 'auto']} />
             <Tooltip
+              // Explicit colors break inheritance from the dark card (text-white)
+              // which would otherwise render white-on-white text.
               contentStyle={{
+                backgroundColor: '#ffffff',
+                color: '#0f172a',
                 borderRadius: 12,
                 border: '1px solid #e2e8f0',
                 fontSize: 13,
               }}
-              labelFormatter={(value) => format.date(String(value))}
-              formatter={(value) => [
-                format.currency(Number(value)),
-                t('transactions.netChange.cumulative'),
-              ]}
+              labelFormatter={(value) => {
+                try {
+                  return format.date(String(value));
+                } catch {
+                  return String(value);
+                }
+              }}
+              formatter={(value) => {
+                try {
+                  return [
+                    format.currency(Number(safeFormat(value, '0'))),
+                    t('transactions.netChange.cumulative'),
+                  ];
+                } catch {
+                  return [safeFormat(value, '—'), t('transactions.netChange.cumulative')];
+                }
+              }}
             />
             <Area
               type="monotone"

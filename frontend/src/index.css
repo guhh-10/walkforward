@@ -163,7 +163,7 @@
   }
 
   .hero-banner {
-    @apply rounded-xl border border-line bg-gradient-to-br from-accent/10 via-white to-secondary/10 p-5 shadow-sm;
+    @apply rounded-xl border border-line bg-gradient-to-br from-accent/10 via-bg to-secondary/10 p-5 shadow-sm;
   }
 
   .dark-focal {
