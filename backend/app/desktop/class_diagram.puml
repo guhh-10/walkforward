@@ -1,0 +1,193 @@
+@startuml
+' WalkForward Desktop — OOP class diagram (UAS INF124308).
+' Demonstrates: encapsulation, inheritance, polymorphism, abstract class,
+' interface, aggregation, composition and the SOLID-aligned layering.
+
+skinparam classAttributeIconSize 0
+skinparam linetype ortho
+skinparam packageStyle rectangle
+
+' ----------------------------- Interfaces ----------------------------- #
+package "domain · interfaces (pure contracts)" {
+  interface Identifiable {
+    + identifier : int | None
+  }
+  interface Reportable {
+    + report_title() : str
+    + report_fields() : Mapping
+  }
+}
+
+' --------------------------- Abstract class --------------------------- #
+package "domain · entities" {
+  abstract class FinancialEntity {
+    # _id : int | None
+    # _name : str
+    + name : str
+    + attach_identifier(id)
+    + describe() : str
+    + {abstract} kind : str
+    + {abstract} summary_line() : str
+    + {abstract} validate()
+  }
+
+  class Category
+  class Goal {
+    + add_contribution(c)
+    + progress_pct() : float
+    + required_monthly(today) : Money
+    + is_on_track(today) : bool
+  }
+  class GoalContribution {
+    + amount : Money
+    + date : date
+  }
+  class Holding {
+    + market_value() : Money
+    + gain_pct() : float
+  }
+}
+
+' ------------------------- Account hierarchy -------------------------- #
+package "domain · accounts" {
+  abstract class Account {
+    # _balance : Money
+    + deposit(amount)
+    + withdraw(amount)
+    + {abstract} account_type : str
+    + {abstract} monthly_interest() : Money
+  }
+  class CashAccount
+  class SavingsAccount
+  class CreditAccount
+  class BrokerageAccount
+}
+
+' ----------------------- Transaction hierarchy ------------------------ #
+package "domain · transactions" {
+  abstract class Transaction {
+    # _amount : Money
+    # _date : date
+    + {abstract} transaction_type : str
+    + {abstract} signed_amount() : Money
+  }
+  class IncomeTransaction
+  class ExpenseTransaction
+}
+
+' ------------------------------ Value object -------------------------- #
+package "domain · values" {
+  class Money <<frozen, value object>> {
+    + cents : int
+    + from_major(x)$
+    + zero()$
+    + format(symbol) : str
+  }
+}
+
+' ------------------------------- Aggregate ---------------------------- #
+package "domain · aggregate" {
+  class Workspace {
+    + total_balance() : Money
+    + net_worth() : Money
+    + monthly_interest_projection() : Money
+    + totals_by_category(txns) : dict
+  }
+}
+
+' ----------------------------- Repositories --------------------------- #
+package "repositories" {
+  class "Repository<T>" <<generic, abstract>> {
+    + {abstract} add(entity) : T
+    + {abstract} get(id) : T | None
+    + {abstract} list_all() : list
+    + {abstract} update(entity) : T
+    + {abstract} delete(id)
+  }
+  class "SqlAlchemyRepository" <<each subclass>> {
+  }
+}
+
+' ------------------------------- Services ----------------------------- #
+package "services" {
+  class AccountService
+  class CategoryService
+  class TransactionService
+  class GoalService
+  class PortfolioService
+  class ReportService
+  class ServiceContainer <<composition root>>
+}
+
+' -------------------------------- GUI --------------------------------- #
+package "gui" {
+  abstract class BaseView {
+    + {abstract} refresh()
+    + on_show()
+    # run_action(action)
+  }
+  class AccountsView
+  class TransactionsView
+  class DashboardView
+  class GoalsView
+  class HoldingsView
+  class DesktopApp
+}
+
+' ------------------------------ Relations ----------------------------- #
+FinancialEntity ..|> Identifiable
+FinancialEntity ..|> Reportable
+Category --|> FinancialEntity
+Goal --|> FinancialEntity
+Holding --|> FinancialEntity
+Account --|> FinancialEntity
+Transaction --|> FinancialEntity
+
+CashAccount --|> Account
+SavingsAccount --|> Account
+CreditAccount --|> Account
+BrokerageAccount --|> Account
+
+IncomeTransaction --|> Transaction
+ExpenseTransaction --|> Transaction
+
+' Composition: a goal exclusively owns its contributions.
+Goal "1" *-- "0..*" GoalContribution : owns
+
+' Aggregation: the aggregate references its entities.
+Workspace "1" o-- "0..*" Account
+Workspace "1" o-- "0..*" Category
+Workspace "1" o-- "0..*" Goal
+Workspace "1" o-- "0..*" Holding
+
+' Money is used throughout (association).
+Account ..> Money
+Transaction ..> Money
+Goal ..> Money
+Holding ..> Money
+
+' Repositories implement the generic contract (Dependency Inversion).
+"SqlAlchemyRepository" ..|> "Repository<T>"
+
+' Services depend on the abstraction, never the concrete store.
+AccountService ..> "Repository<T>"
+TransactionService ..> "Repository<T>"
+GoalService ..> "Repository<T>"
+PortfolioService ..> "Repository<T>"
+ReportService ..> Workspace
+
+' Views depend on services; the shell wires them (handlers hold no rules).
+BaseView --|> AccountsView
+BaseView --|> TransactionsView
+BaseView --|> DashboardView
+BaseView --|> GoalsView
+BaseView --|> HoldingsView
+AccountsView ..> AccountService
+TransactionsView ..> TransactionService
+GoalsView ..> GoalService
+HoldingsView ..> PortfolioService
+DashboardView ..> ReportService
+DesktopApp o-- ServiceContainer
+DesktopApp o-- BaseView
+
+@enduml
